@@ -4,9 +4,12 @@ venv/
 env/
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
-# File dữ liệu và mô hình nặng
+# File dữ liệu, log và mô hình nặng
 data/
+outputs/
+logs/
 *.csv
 *.parquet
 *.h5
@@ -14,7 +17,10 @@ data/
 *.pt
 *.pth
 
+# Secret & Config
+.env
+.DS_Store
+
 # IDE & hệ thống
 .vscode/
 .idea/
-.DS_Store
