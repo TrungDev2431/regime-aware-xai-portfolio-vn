@@ -1,0 +1,9 @@
+universe: VN30
+start_date: 2015-01-01
+rebalance_frequency: monthly
+prediction_horizon: 20
+top_k: 5
+transaction_cost_bps: 20
+regime_model: gmm
+n_regimes: 3
+ml_model: xgboost
