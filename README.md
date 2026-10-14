@@ -12,9 +12,17 @@ Dự án nghiên cứu định lượng (Quantitative Research) ứng dụng Mac
 ## 📁 Cấu trúc thư mục
 - `data/`: Chứa dữ liệu raw và processed (Được bỏ qua trên Git).
 - `src/`: Mã nguồn pipeline dữ liệu và tính toán features.
+- `scripts/`: Chứa các script chạy tuần tự để thu thập và xử lý (s01, s02, s03...).
 - `notebooks/`: Các file Jupyter Notebook cho EDA và thử nghiệm mô hình.
-- `config/`: File cấu hình dự án.
+- `config/`: File cấu hình dự án (ví dụ: `fundamental_column_map.yaml`).
 - `outputs/`: Chứa kết quả chạy mô hình, plots.
+- `qc/`: Chứa các báo cáo kiểm định chất lượng dữ liệu.
+- `docs/`: Chứa toàn bộ tài liệu kỹ thuật và kế hoạch, bao gồm:
+  - `01_development_plan.md`: Kế hoạch phát triển chi tiết từng Phase.
+  - `02_team_assignments.md`: Kế hoạch phân công và quản lý data của nhóm Khoa.
+  - `03_fundamental_source_audit.md`: Đánh giá các nguồn dữ liệu Fundamental.
+  - `04_fundamental_data_dictionary.md`: Từ điển dữ liệu mô tả ý nghĩa các cột features.
+  - `05_progress_report.md`: Báo cáo tiến độ cập nhật các Phase đã làm.
 
 ## 🛠 Hướng dẫn chạy bước đầu
 Cài đặt môi trường:

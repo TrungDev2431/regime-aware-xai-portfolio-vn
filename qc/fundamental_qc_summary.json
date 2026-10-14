@@ -1,0 +1,53 @@
+{
+  "generated_from": "data\\processed\\fundamental_pit.parquet",
+  "window": "2017Q1-2024Q4",
+  "n_tickers": 49,
+  "universe_missing": [],
+  "statement_type_counts": {
+    "corporate": 33,
+    "bank": 14,
+    "insurance": 1,
+    "securities": 1
+  },
+  "rows": 1568,
+  "quarter_coverage_pct": 100.0,
+  "pit_violations": 0,
+  "pct_regulatory_lag": 100.0,
+  "balance_check_rows": 1518,
+  "balance_check_pass_pct": 99.6,
+  "inf_values": 0,
+  "duplicate_keys": 0,
+  "cross_source_check_corporate": {
+    "total_assets": {
+      "n_pairs": 968,
+      "pct_match_lt_0_5pct": 100.0
+    },
+    "total_equity": {
+      "n_pairs": 967,
+      "pct_match_lt_0_5pct": 100.0
+    },
+    "net_income": {
+      "n_pairs": 969,
+      "pct_match_lt_0_5pct": 100.0
+    }
+  },
+  "core_non_null_pct": {
+    "total_assets": 96.8,
+    "total_equity": 96.8,
+    "net_income": 96.8,
+    "shares_outstanding": 90.8,
+    "net_income_ttm": 88.5,
+    "ROE_ttm": 84.9
+  },
+  "tickers_to_watch": [
+    "ACB",
+    "BVH",
+    "GAS",
+    "HAG",
+    "HNG",
+    "MBB",
+    "POW",
+    "VIC",
+    "VNM"
+  ]
+}
