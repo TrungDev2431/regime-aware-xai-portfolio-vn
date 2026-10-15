@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-10-15T22:16:28.803179",
+  "total_tickers_audited": 49,
+  "true_missing_dates": [
+    {
+      "ticker": "acb",
+      "count": 8,
+      "sample_dates": [
+        "2018-04-27",
+        "2018-05-29",
+        "2018-07-26"
+      ]
+    },
+    {
+      "ticker": "bcm",
+      "count": 24,
+      "sample_dates": [
+        "2018-02-26",
+        "2018-03-06",
+        "2018-03-22"
+      ]
+    },
+    {
+      "ticker": "bvh",
+      "count": 2,
+      "sample_dates": [
+        "2020-02-03",
+        "2020-03-23"
+      ]
+    },
+    {
+      "ticker": "ctd",
+      "count": 1,
+      "sample_dates": [
+        "2020-03-12"
+      ]
+    },
+    {
+      "ticker": "dhg",
+      "count": 2,
+      "sample_dates": [
+        "2019-06-28",
+        "2020-03-27"
+      ]
+    },
+    {
+      "ticker": "dpm",
+      "count": 1,
+      "sample_dates": [
+        "2022-10-10"
+      ]
+    },
+    {
+      "ticker": "eib",
+      "count": 2,
+      "sample_dates": [
+        "2021-07-12",
+        "2022-11-07"
+      ]
+    },
+    {
+      "ticker": "gvr",
+      "count": 15,
+      "sample_dates": [
+        "2018-04-06",
+        "2018-06-19",
+        "2018-06-20"
+      ]
+    },
+    {
+      "ticker": "hdb",
+      "count": 1,
+      "sample_dates": [
+        "2020-03-30"
+      ]
+    },
+    {
+      "ticker": "hsg",
+      "count": 1,
+      "sample_dates": [
+        "2022-10-31"
+      ]
+    },
+    {
+      "ticker": "kdc",
+      "count": 1,
+      "sample_dates": [
+        "2021-11-30"
+      ]
+    },
+    {
+      "ticker": "msn",
+      "count": 1,
+      "sample_dates": [
+        "2019-06-24"
+      ]
+    },
+    {
+      "ticker": "mwg",
+      "count": 1,
+      "sample_dates": [
+        "2020-03-30"
+      ]
+    },
+    {
+      "ticker": "nvl",
+      "count": 1,
+      "sample_dates": [
+        "2022-11-29"
+      ]
+    },
+    {
+      "ticker": "pow",
+      "count": 2,
+      "sample_dates": [
+        "2018-07-19",
+        "2018-12-24"
+      ]
+    },
+    {
+      "ticker": "pvd",
+      "count": 2,
+      "sample_dates": [
+        "2018-02-12",
+        "2023-10-31"
+      ]
+    },
+    {
+      "ticker": "sab",
+      "count": 2,
+      "sample_dates": [
+        "2018-03-16",
+        "2018-05-31"
+      ]
+    },
+    {
+      "ticker": "sbt",
+      "count": 1,
+      "sample_dates": [
+        "2020-03-27"
+      ]
+    },
+    {
+      "ticker": "shb",
+      "count": 16,
+      "sample_dates": [
+        "2018-06-04",
+        "2018-06-05",
+        "2018-07-04"
+      ]
+    },
+    {
+      "ticker": "ssb",
+      "count": 1,
+      "sample_dates": [
+        "2021-06-10"
+      ]
+    },
+    {
+      "ticker": "ssi",
+      "count": 1,
+      "sample_dates": [
+        "2022-11-16"
+      ]
+    },
+    {
+      "ticker": "tch",
+      "count": 3,
+      "sample_dates": [
+        "2018-07-30",
+        "2018-09-11",
+        "2020-07-31"
+      ]
+    },
+    {
+      "ticker": "tpb",
+      "count": 1,
+      "sample_dates": [
+        "2022-10-11"
+      ]
+    },
+    {
+      "ticker": "vhm",
+      "count": 2,
+      "sample_dates": [
+        "2020-03-23",
+        "2020-04-06"
+      ]
+    },
+    {
+      "ticker": "vib",
+      "count": 6,
+      "sample_dates": [
+        "2018-05-28",
+        "2020-03-09",
+        "2020-03-23"
+      ]
+    },
+    {
+      "ticker": "vic",
+      "count": 1,
+      "sample_dates": [
+        "2020-03-23"
+      ]
+    },
+    {
+      "ticker": "vnm",
+      "count": 1,
+      "sample_dates": [
+        "2022-06-09"
+      ]
+    },
+    {
+      "ticker": "vpb",
+      "count": 1,
+      "sample_dates": [
+        "2022-10-12"
+      ]
+    },
+    {
+      "ticker": "vre",
+      "count": 1,
+      "sample_dates": [
+        "2022-10-11"
+      ]
+    }
+  ],
+  "negative_values": [],
+  "ohlc_violations": [],
+  "extreme_returns": [],
+  "zero_volume_abnormal": [
+    {
+      "ticker": "acb",
+      "count": 82
+    },
+    {
+      "ticker": "bcm",
+      "count": 114
+    },
+    {
+      "ticker": "bid",
+      "count": 78
+    },
+    {
+      "ticker": "bmp",
+      "count": 193
+    },
+    {
+      "ticker": "bvh",
+      "count": 78
+    },
+    {
+      "ticker": "cii",
+      "count": 193
+    },
+    {
+      "ticker": "ctd",
+      "count": 193
+    },
+    {
+      "ticker": "ctg",
+      "count": 79
+    },
+    {
+      "ticker": "dhg",
+      "count": 193
+    },
+    {
+      "ticker": "dpm",
+      "count": 193
+    },
+    {
+      "ticker": "eib",
+      "count": 193
+    },
+    {
+      "ticker": "fpt",
+      "count": 80
+    },
+    {
+      "ticker": "gas",
+      "count": 78
+    },
+    {
+      "ticker": "gmd",
+      "count": 193
+    },
+    {
+      "ticker": "gvr",
+      "count": 78
+    },
+    {
+      "ticker": "hdb",
+      "count": 78
+    },
+    {
+      "ticker": "hpg",
+      "count": 81
+    },
+    {
+      "ticker": "hsg",
+      "count": 193
+    },
+    {
+      "ticker": "kbc",
+      "count": 193
+    },
+    {
+      "ticker": "kdc",
+      "count": 193
+    },
+    {
+      "ticker": "kdh",
+      "count": 193
+    },
+    {
+      "ticker": "mbb",
+      "count": 79
+    },
+    {
+      "ticker": "msn",
+      "count": 80
+    },
+    {
+      "ticker": "mwg",
+      "count": 80
+    },
+    {
+      "ticker": "nt2",
+      "count": 193
+    },
+    {
+      "ticker": "nvl",
+      "count": 193
+    },
+    {
+      "ticker": "pdr",
+      "count": 193
+    },
+    {
+      "ticker": "plx",
+      "count": 78
+    },
+    {
+      "ticker": "pnj",
+      "count": 193
+    },
+    {
+      "ticker": "pow",
+      "count": 80
+    },
+    {
+      "ticker": "pvd",
+      "count": 193
+    },
+    {
+      "ticker": "ree",
+      "count": 193
+    },
+    {
+      "ticker": "sab",
+      "count": 78
+    },
+    {
+      "ticker": "sbt",
+      "count": 193
+    },
+    {
+      "ticker": "shb",
+      "count": 79
+    },
+    {
+      "ticker": "ssb",
+      "count": 39
+    },
+    {
+      "ticker": "ssi",
+      "count": 81
+    },
+    {
+      "ticker": "stb",
+      "count": 78
+    },
+    {
+      "ticker": "tcb",
+      "count": 69
+    },
+    {
+      "ticker": "tch",
+      "count": 193
+    },
+    {
+      "ticker": "tpb",
+      "count": 71
+    },
+    {
+      "ticker": "vcb",
+      "count": 78
+    },
+    {
+      "ticker": "vhm",
+      "count": 71
+    },
+    {
+      "ticker": "vib",
+      "count": 83
+    },
+    {
+      "ticker": "vic",
+      "count": 78
+    },
+    {
+      "ticker": "vjc",
+      "count": 78
+    },
+    {
+      "ticker": "vnm",
+      "count": 79
+    },
+    {
+      "ticker": "vpb",
+      "count": 78
+    },
+    {
+      "ticker": "vre",
+      "count": 78
+    }
+  ]
+}
