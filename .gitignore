@@ -6,16 +6,17 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# File dữ liệu, log và mô hình nặng
-data/
+# File dữ liệu tạm, log và mô hình nặng
 outputs/
 logs/
-*.csv
-*.parquet
 *.h5
 *.pkl
 *.pt
 *.pth
+
+# Cho phép file QC CSV, chặn các file CSV tạm khác
+*.csv
+!qc/*.csv
 
 # Secret & Config
 .env
