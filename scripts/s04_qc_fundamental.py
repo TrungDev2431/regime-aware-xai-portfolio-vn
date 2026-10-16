@@ -84,18 +84,42 @@ def main():
         "rows": len(w),
         "quarter_coverage_pct": round(len(w) / (len(UNIVERSE) * N_QUARTERS) * 100, 2),
         "pit_violations": int((w["available_date"] <= w["period_end"]).sum()),
+        "weekend_available_dates": int((w["available_date"].dt.dayofweek >= 5).sum()),
         "pct_regulatory_lag": round(float((w["date_source"] == "regulatory_lag").mean() * 100), 1),
         "balance_check_rows": int(bal_rows.sum()),
         "balance_check_pass_pct": round(float((w.loc[bal_rows, "bal_err"] < 0.01).mean() * 100), 2),
         "inf_values": int(np.isinf(df.select_dtypes("number")).sum().sum()),
         "duplicate_keys": int(df.duplicated(["ticker", "period_end"]).sum()),
         "cross_source_check_corporate": cross,
-        "core_non_null_pct": {c: round(float(w[c].notna().mean() * 100), 1)
-                              for c in ["total_assets", "total_equity", "net_income", "shares_outstanding",
-                                        "net_income_ttm", "ROE_ttm"]},
+        "core_non_null_pct": {
+            c: round(float(w[c].notna().mean() * 100), 1)
+            for c in [
+                "total_assets", "total_equity", "net_income", "shares_outstanding",
+                "net_income_ttm", "ROE_ttm", "operating_margin_ttm",
+                "revenue_growth_yoy", "net_income_growth_yoy", "asset_growth_yoy",
+                "debt_to_assets", "ocf_to_assets", "free_cash_flow_ttm",
+            ]
+            if c in w.columns
+        },
         "tickers_to_watch": qc.loc[(qc["balance_check_fail"] > 0) | (qc["missing_quarters"] > 0)
                                    | (qc["shares_missing_pct"] > 25), "ticker"].tolist(),
     }
+
+    # Verify valuation table if generated
+    val_path = os.path.join("data", "processed", "valuation_pit.parquet")
+    if os.path.exists(val_path):
+        v = pd.read_parquet(val_path)
+        summary["valuation_table"] = {
+            "path": val_path,
+            "rows": len(v),
+            "tickers": int(v["ticker"].nunique()),
+            "inf_values": int(np.isinf(v.select_dtypes("number")).sum().sum()),
+            "market_cap_non_null_pct": round(float(v["market_cap"].notna().mean() * 100), 1),
+            "PE_non_null_pct": round(float(v["PE"].notna().mean() * 100), 1),
+            "PB_non_null_pct": round(float(v["PB"].notna().mean() * 100), 1),
+            "EV_EBITDA_non_null_pct": round(float(v["EV_EBITDA"].notna().mean() * 100), 1),
+        }
+
     with open(os.path.join(QC_DIR, "fundamental_qc_summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2, ensure_ascii=False)
     print(json.dumps(summary, indent=2, ensure_ascii=False))

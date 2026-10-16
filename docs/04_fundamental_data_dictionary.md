@@ -84,14 +84,54 @@
 | `total_assets_avg` | Tổng tài sản bình quân 1 năm | `= (total_assets + total_assets_lag4) / 2` (lag 4 quý, khoảng cách 360–370 ngày). |
 | `ROE_ttm` | Tỷ suất sinh lời trên vốn CSH (TTM) | `= safe_div(net_income_ttm, total_equity_avg)`. |
 | `ROA_ttm` | Tỷ suất sinh lời trên tổng tài sản (TTM) | `= safe_div(net_income_ttm, total_assets_avg)`. |
-| `gross_margin_ttm` | Biên lợi nhuận gộp | `= safe_div(gross_profit_ttm, net_revenue_ttm)`. |
-| `net_margin_ttm` | Biên lợi nhuận ròng | `= safe_div(net_income_ttm, net_revenue_ttm)`. |
+| `gross_margin_ttm` | Biên lợi nhuận gộp | `= safe_div(gross_profit_ttm, net_revenue_ttm)` (`corporate`, `securities`). |
+| `operating_margin_ttm` | Biên lợi nhuận hoạt động | `= safe_div(operating_profit_ttm, net_revenue_ttm)` (`corporate`, `securities`). |
+| `net_margin_ttm` | Biên lợi nhuận ròng | `= safe_div(net_income_ttm, net_revenue_ttm)` (Bank: `= safe_div(net_income_ttm, bank_total_income_ttm)`). |
+| `eps_ttm` | Thu nhập trên mỗi cổ phiếu TTM | `= safe_div(net_income_ttm, shares_outstanding)`. |
+| `book_value_per_share` | Giá trị sổ sách mỗi cổ phiếu | `= safe_div(total_equity, shares_outstanding)`. |
 | `debt_to_equity` | Tỷ số Nợ trên Vốn CSH | `= safe_div(total_liabilities, total_equity)`. |
+| `debt_to_assets` | Tỷ số Nợ trên Tổng tài sản | `= safe_div(total_liabilities, total_assets)`. |
 | `equity_to_assets` | Tỷ số Vốn CSH trên Tổng tài sản | `= safe_div(total_equity, total_assets)`. |
 | `current_ratio` | Tỷ số thanh toán hiện hành | `= safe_div(current_assets, current_liabilities)` (chỉ áp dụng corporate). |
+| `interest_coverage` | Khả năng chi trả lãi vay | `= safe_div(operating_profit_ttm, interest_expenses_ttm.abs())` (`corporate`). |
 | `loan_to_deposit` | Tỷ lệ Dư nợ / Tiền gửi (LDR) | `= safe_div(customer_loans, customer_deposits)` (chỉ áp dụng ngân hàng). |
+| `cfo_to_net_income_ttm` | Chất lượng dòng tiền HĐKD | `= safe_div(cfo_ttm, net_income_ttm)`. |
+| `ocf_to_assets` | Tỷ suất dòng tiền trên tài sản | `= safe_div(cfo_ttm, total_assets_avg)`. |
+| `free_cash_flow_ttm` | Dòng tiền tự do TTM | `= cfo_ttm + cfi_ttm` (`corporate`, `securities`; Bank/Insurance = NaN). |
+| `fcf_margin_ttm` | Biên dòng tiền tự do | `= safe_div(free_cash_flow_ttm, net_revenue_ttm)`. |
+| `revenue_growth_yoy` | Tăng trưởng doanh thu quý YoY | So sánh quý $t$ với quý $t-4$ (Bank dùng `bank_total_income`, Insurance dùng `insurance_premium`). |
+| `revenue_ttm_growth_yoy` | Tăng trưởng doanh thu TTM YoY | So sánh doanh thu trượt 4 quý so với cùng kỳ năm trước. |
+| `net_income_growth_yoy` | Tăng trưởng lợi nhuận ròng YoY | `= safe_div(net_income - lag4, lag4)` (chỉ tính khi mẫu số kỳ trước $> 0$). |
+| `net_income_ttm_growth_yoy` | Tăng trưởng LNST TTM YoY | So sánh LNST trượt 12 tháng với cùng kỳ năm trước. |
+| `eps_growth_yoy` | Tăng trưởng EPS TTM YoY | So sánh EPS TTM với cùng kỳ năm trước. |
+| `asset_growth_yoy` | Tăng trưởng Tổng tài sản YoY | So sánh Tổng tài sản quý hiện tại với cùng kỳ năm trước. |
+| `equity_growth_yoy` | Tăng trưởng Vốn CSH YoY | So sánh Vốn chủ sở hữu quý hiện tại với cùng kỳ năm trước. |
+| `log_total_assets` | Quy mô tài sản kế toán | `= np.log(total_assets)` khi `total_assets > 0`. |
 
 *(Lưu ý về `safe_div`: Mọi mẫu số $\le 0$ hoặc thiếu dữ liệu đều cho kết quả `NaN`, không sinh ra `inf` hoặc giá trị âm méo mó).*
+
+---
+
+## 6. Bảng Định giá Hàng ngày (Daily Valuation PIT — `valuation_pit.parquet`)
+
+**Dataset Path:** `data/processed/valuation_pit.parquet`  
+**Level of Granularity:** (date, ticker)
+
+| Tên Cột | Mô Tả Kỹ Thuật | Nhóm Ngành Áp Dụng |
+|---|---|---|
+| `close_unadjusted` | Giá đóng cửa thực tế chưa điều chỉnh tại ngày giao dịch $t$ | Toàn bộ 49 mã |
+| `market_cap` | Vốn hóa thị trường `= shares_outstanding * close_unadjusted` | Toàn bộ 49 mã |
+| `log_market_cap` | Quy mô vốn hóa logarit `= log(market_cap)` | Toàn bộ 49 mã |
+| `enterprise_value` | Giá trị doanh nghiệp `= market_cap + total_liabilities - cash` | `corporate`, `securities` (Bank/Insurance = NaN) |
+| `PE` | Tỷ số Giá / Lợi nhuận `= safe_div(market_cap, net_income_ttm)` | Toàn bộ 49 mã (chỉ tính khi LNST TTM $> 0$) |
+| `PB` | Tỷ số Giá / Giá trị sổ sách `= safe_div(market_cap, total_equity)` | Toàn bộ 49 mã |
+| `PS` | Tỷ số Giá / Doanh thu `= safe_div(market_cap, net_revenue_ttm)` | `corporate`, `securities` (Bank/Insurance = NaN) |
+| `EV_EBITDA` | Tỷ số EV / Lợi nhuận HĐKD `= safe_div(enterprise_value, operating_profit_ttm)` | `corporate` (Bank/Insurance = NaN) |
+| `earnings_yield` | Tỷ suất lợi nhuận trên giá `= safe_div(net_income_ttm, market_cap)` | Toàn bộ 49 mã |
+| `book_to_market` | Tỷ lệ Giá trị sổ sách / Thị giá `= safe_div(total_equity, market_cap)` | Toàn bộ 49 mã |
+| `sales_to_price` | Doanh thu trên thị giá `= safe_div(net_revenue_ttm, market_cap)` | `corporate`, `securities` (Bank/Insurance = NaN) |
+| `FCF_yield` | Tỷ suất Dòng tiền tự do `= safe_div(free_cash_flow_ttm, market_cap)` | `corporate`, `securities` (Bank/Insurance = NaN) |
+| `stale_fundamental` | Cờ cảnh báo BCTC cũ quá 365 ngày (`date - available_date > 365 days`) | Toàn bộ 49 mã |
 
 ---
 

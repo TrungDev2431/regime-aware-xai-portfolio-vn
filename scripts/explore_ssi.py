@@ -1,4 +1,5 @@
-import requests, json
+import requests
+
 url = "https://fiin-fundamental.ssi.com.vn/FinancialStatement/DownloadStatement?language=vi&SecuritiesCode=FPT"
 headers = {"User-Agent": "Mozilla/5.0"}
 r = requests.get(url, headers=headers)

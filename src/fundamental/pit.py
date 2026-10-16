@@ -207,10 +207,53 @@ def mask_source_spikes(df: pd.DataFrame, cols: list[str], types: list[str],
     return df
 
 
-def assign_available_date(df: pd.DataFrame, quarterly_lag_days: int = 45) -> pd.DataFrame:
-    """available_date = period_end + regulatory lag. Recomputed per row (no fill across rows)."""
+def next_business_day(dates: pd.Series) -> pd.Series:
+    """Push Saturday (+2d) and Sunday (+1d) to Monday."""
+    dates = pd.to_datetime(dates).astype("datetime64[ns]")
+    dow = dates.dt.dayofweek
+    shift = pd.Series(0, index=dates.index, dtype="int64")
+    shift = shift.mask(dow == 5, 2).mask(dow == 6, 1)
+    return dates + pd.to_timedelta(shift, unit="D")
+
+
+def next_trading_day(dates: pd.Series, calendar: pd.DatetimeIndex | None = None) -> pd.Series:
+    """
+    Push dates to next valid trading day (if calendar covers the date) or next business day
+    (Saturday -> Monday +2d, Sunday -> Monday +1d).
+    Ensures Point-in-Time available_date is strictly >= original date and never on a weekend.
+    """
+    dates = pd.to_datetime(dates).astype("datetime64[ns]")
+    bday = next_business_day(dates)
+
+    if calendar is None or len(calendar) == 0:
+        return bday.astype("datetime64[ns]")
+
+    cal = pd.Series(pd.to_datetime(calendar).astype("datetime64[ns]")).sort_values().drop_duplicates().reset_index(drop=True)
+    cal_max = cal.iloc[-1]
+    cal_min = cal.iloc[0]
+
+    in_range = (dates >= cal_min) & (dates <= cal_max)
+    out = bday.copy()
+
+    if in_range.any():
+        sub_dates = dates[in_range]
+        idx = np.searchsorted(cal.values, sub_dates.values, side="left")
+        valid_idx = idx < len(cal)
+        snapped = pd.Series(cal.values[idx[valid_idx]], index=sub_dates.index[valid_idx])
+        out.loc[snapped.index] = snapped
+
+    return out.astype("datetime64[ns]")
+
+
+def assign_available_date(df: pd.DataFrame, quarterly_lag_days: int = 45,
+                          calendar: pd.DatetimeIndex | None = None) -> pd.DataFrame:
+    """
+    available_date = period_end + regulatory lag, aligned to next business/trading day.
+    Recomputed per row (no forward fill across rows to prevent look-ahead bias).
+    """
     df = df.copy()
-    df["available_date"] = df["period_end"] + pd.Timedelta(days=quarterly_lag_days)
+    base = df["period_end"] + pd.Timedelta(days=quarterly_lag_days)
+    df["available_date"] = next_trading_day(base, calendar=calendar)
     df["date_source"] = "regulatory_lag"
     return df
 

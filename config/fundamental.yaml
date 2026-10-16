@@ -5,4 +5,10 @@ date_range:
 lag_rules:
   quarterly_lag_days: 45
   annual_lag_days: 90
-source: "vnstock"
+source: "cafef_hybrid"
+dataset_version: "v1.0"
+schema_version: "1.0"
+raw_dir: "data/raw"
+processed_dir: "data/processed"
+features_dir: "data/features"
+qc_dir: "qc"

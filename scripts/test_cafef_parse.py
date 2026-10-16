@@ -1,6 +1,6 @@
+import pandas as pd
 import requests
 from bs4 import BeautifulSoup
-import pandas as pd
 
 url = "https://s.cafef.vn/bao-cao-tai-chinh/FPT/incsta/2024/3/0/0/ket-qua-hoat-dong-kinh-doanh.chn"
 headers = {"User-Agent": "Mozilla/5.0"}

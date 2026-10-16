@@ -1,7 +1,8 @@
-from playwright.sync_api import sync_playwright
+import io
+
 import pandas as pd
 from bs4 import BeautifulSoup
-import io
+from playwright.sync_api import sync_playwright
 
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)

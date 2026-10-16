@@ -6,7 +6,7 @@ IncomeStatement:
   "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ(20=10-11)": "gross_profit"
   "6. Doanh thu hoạt động tài chính": "financial_income"
   "7. Chi phí tài chính": "financial_expenses"
-  "'- Trong đó: Chi phí lãi vay": "interest_expenses"
+  "- Trong đó: Chi phí lãi vay": "interest_expenses"
   "8. Phần lãi lỗ trong công ty liên doanh, liên kết": "profit_from_associates"
   "9. Chi phí bán hàng": "selling_expenses"
   "10. Chi phí quản lý doanh nghiệp": "general_and_admin_expenses"

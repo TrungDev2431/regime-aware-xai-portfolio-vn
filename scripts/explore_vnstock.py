@@ -1,5 +1,5 @@
 import vnstock
-import pandas as pd
+
 
 def explore_vnstock():
     print(f"vnstock version: {getattr(vnstock, '__version__', 'unknown')}")
@@ -26,7 +26,7 @@ def explore_vnstock():
                     print(f"First 3 rows:\n{df.head(3)}")
                 else:
                     print("Empty DataFrame or None returned.")
-        except Exception as e:
+        except (OSError, RuntimeError, ValueError) as e:
             print(f"Error fetching {ticker}: {e}")
 
 if __name__ == "__main__":

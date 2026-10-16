@@ -1,16 +1,16 @@
 import os
 import sys
-import pandas as pd
-from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timezone
 
 # Add src to sys.path
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 
-from fundamental.io_utils import safe_write_raw, append_manifest, file_sha256
+import json
+
 from fundamental.config import load_config
 from fundamental.crawler import CafeFCrawler
-import json
+from fundamental.io_utils import append_manifest, file_sha256, safe_write_raw
+
 
 def get_crawled_keys(manifest_path):
     keys = set()
@@ -21,7 +21,7 @@ def get_crawled_keys(manifest_path):
                 for record in manifest:
                     if record.get("status") == "success":
                         keys.add(f'{record["ticker"]}_{record["statement"]}_{record.get("frequency", "Quarterly")}')
-            except:
+            except (json.JSONDecodeError, OSError):
                 pass
     return keys
 
@@ -65,38 +65,38 @@ def main():
                 print(f"\n--- Crawling {manifest_key} ---")
                 try:
                     df = crawler.fetch_report(ticker, report_type, frequency=freq, max_clicks=30)
-                except Exception as e:
+                except (OSError, RuntimeError, ValueError) as e:
                     print(f"Error crawling {manifest_key}: {e}")
                     append_manifest(manifest_path, {
                         "ticker": ticker, "statement": report_type, "frequency": freq,
                         "status": "error", "error": str(e), "source": "cafef",
-                        "downloaded_at": datetime.now().isoformat()
+                        "downloaded_at": datetime.now(timezone.utc).isoformat()
                     })
                     continue
-                    
+
                 if df.empty:
                     print(f"No data returned for {manifest_key}")
                     append_manifest(manifest_path, {
                         "ticker": ticker, "statement": report_type, "frequency": freq,
                         "status": "empty", "source": "cafef",
-                        "downloaded_at": datetime.now().isoformat()
+                        "downloaded_at": datetime.now(timezone.utc).isoformat()
                     })
                     continue
-                    
+
                 # Save to raw
                 file_name = f"{ticker}_{report_type}_{freq}.parquet"
                 file_path = os.path.join(raw_dir, file_name)
-                
+
                 # Make sure columns are strings
                 df.columns = df.columns.astype(str)
-                
-                # If file exists, we should not overwrite raw according to rules, but for crawler retry we can delete or skip. 
+
+                # If file exists, we should not overwrite raw according to rules, but for crawler retry we can delete or skip.
                 # safe_write_raw raises exception. Let's remove old if it was partial.
                 if os.path.exists(file_path):
                     os.remove(file_path)
-                    
+
                 safe_write_raw(df, file_path)
-                
+
                 # Update manifest
                 sha256_hash = file_sha256(file_path)
                 append_manifest(manifest_path, {
@@ -107,7 +107,7 @@ def main():
                     "file_path": file_path,
                     "row_count": len(df),
                     "source": "cafef",
-                    "downloaded_at": datetime.now().isoformat(),
+                    "downloaded_at": datetime.now(timezone.utc).isoformat(),
                     "sha256": sha256_hash
                 })
                 print(f"Saved {manifest_key} to {file_path}")

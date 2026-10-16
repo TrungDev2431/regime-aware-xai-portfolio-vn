@@ -14,7 +14,7 @@ import pandas as pd
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 from fundamental.config import load_config
-from fundamental.features import calculate_ratios, calculate_ttm
+from fundamental.features import calculate_growth_yoy, calculate_ratios, calculate_ttm
 from fundamental.pit import (
     FIN_TYPES,
     apply_statement_type,
@@ -65,13 +65,23 @@ def main():
     bank = df["statement_type"] == "bank"
     df.loc[bank, "total_liabilities"] = df.loc[bank, "total_assets"] - df.loc[bank, "total_equity"]
     df = clean_share_capital(df)
-    df = assign_available_date(df, lag)
+    cal_path = os.path.join("data", "raw", "market", "index_daily.parquet")
+    calendar = None
+    if os.path.exists(cal_path):
+        try:
+            cal_df = pd.read_parquet(cal_path)
+            calendar = pd.DatetimeIndex(cal_df["date"])
+        except (OSError, ValueError, KeyError):
+            calendar = None
+
+    df = assign_available_date(df, lag, calendar=calendar)
 
     # Shares reconstructed from charter capital (par 10,000 VND); invalid -> NaN
     df["shares_outstanding"] = (df["share_capital"] / PAR_VALUE).where(df["share_capital"] > 0)
 
     df = calculate_ttm(df, FLOW_ITEMS)
     df = calculate_ratios(df)
+    df = calculate_growth_yoy(df)
 
     # Drop raw summary helper columns from the published table
     df = df.drop(columns=[c for c in df.columns if c.startswith("sum_")])
@@ -89,9 +99,11 @@ def main():
 
     out1 = os.path.join(processed_dir, "fundamental_pit.parquet")
     out2 = os.path.join(features_dir, "fundamental_features.parquet")
+    out3 = os.path.join(processed_dir, "fundamental_features.parquet")
     df.to_parquet(out1, index=False)
     df.to_parquet(out2, index=False)
-    print(f"Saved {out1}\nSaved {out2}")
+    df.to_parquet(out3, index=False)
+    print(f"Saved {out1}\nSaved {out2}\nSaved {out3}")
 
 
 if __name__ == "__main__":

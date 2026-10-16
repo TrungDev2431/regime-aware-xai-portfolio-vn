@@ -1,13 +1,14 @@
+import glob
 import os
 import sys
-import yaml
+
 import pandas as pd
-from pathlib import Path
-import glob
+import yaml
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 from fundamental.config import load_config
 from fundamental.processing import standardize_dataframe
+
 
 def main():
     config = load_config()
@@ -42,7 +43,7 @@ def main():
             ticker = os.path.basename(file).split("_")[0]
             try:
                 df = pd.read_parquet(file)
-            except Exception as e:
+            except (OSError, ValueError, KeyError) as e:
                 print(f"Error reading {file}: {e}")
                 continue
                 
