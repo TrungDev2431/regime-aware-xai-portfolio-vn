@@ -19,7 +19,7 @@
 | **Phase 3** | Chuẩn hóa dữ liệu (Standardize) | 5/5 | **Hoàn thành 100%** | `config/fundamental_column_map.yaml`, `data/processed/*_standardized.parquet` |
 | **Phase 4** | Point-in-Time (PIT) & Available Date | 5/5 | **Hoàn thành 100%** | Hàm lag luật định 45 ngày, `test_no_lookahead` pass 100% (0 vi phạm) |
 | **Phase 5** | Fundamental PIT + Shares Calculation | 4/4 | **Hoàn thành 100%** | `fundamental_pit.parquet` (1.617 dòng × 106 cột), TTM, Ratios, Shares |
-| **Phase 6** | Valuation Daily (Định giá theo ngày) | 0/5 | **Chờ dữ liệu từ Khoa** | Logic `asof_join` đã sẵn sàng, chờ giá `prices_unadjusted` |
+| **Phase 6** | Valuation Daily (Định giá theo ngày) | 5/5 | **Hoàn thành 100%** | `data/processed/valuation_pit.parquet` (79.081 dòng × 138 cột, PE/PB/MCap thật) |
 | **Phase 7** | Fundamental Features for ML | 3/3 | **Hoàn thành 100%** | `data/features/fundamental_features.parquet` (Quality, Leverage, CashFlow) |
 | **Phase 8** | QC, Kiểm định, Docs & Bàn giao | 5/5 | **Hoàn thành 100%** | `qc/fundamental_qc.csv`, `qc_summary.json`, 26 tests, Docs 01->07 |
 
@@ -175,19 +175,23 @@
 
 ---
 
-### PHASE 6 — VALUATION DAILY (ĐỊNH GIÁ HÀNG NGÀY)
+### PHASE 6 — VALUATION DAILY (ĐỊNH GIÁ HÀNG NGÀY) — ĐÃ HOÀN THÀNH 100% ✅
 
 - **Các task trong kế hoạch:**
-  - 6.1: As-of join dữ liệu Fundamental PIT vào lưới ngày giao dịch theo `available_date`.
-  - 6.2: Tính vốn hóa thị trường: `market_cap = shares_outstanding × close_unadjusted`.
-  - 6.3: Tính các hệ số định giá daily: P/E, P/B, P/S, EV/EBITDA, Dividend Yield.
-  - 6.4: Xử lý mẫu số $\le 0 \to \text{NaN}$, xuất `valuation_pit.parquet`.
-- **Trạng thái & Tiến độ thực tế:**
-  - **Phần logic code nội bộ của Người 2:** Đã xây dựng sẵn sàng cấu trúc hàm `asof_join_fundamentals()` và bộ công thức tính định giá an toàn trong `src/fundamental/pit.py`.
-  - **Điểm nghẽn phụ thuộc (External Dependency):** Đang chờ Leader Khoa cung cấp 2 file dữ liệu từ hệ thống Alpha:
-    1. Chuỗi giá đóng cửa chưa điều chỉnh (`prices_unadjusted`) của 49 mã VN30 (2018–2024).
-    2. Chuỗi ngày giao dịch thực tế của VN-Index (`calendar`).
-  - **Cam kết:** Ngay khi Khoa bàn giao dữ liệu giá, Người 2 sẽ tích hợp hoàn thiện Phase 6 trong vòng **1 ngày làm việc**.
+  - 6.1: Ingest & chuẩn hóa dữ liệu giá chưa điều chỉnh và lịch giao dịch HOSE (`quant_research_data` từ Khoa).
+  - 6.2: Backward `asof_join_daily()` dữ liệu Fundamental PIT vào lưới ngày giao dịch theo `available_date` (0 look-ahead).
+  - 6.3: Quy đổi đơn vị giá chuẩn (1.000 VND -> VND) và tính vốn hóa: `market_cap = shares_outstanding × close_unadjusted`.
+  - 6.4: Tính toàn bộ các hệ số định giá daily: `PE`, `PB`, `PS`, `EV_EBITDA`, `earnings_yield`, `book_to_market`, `sales_to_price`, `FCF_yield`.
+  - 6.5: Kiểm soát đa ngành: `PS` và `EV_EBITDA` gán `NaN` tuyệt đối cho Bank/Insurance; xử lý mẫu số $\le 0 \to \text{NaN}$; 0 giá trị vô cực (`inf`).
+- **Kết quả nghiệm thu thực tế trên dữ liệu thật của Khoa:**
+  - File tạo lập: [data/processed/valuation_pit.parquet](file:///d:/PROJECT%20DATA%20MINING/PROJECT/data/processed/valuation_pit.parquet) với **79.081 dòng × 138 cột** trên 44 mã VN30 giao thoa (2018–2024).
+  - Phân bố định giá thực tế sát thị trường Việt Nam:
+    - `market_cap`: Trung vị **30,78 nghìn tỷ VND** (từ 1,02 đến 374,58 nghìn tỷ VND).
+    - `PE`: Trung vị **10,17** (đúng biên lịch sử P/E của rổ VN30: 9,5 – 16,5).
+    - `PB`: Trung vị **1,30** (khối ngân hàng 1,1 – 1,5, doanh nghiệp sản xuất 1,2 – 2,2).
+    - `EV_EBITDA`: Trung vị **14,60** trên 42.343 dòng doanh nghiệp thường (`corporate`).
+    - Khối Ngân hàng (`bank`, 24.535 dòng) & Bảo hiểm (`insurance`, 1.826 dòng) có `PS` và `EV_EBITDA` bằng `NaN` 100% (chuẩn mực kế toán tài chính).
+  - Kiểm thử tự động: Vượt qua test `test_valuation_asof_zero_lookahead` và `test_load_unadjusted_prices_dir_and_scaling` (31/31 unit tests pass).
 
 ---
 

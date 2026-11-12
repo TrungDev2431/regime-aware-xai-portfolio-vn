@@ -1,0 +1,914 @@
+{
+  "generated_at": "2026-09-30T11:10:15.804728",
+  "range": [
+    "2018-01-01",
+    "2024-12-31"
+  ],
+  "sections": {
+    "01_stock_vn30": {
+      "ok": 49,
+      "fallback": [
+        "acb"
+      ],
+      "fail": {},
+      "details": {
+        "acb": {
+          "rows": 1827,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1m_agg"
+        },
+        "bcm": {
+          "rows": 1790,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "bid": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "bmp": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "bvh": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "cii": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "ctd": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "ctg": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "dhg": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "dpm": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "eib": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "fpt": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "gas": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "gmd": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "gvr": {
+          "rows": 1770,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "hdb": {
+          "rows": 1823,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "hpg": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "hsg": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "kbc": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "kdc": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "kdh": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "mbb": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "msn": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "mwg": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "nt2": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "nvl": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "pdr": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "plx": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "pnj": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "pow": {
+          "rows": 1781,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "pvd": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "ree": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "sab": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "sbt": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "shb": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "ssb": {
+          "rows": 985,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "ssi": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "stb": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "tcb": {
+          "rows": 1717,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "tch": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "tpb": {
+          "rows": 1749,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vcb": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vhm": {
+          "rows": 1729,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vib": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vic": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vjc": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vnm": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vpb": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vre": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        }
+      }
+    },
+    "02_index_vn": {
+      "ok": 4,
+      "fail": {},
+      "details": {
+        "vnindex": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vn30": {
+          "rows": 1748,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vn30f1m": {
+          "rows": 1745,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vn30f1m_raw": {
+          "rows": 1745,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        }
+      }
+    },
+    "03_index_global": {
+      "ok": 10,
+      "fail": {},
+      "details": {
+        "sp500": {
+          "rows": 1761,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "nasdaq": {
+          "rows": 1990,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "dji": {
+          "rows": 1761,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "dxy": {
+          "rows": 1761,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "kospi": {
+          "rows": 1770,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "nikkei": {
+          "rows": 1751,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "hsi": {
+          "rows": 1826,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "vxx": {
+          "rows": 1745,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "if1": {
+          "rows": 968,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "oxy": {
+          "rows": 1761,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        }
+      }
+    },
+    "04_commodity": {
+      "ok": 2,
+      "fail": {},
+      "details": {
+        "xauusd": {
+          "rows": 2170,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        },
+        "xauusdt": {
+          "rows": 2556,
+          "cols": [
+            "datetime",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "value"
+          ],
+          "src": "1d"
+        }
+      }
+    },
+    "05_macro": {
+      "ok": 2,
+      "fail": {},
+      "details": {
+        "rate_lsqd": {
+          "rows": 1689,
+          "cols": [
+            "datetime",
+            "rate"
+          ],
+          "src": "special"
+        },
+        "fx_usdvnd": {
+          "rows": 2055,
+          "cols": [
+            "datetime",
+            "rate"
+          ],
+          "src": "special"
+        }
+      }
+    },
+    "06_universe": {
+      "rows": 1748,
+      "cols": [
+        "datetime",
+        "stock",
+        "close",
+        "weight_percent"
+      ],
+      "src": "special"
+    }
+  },
+  "elapsed_sec": 42.6
+}

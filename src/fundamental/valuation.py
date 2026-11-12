@@ -19,13 +19,27 @@ FINANCIAL_SECTORS = {"bank", "insurance"}
 def load_unadjusted_prices(price_path: str | Path, tickers: list[str] | None = None) -> pd.DataFrame:
     """
     Load unadjusted daily prices and standardize to schema: (date, ticker, close_unadjusted).
-    Ensures date is datetime64[ns], prices > 0, and panel is sorted by (date, ticker).
+    Ensures date is datetime64[ns], prices in VND > 0, and panel is sorted by (date, ticker).
+    Supports single .parquet / .csv file or directory of per-ticker .parquet files.
     """
     p = Path(price_path)
     if not p.exists():
         raise FileNotFoundError(f"Price file not found: {price_path}")
 
-    if p.suffix == ".parquet":
+    if p.is_dir():
+        dfs = []
+        for f in p.glob("*.parquet"):
+            t_name = f.stem.upper().strip()
+            if tickers and t_name not in set(tickers):
+                continue
+            df_t = pd.read_parquet(f)
+            if "ticker" not in df_t.columns and "symbol" not in df_t.columns:
+                df_t["ticker"] = t_name
+            dfs.append(df_t)
+        if not dfs:
+            raise ValueError(f"No matching parquet files found in directory: {p}")
+        df = pd.concat(dfs, ignore_index=True)
+    elif p.suffix == ".parquet":
         df = pd.read_parquet(p)
     elif p.suffix in (".csv", ".txt"):
         df = pd.read_csv(p)
@@ -36,7 +50,7 @@ def load_unadjusted_prices(price_path: str | Path, tickers: list[str] | None = N
     col_map = {}
     for c in df.columns:
         clow = c.lower().strip()
-        if clow in ("date", "tradingdate", "time"):
+        if clow in ("date", "tradingdate", "time", "datetime"):
             col_map[c] = "date"
         elif clow in ("ticker", "symbol", "code"):
             col_map[c] = "ticker"
@@ -55,6 +69,12 @@ def load_unadjusted_prices(price_path: str | Path, tickers: list[str] | None = N
     df["date"] = pd.to_datetime(df["date"])
     df["ticker"] = df["ticker"].astype(str).str.upper().str.strip()
     df["close_unadjusted"] = pd.to_numeric(df["close_unadjusted"], errors="coerce")
+
+    # If prices are quoted in 1,000 VND (e.g. typical VN market boards with median < 1,000 like 10.5 to 150.0),
+    # scale to VND (đồng) so that market_cap = shares * price is in VND, matching financial statement items.
+    valid_close = df["close_unadjusted"].dropna()
+    if not valid_close.empty and valid_close.median() < 1000:
+        df["close_unadjusted"] = df["close_unadjusted"] * 1000.0
 
     if tickers:
         valid_set = set(tickers)

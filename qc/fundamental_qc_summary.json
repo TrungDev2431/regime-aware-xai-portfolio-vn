@@ -60,12 +60,12 @@
   ],
   "valuation_table": {
     "path": "data\\processed\\valuation_pit.parquet",
-    "rows": 89474,
-    "tickers": 49,
+    "rows": 79081,
+    "tickers": 44,
     "inf_values": 0,
-    "market_cap_non_null_pct": 88.3,
-    "PE_non_null_pct": 72.6,
-    "PB_non_null_pct": 87.0,
-    "EV_EBITDA_non_null_pct": 47.4
+    "market_cap_non_null_pct": 93.2,
+    "PE_non_null_pct": 88.4,
+    "PB_non_null_pct": 92.3,
+    "EV_EBITDA_non_null_pct": 53.5
   }
 }

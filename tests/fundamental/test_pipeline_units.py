@@ -261,3 +261,33 @@ def test_valuation_asof_zero_lookahead():
     assert val.loc[3, "fiscal_period"] == "2023Q2"
     assert val.loc[3, "PE"] == pytest.approx(1500.0 / 60.0)
 
+
+def test_load_unadjusted_prices_dir_and_scaling(tmp_path):
+    from fundamental.valuation import load_unadjusted_prices
+    # Create mock per-ticker parquet files mimicking Khoa's Alpha files
+    sub_dir = tmp_path / "prices_dir"
+    sub_dir.mkdir()
+
+    # acb: prices in thousands VND (median ~20.0)
+    df_acb = pd.DataFrame({
+        "datetime": [pd.Timestamp("2023-01-03"), pd.Timestamp("2023-01-04")],
+        "open": [19.5, 20.0],
+        "high": [20.2, 20.5],
+        "low": [19.4, 19.9],
+        "close": [20.0, 20.5],
+        "volume": [1000.0, 2000.0],
+        "value": [20000.0, 41000.0],
+    })
+    df_acb.to_parquet(sub_dir / "acb.parquet")
+
+    # Load from directory
+    loaded = load_unadjusted_prices(sub_dir)
+    assert len(loaded) == 2
+    assert "ticker" in loaded.columns
+    assert (loaded["ticker"] == "ACB").all()
+    assert "date" in loaded.columns
+    # Auto-scale check: 20.0 * 1000 = 20,000.0 VND
+    assert loaded["close_unadjusted"].iloc[0] == 20000.0
+    assert loaded["close_unadjusted"].iloc[1] == 20500.0
+
+

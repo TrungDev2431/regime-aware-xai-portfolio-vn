@@ -1,0 +1,241 @@
+{
+  "missing_dates": [
+    {
+      "ticker": "acb",
+      "missing": 8
+    },
+    {
+      "ticker": "bcm",
+      "missing": 60
+    },
+    {
+      "ticker": "bvh",
+      "missing": 2
+    },
+    {
+      "ticker": "ctd",
+      "missing": 1
+    },
+    {
+      "ticker": "dhg",
+      "missing": 2
+    },
+    {
+      "ticker": "dpm",
+      "missing": 1
+    },
+    {
+      "ticker": "eib",
+      "missing": 2
+    },
+    {
+      "ticker": "gvr",
+      "missing": 71
+    },
+    {
+      "ticker": "hdb",
+      "missing": 4
+    },
+    {
+      "ticker": "hsg",
+      "missing": 1
+    },
+    {
+      "ticker": "kdc",
+      "missing": 1
+    },
+    {
+      "ticker": "msn",
+      "missing": 1
+    },
+    {
+      "ticker": "mwg",
+      "missing": 1
+    },
+    {
+      "ticker": "nvl",
+      "missing": 1
+    },
+    {
+      "ticker": "pow",
+      "missing": 47
+    },
+    {
+      "ticker": "pvd",
+      "missing": 2
+    },
+    {
+      "ticker": "sab",
+      "missing": 2
+    },
+    {
+      "ticker": "sbt",
+      "missing": 1
+    },
+    {
+      "ticker": "shb",
+      "missing": 16
+    },
+    {
+      "ticker": "ssb",
+      "missing": 842
+    },
+    {
+      "ticker": "ssi",
+      "missing": 1
+    },
+    {
+      "ticker": "tch",
+      "missing": 3
+    },
+    {
+      "ticker": "tpb",
+      "missing": 78
+    },
+    {
+      "ticker": "vhm",
+      "missing": 99
+    },
+    {
+      "ticker": "vib",
+      "missing": 6
+    },
+    {
+      "ticker": "vic",
+      "missing": 1
+    },
+    {
+      "ticker": "vnm",
+      "missing": 1
+    },
+    {
+      "ticker": "vpb",
+      "missing": 1
+    },
+    {
+      "ticker": "vre",
+      "missing": 1
+    }
+  ],
+  "negative": [],
+  "zero_volume": [
+    {
+      "ticker": "acb",
+      "count": 82
+    },
+    {
+      "ticker": "bcm",
+      "count": 114
+    },
+    {
+      "ticker": "bvh",
+      "count": 78
+    },
+    {
+      "ticker": "ctd",
+      "count": 193
+    },
+    {
+      "ticker": "dhg",
+      "count": 193
+    },
+    {
+      "ticker": "dpm",
+      "count": 193
+    },
+    {
+      "ticker": "eib",
+      "count": 193
+    },
+    {
+      "ticker": "gvr",
+      "count": 78
+    },
+    {
+      "ticker": "hdb",
+      "count": 78
+    },
+    {
+      "ticker": "hsg",
+      "count": 193
+    },
+    {
+      "ticker": "kdc",
+      "count": 193
+    },
+    {
+      "ticker": "msn",
+      "count": 80
+    },
+    {
+      "ticker": "mwg",
+      "count": 80
+    },
+    {
+      "ticker": "nvl",
+      "count": 193
+    },
+    {
+      "ticker": "pow",
+      "count": 80
+    },
+    {
+      "ticker": "pvd",
+      "count": 193
+    },
+    {
+      "ticker": "sab",
+      "count": 78
+    },
+    {
+      "ticker": "sbt",
+      "count": 193
+    },
+    {
+      "ticker": "shb",
+      "count": 79
+    },
+    {
+      "ticker": "ssb",
+      "count": 39
+    },
+    {
+      "ticker": "ssi",
+      "count": 81
+    },
+    {
+      "ticker": "tch",
+      "count": 193
+    },
+    {
+      "ticker": "tpb",
+      "count": 71
+    },
+    {
+      "ticker": "vhm",
+      "count": 71
+    },
+    {
+      "ticker": "vib",
+      "count": 83
+    },
+    {
+      "ticker": "vic",
+      "count": 78
+    },
+    {
+      "ticker": "vnm",
+      "count": 79
+    },
+    {
+      "ticker": "vpb",
+      "count": 78
+    },
+    {
+      "ticker": "vre",
+      "count": 78
+    }
+  ],
+  "extreme_returns": [],
+  "ohlc_violations": []
+}

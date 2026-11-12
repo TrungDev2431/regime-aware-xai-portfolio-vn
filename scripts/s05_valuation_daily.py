@@ -46,6 +46,7 @@ def find_price_source() -> Path | None:
     candidates = [
         Path("data/external_inputs/prices_unadjusted.parquet"),
         Path("data/external_inputs/prices_unadjusted.csv"),
+        Path("data/quant_research_data/01_stock_vn30_orig_unadjusted"),
         Path("data/external_inputs/01_stock_vn30_orig_unadjusted"),
         Path("../quant_research_data/01_stock_vn30_orig_unadjusted"),
     ]
