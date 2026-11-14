@@ -1,10 +1,59 @@
 {
-  "generated_at": "2026-10-15T22:16:28.803179",
+  "generated_at": "2026-11-14T21:44:37.137726",
   "total_tickers_audited": 49,
+  "transition_reconciliation_summary": {
+    "empirical_applied": 102,
+    "initial_listing_bar_no_fix_needed": 1
+  },
+  "missing_dates_classification_summary": {
+    "pre_listing": 0,
+    "post_delisting": 0,
+    "transition_bar": 102,
+    "non_trading_or_suspended": 0,
+    "unresolved": 0,
+    "total": 102
+  },
+  "zero_volume_classification_summary": {
+    "pre_listing": 0,
+    "post_delisting": 0,
+    "non_trading_or_suspended": 6008,
+    "source_artifact": 0,
+    "valid_zero_volume": 0,
+    "unresolved": 0,
+    "total": 6008
+  },
+  "duplicate_dates_summary": {
+    "duplicate_groups": 0,
+    "total_duplicate_rows": 0,
+    "extra_rows_dropped": 0,
+    "affected_tickers": [],
+    "retained_row_policy": "sort_values('datetime') + drop_duplicates(subset=['datetime'], keep='first')"
+  },
+  "schema_null_inf_summary": {
+    "files_inspected": 54,
+    "files_passed": 53,
+    "files_with_failures": 1,
+    "total_failures": 1,
+    "failures_by_check": {
+      "null_value": 1
+    }
+  },
+  "vn30_membership_summary": {
+    "sources_inspected": 2,
+    "has_verified_historical_membership": false,
+    "survivorship_bias_risk": true,
+    "verdicts": {
+      "06_universe/sector_mapping.parquet": "NOT_A_MEMBERSHIP_TABLE",
+      "06_universe/weight_vn30.parquet": "UNVERIFIED_SINGLE_TICKER_PER_DATE"
+    }
+  },
   "true_missing_dates": [
     {
       "ticker": "acb",
       "count": 8,
+      "classifications": {
+        "transition_bar": 8
+      },
       "sample_dates": [
         "2018-04-27",
         "2018-05-29",
@@ -14,6 +63,9 @@
     {
       "ticker": "bcm",
       "count": 24,
+      "classifications": {
+        "transition_bar": 24
+      },
       "sample_dates": [
         "2018-02-26",
         "2018-03-06",
@@ -23,6 +75,9 @@
     {
       "ticker": "bvh",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2020-02-03",
         "2020-03-23"
@@ -31,6 +86,9 @@
     {
       "ticker": "ctd",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2020-03-12"
       ]
@@ -38,6 +96,9 @@
     {
       "ticker": "dhg",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2019-06-28",
         "2020-03-27"
@@ -46,6 +107,9 @@
     {
       "ticker": "dpm",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-10-10"
       ]
@@ -53,6 +117,9 @@
     {
       "ticker": "eib",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2021-07-12",
         "2022-11-07"
@@ -61,6 +128,9 @@
     {
       "ticker": "gvr",
       "count": 15,
+      "classifications": {
+        "transition_bar": 15
+      },
       "sample_dates": [
         "2018-04-06",
         "2018-06-19",
@@ -70,6 +140,9 @@
     {
       "ticker": "hdb",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2020-03-30"
       ]
@@ -77,6 +150,9 @@
     {
       "ticker": "hsg",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-10-31"
       ]
@@ -84,6 +160,9 @@
     {
       "ticker": "kdc",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2021-11-30"
       ]
@@ -91,6 +170,9 @@
     {
       "ticker": "msn",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2019-06-24"
       ]
@@ -98,6 +180,9 @@
     {
       "ticker": "mwg",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2020-03-30"
       ]
@@ -105,6 +190,9 @@
     {
       "ticker": "nvl",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-11-29"
       ]
@@ -112,6 +200,9 @@
     {
       "ticker": "pow",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2018-07-19",
         "2018-12-24"
@@ -120,6 +211,9 @@
     {
       "ticker": "pvd",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2018-02-12",
         "2023-10-31"
@@ -128,6 +222,9 @@
     {
       "ticker": "sab",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2018-03-16",
         "2018-05-31"
@@ -136,6 +233,9 @@
     {
       "ticker": "sbt",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2020-03-27"
       ]
@@ -143,6 +243,9 @@
     {
       "ticker": "shb",
       "count": 16,
+      "classifications": {
+        "transition_bar": 16
+      },
       "sample_dates": [
         "2018-06-04",
         "2018-06-05",
@@ -152,6 +255,9 @@
     {
       "ticker": "ssb",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2021-06-10"
       ]
@@ -159,6 +265,9 @@
     {
       "ticker": "ssi",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-11-16"
       ]
@@ -166,6 +275,9 @@
     {
       "ticker": "tch",
       "count": 3,
+      "classifications": {
+        "transition_bar": 3
+      },
       "sample_dates": [
         "2018-07-30",
         "2018-09-11",
@@ -175,6 +287,9 @@
     {
       "ticker": "tpb",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-10-11"
       ]
@@ -182,6 +297,9 @@
     {
       "ticker": "vhm",
       "count": 2,
+      "classifications": {
+        "transition_bar": 2
+      },
       "sample_dates": [
         "2020-03-23",
         "2020-04-06"
@@ -190,6 +308,9 @@
     {
       "ticker": "vib",
       "count": 6,
+      "classifications": {
+        "transition_bar": 6
+      },
       "sample_dates": [
         "2018-05-28",
         "2020-03-09",
@@ -199,6 +320,9 @@
     {
       "ticker": "vic",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2020-03-23"
       ]
@@ -206,6 +330,9 @@
     {
       "ticker": "vnm",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-06-09"
       ]
@@ -213,6 +340,9 @@
     {
       "ticker": "vpb",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-10-12"
       ]
@@ -220,6 +350,9 @@
     {
       "ticker": "vre",
       "count": 1,
+      "classifications": {
+        "transition_bar": 1
+      },
       "sample_dates": [
         "2022-10-11"
       ]
@@ -231,199 +364,369 @@
   "zero_volume_abnormal": [
     {
       "ticker": "acb",
-      "count": 82
+      "count": 82,
+      "classifications": {
+        "non_trading_or_suspended": 82
+      }
     },
     {
       "ticker": "bcm",
-      "count": 114
+      "count": 114,
+      "classifications": {
+        "non_trading_or_suspended": 114
+      }
     },
     {
       "ticker": "bid",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "bmp",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "bvh",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "cii",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "ctd",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "ctg",
-      "count": 79
+      "count": 79,
+      "classifications": {
+        "non_trading_or_suspended": 79
+      }
     },
     {
       "ticker": "dhg",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "dpm",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "eib",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "fpt",
-      "count": 80
+      "count": 80,
+      "classifications": {
+        "non_trading_or_suspended": 80
+      }
     },
     {
       "ticker": "gas",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "gmd",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "gvr",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "hdb",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "hpg",
-      "count": 81
+      "count": 81,
+      "classifications": {
+        "non_trading_or_suspended": 81
+      }
     },
     {
       "ticker": "hsg",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "kbc",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "kdc",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "kdh",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "mbb",
-      "count": 79
+      "count": 79,
+      "classifications": {
+        "non_trading_or_suspended": 79
+      }
     },
     {
       "ticker": "msn",
-      "count": 80
+      "count": 80,
+      "classifications": {
+        "non_trading_or_suspended": 80
+      }
     },
     {
       "ticker": "mwg",
-      "count": 80
+      "count": 80,
+      "classifications": {
+        "non_trading_or_suspended": 80
+      }
     },
     {
       "ticker": "nt2",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "nvl",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "pdr",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "plx",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "pnj",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "pow",
-      "count": 80
+      "count": 80,
+      "classifications": {
+        "non_trading_or_suspended": 80
+      }
     },
     {
       "ticker": "pvd",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "ree",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "sab",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "sbt",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "shb",
-      "count": 79
+      "count": 79,
+      "classifications": {
+        "non_trading_or_suspended": 79
+      }
     },
     {
       "ticker": "ssb",
-      "count": 39
+      "count": 39,
+      "classifications": {
+        "non_trading_or_suspended": 39
+      }
     },
     {
       "ticker": "ssi",
-      "count": 81
+      "count": 81,
+      "classifications": {
+        "non_trading_or_suspended": 81
+      }
     },
     {
       "ticker": "stb",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "tcb",
-      "count": 69
+      "count": 69,
+      "classifications": {
+        "non_trading_or_suspended": 69
+      }
     },
     {
       "ticker": "tch",
-      "count": 193
+      "count": 193,
+      "classifications": {
+        "non_trading_or_suspended": 193
+      }
     },
     {
       "ticker": "tpb",
-      "count": 71
+      "count": 71,
+      "classifications": {
+        "non_trading_or_suspended": 71
+      }
     },
     {
       "ticker": "vcb",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "vhm",
-      "count": 71
+      "count": 71,
+      "classifications": {
+        "non_trading_or_suspended": 71
+      }
     },
     {
       "ticker": "vib",
-      "count": 83
+      "count": 83,
+      "classifications": {
+        "non_trading_or_suspended": 83
+      }
     },
     {
       "ticker": "vic",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "vjc",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "vnm",
-      "count": 79
+      "count": 79,
+      "classifications": {
+        "non_trading_or_suspended": 79
+      }
     },
     {
       "ticker": "vpb",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     },
     {
       "ticker": "vre",
-      "count": 78
+      "count": 78,
+      "classifications": {
+        "non_trading_or_suspended": 78
+      }
     }
-  ]
+  ],
+  "downstream_qc_summary": {
+    "checks_performed": 8,
+    "critical_failures": 0,
+    "warnings": 2,
+    "info_expected": 6
+  },
+  "empirical_factor_audit_summary": {
+    "total_factors_audited": 102,
+    "status_counts": {
+      "single_bar_structurally_valid_unverified": 88,
+      "consecutive_gap_locally_reconciled": 14,
+      "requires_external_corporate_action_source": 0,
+      "unresolved": 0
+    },
+    "corporate_action_verified": false,
+    "suitable_for_exploratory_analysis": true,
+    "suitable_for_official_backtesting": false
+  },
+  "freeze_gate": {
+    "exploratory_status": "EXPLORATORY_ANALYSIS_ALLOWED",
+    "official_freeze_status": "OFFICIAL_BACKTEST_BLOCKED",
+    "data_frozen_for_official_backtest": false
+  }
 }

@@ -1,0 +1,3 @@
+source_file,dataset_role,rows,unique_dates,unique_tickers,has_effective_dates,is_full_constituent_panel,verdict,notes
+06_universe/sector_mapping.parquet,static_sector_metadata,49,0,49,False,False,NOT_A_MEMBERSHIP_TABLE,Static 49-ticker sector mapping without datetime or effective dates
+06_universe/weight_vn30.parquet,vn30_weight_sample,1748,1748,48,False,False,UNVERIFIED_SINGLE_TICKER_PER_DATE,1748 rows across 1748 unique dates (avg 1.00 tickers/date); not a 30-constituent daily membership panel

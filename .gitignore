@@ -17,6 +17,18 @@ logs/
 *.pt
 *.pth
 
+# Auditable QC artifacts
+!src/qc/*.csv
+
+# Local AI agent configuration
+AGENTS.md
+GEMINI.md
+.agents/
+.gemini/
+*.agent.md
+*.prompt.md
+*.instructions.md
+
 # Secret & Config
 .env
 .DS_Store

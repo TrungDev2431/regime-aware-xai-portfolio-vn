@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-11-14T21:44:42.188932",
+  "exploratory_status": "EXPLORATORY_ANALYSIS_ALLOWED",
+  "official_freeze_status": "OFFICIAL_BACKTEST_BLOCKED",
+  "data_frozen_for_official_backtest": false,
+  "internal_qc_passed": true,
+  "passed_internal_qc_checks": [
+    "49/49 core tickers audited (0 negative values, 0 OHLC violations, 0 extreme returns >15%)",
+    "Transition reconciliation: 102 empirical_applied, 1 initial_listing_bar_no_fix_needed (GVR 2018-03-21), 0 missing_fix_in_csv",
+    "Missing dates: 102/102 classified as transition_bar, 0 unresolved",
+    "Zero-volume rows: 6,008/6,008 classified as non_trading_or_suspended, 0 unresolved",
+    "Duplicate dates: 0 duplicate groups/rows before deduplication",
+    "Schema/null/inf audit: 53/54 files PASS (1 INFO null on ret in _transition_events.parquet)",
+    "Downstream QC: 0 critical failures (MA200 warmup=200d, 0 post-warmup nulls)",
+    "Empirical factor accounting: 88 single_bar_structurally_valid_unverified + 14 consecutive_gap_locally_reconciled = 102 (0 unresolved)"
+  ],
+  "accepted_limitations": [
+    "6,008 non_trading_or_suspended zero-volume rows (6.82%) retained; exclude from liquidity/Amihud denominators",
+    "102 dropped transition bars create expected gaps in active_stocks_count",
+    "MA200 breadth has 200-day warmup nulls (including 2018-10-05 row 199); 0 post-warmup nulls thereafter"
+  ],
+  "external_blockers": {
+    "historical_membership_verification": "unavailable from current raw data",
+    "corporate_action_verification": "unavailable from current raw data",
+    "survivorship_bias_risk": "present for historical VN30 research"
+  },
+  "suitable_uses": {
+    "exploratory_analysis": "allowed",
+    "feature_engineering_for_exploratory_work": "allowed"
+  },
+  "prohibited_uses": {
+    "official_point_in_time_vn30_backtesting": "blocked",
+    "official_corporate_action_adjusted_backtesting": "blocked"
+  }
+}

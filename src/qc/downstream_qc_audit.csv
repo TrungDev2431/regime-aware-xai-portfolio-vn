@@ -1,0 +1,9 @@
+metric,dataset,scope,result,severity,notes
+active_stocks_count_range,market_breadth.parquet,all_dates,"min=1, median=49, max=49, dates_lt_49=857",INFO,Expected <49 before 2021-03-24 (SSB listing) and on transition-bar drop dates
+pct_above_ma20_nulls,market_breadth.parquet,warmup=19d,"warmup_nulls=19, post_warmup_nulls=0",INFO,Warmup nulls expected; post-warmup nulls indicate denominator gaps
+pct_above_ma50_nulls,market_breadth.parquet,warmup=49d,"warmup_nulls=49, post_warmup_nulls=0",INFO,Warmup nulls expected; post-warmup nulls indicate denominator gaps
+pct_above_ma200_nulls,market_breadth.parquet,warmup=200d,"warmup_nulls=200, post_warmup_nulls=0",INFO,Warmup nulls expected (includes 2018-10-05 row 199 where 0 tickers had 200 non-null closes); 0 post-warmup nulls
+avg_pairwise_corr_20d_nulls,cross_sectional.parquet,warmup=19d,"warmup_nulls=19, post_warmup_nulls=0",INFO,20-day rolling pairwise correlation continuity after warmup
+zero_volume_share,stock_daily_core_clean.parquet,all_core_rows,6008/88109 (6.82%),WARNING,"All 6,008 zero-volume rows are non_trading_or_suspended; exclude from liquidity/Amihud denominators"
+post_transition_return_continuity,stock_daily_core_clean.parquet,102_transition_bars,extreme_next_bar_returns_gt_15pct=0,INFO,Next trading bar return after dropped transition bar
+vn30_membership_verification,universe_vn30_daily.parquet,all_rows,verified_true_rows=0/1748,WARNING,Unverified historical VN30 membership explicitly marked membership_verified=False
