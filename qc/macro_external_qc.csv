@@ -1,0 +1,17 @@
+﻿dataset,folder,status,rows,cols,start_date,end_date,dup_dates,is_sorted,weekend_rows,null_cells
+dji_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0
+dxy_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,3522
+fx_usdvnd_clean.parquet,external,PASSED,1732,4,2018-01-02,2024-12-31,0,True,0,0
+gold_xauusd_clean.parquet,external,PASSED,1812,9,2018-01-02,2024-12-31,0,True,0,0
+hsi_clean.parquet,external,PASSED,1722,11,2018-01-02,2024-12-31,0,True,0,0
+kospi_clean.parquet,external,PASSED,1719,11,2018-01-02,2024-12-30,0,True,0,0
+nasdaq_clean.parquet,external,PASSED,1793,9,2018-01-02,2024-12-31,0,True,0,0
+nikkei_clean.parquet,external,PASSED,1709,11,2018-01-04,2024-12-30,0,True,0,0
+oxy_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0
+rate_lsqd_clean.parquet,external,PASSED,1688,7,2018-01-02,2024-12-31,0,True,0,7
+sp500_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0
+vxx_clean.parquet,external,PASSED,1745,9,2018-01-25,2024-12-31,0,True,0,0
+external_market_features.parquet,processed,PASSED,1826,39,2018-01-02,2024-12-31,0,True,0,324
+macro_pit.parquet,processed,PASSED,1827,8,2018-01-01,2024-12-31,0,True,0,214
+foreign_flow.parquet,processed,PASSED,1826,13,2018-01-02,2024-12-31,0,True,0,4
+rates.parquet,processed,PASSED,1688,14,2018-01-02,2024-12-31,0,True,0,37

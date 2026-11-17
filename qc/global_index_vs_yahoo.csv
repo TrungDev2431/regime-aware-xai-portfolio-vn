@@ -1,0 +1,8 @@
+old_file,yahoo_tag,symbol,rows_old,rows_yahoo,weekend_old,weekend_yahoo,match_k0,best_k,best_k_rate,unmatched_rows
+sp500,sp500,^GSPC,1761,1761,0,0,1.0,0,1.0,0
+dji,dji,^DJI,1761,1761,0,0,1.0,0,1.0,0
+dxy,dxy,DX-Y.NYB,1761,1761,0,0,1.0,0,1.0,0
+nasdaq,nasdaq_ndx,^NDX,1990,1761,197,0,0.177,0,0.177,1482
+nasdaq,nasdaq_ixic,^IXIC,1990,1761,197,0,0.005,0,0.005,1962
+oxy,oxy,OXY,1761,1761,0,0,0.0,1,0.005,1744
+vxx,vxx,VXX,1745,1745,0,0,1.0,0,1.0,0
