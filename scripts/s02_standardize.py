@@ -7,6 +7,7 @@ import yaml
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 from fundamental.config import load_config
+from fundamental.io_utils import write_parquet
 from fundamental.processing import standardize_dataframe
 
 
@@ -33,9 +34,12 @@ def main():
             
         report_map = col_map[report]
         
-        # Find all raw parquet files for this report
+        # Find all raw parquet files for this report; process original files before *_backfill.parquet
         search_pattern = os.path.join(raw_dir, f"*_{report}_*.parquet")
-        files = glob.glob(search_pattern)
+        files = sorted(
+            glob.glob(search_pattern),
+            key=lambda p: (os.path.basename(p).endswith("_backfill.parquet"), p),
+        )
         print(f"Found {len(files)} raw files for {report}.")
         
         all_dfs = []
@@ -49,12 +53,20 @@ def main():
                 
             std_df = standardize_dataframe(df, ticker, report, report_map, lag_rules)
             if not std_df.empty:
+                std_df["_is_backfill"] = os.path.basename(file).endswith("_backfill.parquet")
                 all_dfs.append(std_df)
                 
         if all_dfs:
             master_df = pd.concat(all_dfs, ignore_index=True)
-            # Basic sanity checks (Task 3.3)
-            # Check for non-null required columns if any, or print summary
+            # Prioritize original crawl over backfill and coalesce missing values without creating duplicate (ticker, period_end)
+            master_df = master_df.sort_values(["ticker", "period_end", "_is_backfill"])
+            master_df = master_df.drop(columns=["_is_backfill"])
+            master_df = (
+                master_df.groupby(["ticker", "period_end"], as_index=False, sort=False)
+                .first()
+                .sort_values(["ticker", "period_end"])
+                .reset_index(drop=True)
+            )
             print(f"Master {report} shape: {master_df.shape}")
             
             # Logic check example: 
@@ -75,7 +87,17 @@ def main():
                 if col not in exclude_cols:
                     master_df[col] = master_df[col].astype(float)
                     
-            master_df.to_parquet(out_path)
+            write_parquet(
+                master_df,
+                out_path,
+                metadata={
+                    "source": config.get("source", "cafef_hybrid_and_price_history"),
+                    "dataset_version": config.get("dataset_version", "v2.0"),
+                    "schema_version": config.get("schema_version", "2.0"),
+                    "statement": report,
+                    "grain": "quarterly_raw_standardized",
+                },
+            )
             print(f"Saved standardized {report} to {out_path}")
         else:
             print(f"No valid data to standardize for {report}")

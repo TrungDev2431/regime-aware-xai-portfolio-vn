@@ -5,9 +5,9 @@ date_range:
 lag_rules:
   quarterly_lag_days: 45
   annual_lag_days: 90
-source: "cafef_hybrid"
-dataset_version: "v1.0"
-schema_version: "1.0"
+source: "cafef_hybrid_and_price_history"
+dataset_version: "v2.0"
+schema_version: "2.0"
 raw_dir: "data/raw"
 processed_dir: "data/processed"
 features_dir: "data/features"

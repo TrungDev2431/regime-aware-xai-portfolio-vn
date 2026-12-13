@@ -17,6 +17,7 @@ logs/
 # Cho phép file QC CSV, chặn các file CSV tạm khác
 *.csv
 !qc/*.csv
+!data/external_inputs/universe/tickers.csv
 
 # Secret & Config
 .env

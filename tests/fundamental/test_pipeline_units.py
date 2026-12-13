@@ -291,3 +291,108 @@ def test_load_unadjusted_prices_dir_and_scaling(tmp_path):
     assert loaded["close_unadjusted"].iloc[1] == 20500.0
 
 
+def test_ttm_from_ytd_cashflow_and_missing_q2():
+    from fundamental.features import calculate_ttm_from_ytd
+    dates = [
+        quarter_end(2022, 1), quarter_end(2022, 2), quarter_end(2022, 3), quarter_end(2022, 4),
+        quarter_end(2023, 1), quarter_end(2023, 2), quarter_end(2023, 3), quarter_end(2023, 4),
+        quarter_end(2024, 1), quarter_end(2024, 3), quarter_end(2024, 4),
+    ]
+    # True discrete quarterly CFO: [10, 20, 30, 40] in 2022; [15, 25, 35, 45] in 2023; [20, (missing Q2), Q3=30, Q4=50]
+    ytd_cfo = [10.0, 30.0, 60.0, 100.0, 15.0, 40.0, 75.0, 120.0, 20.0, 70.0, 120.0]
+    df = pd.DataFrame({"ticker": "FPT", "period_end": dates, "cfo": ytd_cfo})
+    out = calculate_ttm_from_ytd(df, ["cfo"])
+
+    # Discrete quarter checks
+    assert out["cfo_q"].iloc[0] == pytest.approx(10.0)
+    assert out["cfo_q"].iloc[2] == pytest.approx(30.0)
+    assert np.isnan(out["cfo_q"].iloc[9])  # 2024Q3 cannot compute discrete Q3 when 2024Q2 is missing
+
+    # TTM checks (never double-counts YTD!)
+    assert out["cfo_ttm"].iloc[3] == pytest.approx(100.0)   # 2022Q4 = YTD(2022Q4)
+    assert out["cfo_ttm"].iloc[4] == pytest.approx(105.0)   # 2023Q1 = 15 + 100 - 10
+    assert out["cfo_ttm"].iloc[5] == pytest.approx(110.0)   # 2023Q2 = 40 + 100 - 30
+    assert out["cfo_ttm"].iloc[6] == pytest.approx(115.0)   # 2023Q3 = 75 + 100 - 60
+    assert out["cfo_ttm"].iloc[7] == pytest.approx(120.0)   # 2023Q4 = YTD(2023Q4)
+    # 2024Q3 TTM STILL computes cleanly via YTD(2024Q3) + YTD(2023Q4) - YTD(2023Q3) = 70 + 120 - 75 = 115!
+    assert out["cfo_ttm"].iloc[9] == pytest.approx(115.0)
+    assert out["cfo_ttm"].iloc[10] == pytest.approx(120.0)
+
+
+def test_share_capital_allows_accumulated_losses_blocks_equity_copy():
+    df = pd.DataFrame({
+        "ticker": ["HAG", "HAG", "BVH", "BAD"],
+        "period_end": [QE[0], QE[1], QE[0], QE[0]],
+        # HAG has negative retained_earnings -> sc > eq is valid!
+        # BVH has sc == total_equity -> source copy bug -> invalid!
+        # BAD has sc = 500 vs eq = 100 and positive retained_earnings -> invalid!
+        "share_capital": [90.0, 90.0, 200.0, 500.0],
+        "total_equity": [50.0, 40.0, 200.0, 100.0],
+        "retained_earnings": [-50.0, -60.0, 10.0, 10.0],
+    })
+    out = clean_share_capital(df)
+    hag = out[out["ticker"] == "HAG"]
+    assert not hag["share_capital_invalid"].any()
+    assert hag["share_capital"].iloc[0] == 90.0
+    assert out.loc[out["ticker"] == "BVH", "share_capital_invalid"].iloc[0]
+    assert np.isnan(out.loc[out["ticker"] == "BVH", "share_capital"].iloc[0])
+    assert out.loc[out["ticker"] == "BAD", "share_capital_invalid"].iloc[0]
+    assert np.isnan(out.loc[out["ticker"] == "BAD", "share_capital"].iloc[0])
+
+
+def test_available_date_q4_annual_lag_90_days():
+    df = pd.DataFrame({"period_end": [quarter_end(2023, 3), quarter_end(2023, 4)]})
+    out = assign_available_date(df, quarterly_lag_days=45, q4_lag_days=90)
+    # 2023-09-30 + 45d = 2023-11-14 (Tue)
+    assert out["available_date"].iloc[0] == pd.Timestamp("2023-11-14")
+    # 2023-12-31 + 90d = 2024-03-30 (Sat) -> Mon 2024-04-01
+    assert out["available_date"].iloc[1] == pd.Timestamp("2024-04-01")
+
+
+def test_load_summary_wide_zero_balance_items_to_nan(tmp_path):
+    from fundamental.pit import load_summary_wide
+    rows = pd.DataFrame([
+        {"ticker": "GAS", "year": 2024, "quarter": 1, "code": "TotalAsset", "value_raw": 90_000.0},
+        {"ticker": "GAS", "year": 2024, "quarter": 1, "code": "TotalDebt", "value_raw": 0.0},
+        {"ticker": "GAS", "year": 2024, "quarter": 1, "code": "TotalOwnerCapital", "value_raw": 0.0},
+    ])
+    rows.to_parquet(tmp_path / "GAS_BalanceSummary.parquet")
+    wide = load_summary_wide(str(tmp_path))
+    assert wide["sum_TotalAsset"].iloc[0] == 90_000_000.0
+    assert np.isnan(wide["sum_TotalDebt"].iloc[0])
+    assert np.isnan(wide["sum_TotalOwnerCapital"].iloc[0])
+
+
+def test_valuation_true_ev_ebitda_and_dividend_yield():
+    from fundamental.valuation import compute_daily_valuation
+    df = pd.DataFrame({
+        "ticker": ["FPT", "VCB", "SSI"],
+        "statement_type": ["corporate", "bank", "securities"],
+        "shares_outstanding": [100.0, 100.0, 100.0],
+        "close_unadjusted": [50.0, 50.0, 50.0],  # market_cap = 5000
+        "total_debt": [1000.0, np.nan, np.nan],
+        "total_liabilities": [2500.0, 9000.0, 3000.0],
+        "cash_and_equivalents": [400.0, np.nan, np.nan],
+        "net_income_ttm": [500.0, 500.0, 200.0],
+        "total_equity": [2000.0, 2000.0, 1000.0],
+        "net_revenue_ttm": [4000.0, np.nan, 1000.0],
+        "ebitda_ttm": [800.0, np.nan, np.nan],
+        "operating_profit_ttm": [600.0, np.nan, np.nan],
+        "free_cash_flow_ttm": [300.0, np.nan, np.nan],
+        "dividends_paid_ttm": [-250.0, np.nan, np.nan],
+    })
+    val = compute_daily_valuation(df)
+    # FPT: EV = 5000 + 1000 - 400 = 5600 (uses total_debt, not total_liabilities 2500!)
+    assert val.loc[0, "enterprise_value"] == pytest.approx(5600.0)
+    assert val.loc[0, "EV_EBITDA"] == pytest.approx(5600.0 / 800.0)  # uses ebitda_ttm = 800
+    assert val.loc[0, "dividend_yield"] == pytest.approx(250.0 / 5000.0)
+    # VCB (bank): PS, EV_EBITDA, dividend_yield are NaN
+    assert np.isnan(val.loc[1, "PS"])
+    assert np.isnan(val.loc[1, "EV_EBITDA"])
+    assert np.isnan(val.loc[1, "dividend_yield"])
+    # SSI (securities): PS is valid (5000 / 1000 = 5.0), EV_EBITDA is NaN
+    assert val.loc[2, "PS"] == pytest.approx(5.0)
+    assert np.isnan(val.loc[2, "EV_EBITDA"])
+
+
+

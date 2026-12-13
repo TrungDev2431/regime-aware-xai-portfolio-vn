@@ -1076,5 +1076,115 @@
     "row_count": 240,
     "n_periods": 40,
     "sha256": "a082f50d614c8a65da9efefff5b17d7824350fc11ecfe3fb14444664b8a638eb"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "IncomeSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:15.491425+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\BMP_IncomeSummary.parquet",
+    "row_count": 320,
+    "n_periods": 40,
+    "sha256": "75a94bd0521ccbc43fd15a5e3b912e9643bc02ac0b8cba1db839e8241e64dc03"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "BalanceSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:15.820763+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\BMP_BalanceSummary.parquet",
+    "row_count": 200,
+    "n_periods": 40,
+    "sha256": "8333d446da6a5abc5ec6bfc2bb43ccc82a2ed0e584adc94ad72e36469bc17a5c"
+  },
+  {
+    "ticker": "CII",
+    "statement": "IncomeSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:16.132886+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\CII_IncomeSummary.parquet",
+    "row_count": 320,
+    "n_periods": 40,
+    "sha256": "86c90cd330e57818179788fe843d472f4be8c1646bcfe7cfa7b1e0a8adffbf0b"
+  },
+  {
+    "ticker": "CII",
+    "statement": "BalanceSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:16.446349+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\CII_BalanceSummary.parquet",
+    "row_count": 200,
+    "n_periods": 40,
+    "sha256": "229be600542c47d72e6e5bd95edaa5269eccb6a531f147f7b516011bd09b130f"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "IncomeSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:16.713902+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\DHG_IncomeSummary.parquet",
+    "row_count": 320,
+    "n_periods": 40,
+    "sha256": "078a356af76cb3e55fd5d73aaf44b238820dba5cc9796c0a4b18696baebf249f"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "BalanceSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:17.072931+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\DHG_BalanceSummary.parquet",
+    "row_count": 200,
+    "n_periods": 40,
+    "sha256": "909acfd77c3b61061b2184e15981b3a8af6dbb73d8898541c11ea301d8460ad5"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "IncomeSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:17.368043+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\KBC_IncomeSummary.parquet",
+    "row_count": 320,
+    "n_periods": 40,
+    "sha256": "e07962c54c5f4c6a5eafb32dc33a62d2044766a6d8b27a7927b86254a6a56779"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "BalanceSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:17.658478+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\KBC_BalanceSummary.parquet",
+    "row_count": 200,
+    "n_periods": 40,
+    "sha256": "62bc056b5905a26029fc8e6b51adaa126939021857deac1e4bc5d23b9d3a5817"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "IncomeSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:17.962348+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\PVD_IncomeSummary.parquet",
+    "row_count": 320,
+    "n_periods": 40,
+    "sha256": "e14a82f10abb9b2300e4ebd66f833e2f26f46e52899256712f62467e0adde741"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "BalanceSummary",
+    "source": "cafef_api",
+    "downloaded_at": "2026-12-13T19:36:18.295549+00:00",
+    "status": "success",
+    "file_path": "data\\raw\\cafef_api\\PVD_BalanceSummary.parquet",
+    "row_count": 200,
+    "n_periods": 40,
+    "sha256": "bfc8db57ae1b5c0013bf48e1d5afb31d3c91aeeb34d01b422fd050f801b90031"
   }
 ]

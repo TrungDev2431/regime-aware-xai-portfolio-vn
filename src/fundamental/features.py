@@ -32,6 +32,62 @@ def calculate_ttm(df: pd.DataFrame, flow_columns: list) -> pd.DataFrame:
     return df
 
 
+def calculate_ttm_from_ytd(df: pd.DataFrame, ytd_columns: list[str]) -> pd.DataFrame:
+    """
+    Convert Year-to-Date (YTD) cumulative Cash Flow items from CafeF into:
+      1. `{col}_q`: discrete single-quarter flow (Q1 = YTD Q1; Q2-Q4 = YTD(y, q) - YTD(y, q-1))
+      2. `{col}_ttm`: Trailing Twelve Months computed purely from past/current YTD reports:
+         - Q4 -> YTD(y, 4)
+         - Q1, Q2, Q3 -> YTD(y, q) + YTD(y - 1, 4) - YTD(y - 1, q) (only when all 3 are non-null)
+    Strictly PIT-safe (never uses future rows) and isolated per ticker.
+    """
+    df = df.copy().sort_values(by=["ticker", "period_end"]).reset_index(drop=True)
+    p_end = pd.to_datetime(df["period_end"])
+    years = p_end.dt.year
+    quarters = ((p_end.dt.month - 1) // 3 + 1)
+
+    for col in ytd_columns:
+        if col not in df.columns:
+            continue
+        q_vals = np.full(len(df), np.nan, dtype="float64")
+        ttm_vals = np.full(len(df), np.nan, dtype="float64")
+
+        for idx in df.groupby("ticker", sort=False).groups.values():
+            # Map (year, quarter) -> ytd value seen so far for this ticker
+            ytd_map: dict[tuple[int, int], float] = {}
+            for i in idx:
+                val = df.at[i, col]
+                yr = int(years.iat[i])
+                qt = int(quarters.iat[i])
+                if pd.notna(val):
+                    ytd_map[(yr, qt)] = float(val)
+
+                if pd.isna(val):
+                    continue
+
+                # Discrete quarter
+                if qt == 1:
+                    q_vals[i] = float(val)
+                else:
+                    prev_q_same_yr = ytd_map.get((yr, qt - 1))
+                    if prev_q_same_yr is not None:
+                        q_vals[i] = float(val) - prev_q_same_yr
+
+                # TTM from YTD
+                if qt == 4:
+                    ttm_vals[i] = float(val)
+                else:
+                    prev_y_q4 = ytd_map.get((yr - 1, 4))
+                    prev_y_q = ytd_map.get((yr - 1, qt))
+                    if prev_y_q4 is not None and prev_y_q is not None:
+                        ttm_vals[i] = float(val) + prev_y_q4 - prev_y_q
+
+        df[f"{col}_q"] = q_vals
+        df[f"{col}_ttm"] = ttm_vals
+
+    return df
+
+
 def calculate_ratios(df: pd.DataFrame) -> pd.DataFrame:
     """
     Calculate accounting ratios that do not require daily market price.
@@ -77,6 +133,19 @@ def calculate_ratios(df: pd.DataFrame) -> pd.DataFrame:
             df["book_value_per_share"] = safe_div(df["total_equity"], df["shares_outstanding"])
 
     # --- 2. Leverage & Liquidity ---
+    if "short_term_debt" in df.columns or "long_term_debt" in df.columns:
+        st_d = df["short_term_debt"] if "short_term_debt" in df.columns else pd.Series(np.nan, index=df.index)
+        lt_d = df["long_term_debt"] if "long_term_debt" in df.columns else pd.Series(np.nan, index=df.index)
+        has_any_debt = st_d.notna() | lt_d.notna()
+        td = (st_d.fillna(0.0) + lt_d.fillna(0.0)).where(has_any_debt)
+        if "statement_type" in df.columns:
+            td = td.where(df["statement_type"] == "corporate", np.nan)
+        df["total_debt"] = td
+        if "total_equity" in df.columns:
+            df["financial_debt_to_equity"] = safe_div(td, df["total_equity"])
+        if "cash_and_equivalents" in df.columns:
+            df["net_debt"] = td - df["cash_and_equivalents"].fillna(0.0)
+
     if "total_liabilities" in df.columns and "total_equity" in df.columns:
         df["debt_to_equity"] = safe_div(df["total_liabilities"], df["total_equity"])
     if "total_liabilities" in df.columns and "total_assets" in df.columns:
@@ -86,9 +155,14 @@ def calculate_ratios(df: pd.DataFrame) -> pd.DataFrame:
     if "current_assets" in df.columns and "current_liabilities" in df.columns:
         df["current_ratio"] = safe_div(df["current_assets"], df["current_liabilities"])
 
-    # Corporate interest coverage
+    # Corporate interest coverage & true EBITDA
     if "operating_profit_ttm" in df.columns and "interest_expenses_ttm" in df.columns:
         df["interest_coverage"] = safe_div(df["operating_profit_ttm"], df["interest_expenses_ttm"].abs())
+    if "operating_profit_ttm" in df.columns and "depreciation_ttm" in df.columns:
+        ebitda = df["operating_profit_ttm"] + df["depreciation_ttm"].abs()
+        if "statement_type" in df.columns:
+            ebitda = ebitda.where(df["statement_type"] == "corporate", np.nan)
+        df["ebitda_ttm"] = ebitda
 
     # Bank-specific loan to deposit
     if "customer_loans" in df.columns and "customer_deposits" in df.columns:
@@ -100,12 +174,18 @@ def calculate_ratios(df: pd.DataFrame) -> pd.DataFrame:
     if "cfo_ttm" in df.columns and "total_assets_avg" in df.columns:
         df["ocf_to_assets"] = safe_div(df["cfo_ttm"], df["total_assets_avg"])
 
-    # Free Cash Flow (CFO + CFI proxy for corporate; CFI is typically negative capex)
-    if "cfo_ttm" in df.columns and "cfi_ttm" in df.columns:
-        fcf = df["cfo_ttm"] + df["cfi_ttm"]
-        # Inapplicable for financial institutions (banks, insurance)
+    # Free Cash Flow: prefer CFO - |CapEx| when capex_ttm is available; fallback to CFO + CFI
+    if "cfo_ttm" in df.columns and ("capex_ttm" in df.columns or "cfi_ttm" in df.columns):
+        if "capex_ttm" in df.columns and "cfi_ttm" in df.columns:
+            fcf_capex = df["cfo_ttm"] - df["capex_ttm"].abs()
+            fcf = fcf_capex.where(df["capex_ttm"].notna(), df["cfo_ttm"] + df["cfi_ttm"])
+        elif "capex_ttm" in df.columns:
+            fcf = df["cfo_ttm"] - df["capex_ttm"].abs()
+        else:
+            fcf = df["cfo_ttm"] + df["cfi_ttm"]
+        # Inapplicable for financial institutions (banks, insurance, securities)
         if "statement_type" in df.columns:
-            fcf = fcf.where(df["statement_type"].isin(["corporate", "securities"]), np.nan)
+            fcf = fcf.where(df["statement_type"] == "corporate", np.nan)
         df["free_cash_flow_ttm"] = fcf
         if "net_revenue_ttm" in df.columns:
             df["fcf_margin_ttm"] = safe_div(fcf, df["net_revenue_ttm"])

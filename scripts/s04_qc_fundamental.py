@@ -8,6 +8,7 @@ import sys
 
 import numpy as np
 import pandas as pd
+import pyarrow.parquet as pq
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 from fundamental.pit import load_summary_wide
@@ -17,6 +18,17 @@ PIT = os.path.join("data", "processed", "fundamental_pit.parquet")
 QC_DIR = "qc"
 WINDOW_START = "2017-01-01"
 N_QUARTERS = 32  # 2017Q1..2024Q4
+
+
+def _read_custom_meta(path: str) -> dict[str, str]:
+    if not os.path.exists(path):
+        return {}
+    meta = pq.read_schema(path).metadata or {}
+    return {
+        k.decode("utf-8", errors="ignore"): v.decode("utf-8", errors="ignore")
+        for k, v in meta.items()
+        if k != b"pandas"
+    }
 
 
 def balance_err(d: pd.DataFrame) -> pd.Series:
@@ -105,20 +117,76 @@ def main():
                                    | (qc["shares_missing_pct"] > 25), "ticker"].tolist(),
     }
 
-    # Verify valuation table if generated
+    # Verify Khoa VN30 coverage (49 tickers) & valuation table if generated
+    khoa_dir = os.path.join("data", "quant_research_data", "01_stock_vn30_orig_unadjusted")
+    khoa_tickers = sorted(
+        os.path.splitext(fn)[0].upper()
+        for fn in os.listdir(khoa_dir)
+        if fn.endswith(".parquet")
+    ) if os.path.exists(khoa_dir) else []
+
+    if khoa_tickers:
+        fpit_cov = sorted(set(khoa_tickers) & set(w["ticker"]))
+        summary["khoa_vn30_coverage"] = {
+            "khoa_total": len(khoa_tickers),
+            "fundamental_pit_matched": len(fpit_cov),
+            "fundamental_pit_missing": sorted(set(khoa_tickers) - set(w["ticker"])),
+        }
+
+    cal_path = os.path.join("data", "external_inputs", "trading_calendar.parquet")
+    cal_dates = set(pd.to_datetime(pd.read_parquet(cal_path)["date"])) if os.path.exists(cal_path) else None
+
     val_path = os.path.join("data", "processed", "valuation_pit.parquet")
+    feat_daily_path = os.path.join("data", "processed", "fundamental_features.parquet")
     if os.path.exists(val_path):
         v = pd.read_parquet(val_path)
+        has_avail = v["available_date"].notna()
+        val_pit_violations = int((v.loc[has_avail, "available_date"] > v.loc[has_avail, "date"]).sum())
+        non_trading = int((~v["date"].isin(cal_dates)).sum()) if cal_dates is not None else 0
+
+        if khoa_tickers and "khoa_vn30_coverage" in summary:
+            val_cov = sorted(set(khoa_tickers) & set(v["ticker"]))
+            summary["khoa_vn30_coverage"]["valuation_pit_matched"] = len(val_cov)
+            summary["khoa_vn30_coverage"]["valuation_pit_missing"] = sorted(set(khoa_tickers) - set(v["ticker"]))
+
         summary["valuation_table"] = {
             "path": val_path,
             "rows": len(v),
             "tickers": int(v["ticker"].nunique()),
             "inf_values": int(np.isinf(v.select_dtypes("number")).sum().sum()),
+            "pit_violations": val_pit_violations,
+            "non_trading_dates": non_trading,
             "market_cap_non_null_pct": round(float(v["market_cap"].notna().mean() * 100), 1),
             "PE_non_null_pct": round(float(v["PE"].notna().mean() * 100), 1),
             "PB_non_null_pct": round(float(v["PB"].notna().mean() * 100), 1),
             "EV_EBITDA_non_null_pct": round(float(v["EV_EBITDA"].notna().mean() * 100), 1),
+            "dividend_yield_non_null_pct": round(float(v["dividend_yield"].notna().mean() * 100), 1)
+            if "dividend_yield" in v.columns else 0.0,
+            "PE_median": round(float(v["PE"].median()), 2),
+            "PB_median": round(float(v["PB"].median()), 2),
+            "EV_EBITDA_median": round(float(v["EV_EBITDA"].median()), 2),
         }
+
+        anchor = {}
+        v_yr = v.assign(year=v["date"].dt.year)
+        for tk in ("FPT", "HPG", "VCB", "VNM"):
+            tk_info = {}
+            for yr in (2018, 2024):
+                sub = v_yr[(v_yr["ticker"] == tk) & (v_yr["year"] == yr)]
+                if not sub.empty:
+                    tk_info[str(yr)] = {
+                        "close_unadjusted_med": round(float(sub["close_unadjusted"].median()), 0),
+                        "PE_med": round(float(sub["PE"].median()), 2) if sub["PE"].notna().any() else None,
+                        "PB_med": round(float(sub["PB"].median()), 2) if sub["PB"].notna().any() else None,
+                    }
+            anchor[tk] = tk_info
+        summary["anchor_valuation_2018_vs_2024"] = anchor
+
+    summary["parquet_metadata_present"] = {
+        os.path.basename(p): bool(_read_custom_meta(p))
+        for p in (PIT, val_path, feat_daily_path)
+        if os.path.exists(p)
+    }
 
     with open(os.path.join(QC_DIR, "fundamental_qc_summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2, ensure_ascii=False)

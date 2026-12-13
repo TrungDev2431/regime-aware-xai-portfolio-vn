@@ -1629,5 +1629,323 @@
     "source": "cafef",
     "downloaded_at": "2026-10-14T09:52:24.566170",
     "sha256": "2e798a177fe3af0e261779e2890809917fefc834dc7c238897208e015c742ae4"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:36:42.026833+00:00"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:36:53.193321+00:00"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:37:04.671709+00:00"
+  },
+  {
+    "ticker": "CII",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:37:16.102061+00:00"
+  },
+  {
+    "ticker": "CII",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:37:27.474219+00:00"
+  },
+  {
+    "ticker": "CII",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:37:38.956856+00:00"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:37:50.145518+00:00"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:01.194099+00:00"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:12.261610+00:00"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:23.370108+00:00"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:34.383798+00:00"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:45.508535+00:00"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:38:57.002011+00:00"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:39:08.508494+00:00"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "empty",
+    "source": "cafef",
+    "downloaded_at": "2026-12-13T19:39:19.640003+00:00"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\BMP_IncomeStatement_Quarterly.parquet",
+    "row_count": 24,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:09.902811+00:00",
+    "sha256": "67094a84c90288b91e4e305776ce0bda8dfe8ccf80951c058f8d79d121ee819e"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\BMP_BalanceSheet_Quarterly.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:10.770173+00:00",
+    "sha256": "835885f2ba658778fe2a8a9c9e17abb8131e44810702d588a487d6fff6043231"
+  },
+  {
+    "ticker": "BMP",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\BMP_CashFlow_Quarterly.parquet",
+    "row_count": 39,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:11.995142+00:00",
+    "sha256": "7e415e9b13351556215bdb5b91e79d70abdb58064ae6bb1641eb0323be007e95"
+  },
+  {
+    "ticker": "CII",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\CII_IncomeStatement_Quarterly.parquet",
+    "row_count": 24,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:12.681513+00:00",
+    "sha256": "a2c6151268af6312a9e22a4b0d9136c96fc142f06a7314e02429be3b749b19bd"
+  },
+  {
+    "ticker": "CII",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\CII_BalanceSheet_Quarterly.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:13.906708+00:00",
+    "sha256": "d5fc0e2567f160b44381df7e3d438c4247495eb46247724aa0430db15861150c"
+  },
+  {
+    "ticker": "CII",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\CII_CashFlow_Quarterly.parquet",
+    "row_count": 39,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:15.690648+00:00",
+    "sha256": "c670f7bec904d87f6c64e5388f58406d0c6d87c26eec8b72e3b5f26964914b36"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\DHG_IncomeStatement_Quarterly.parquet",
+    "row_count": 24,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:16.336993+00:00",
+    "sha256": "10d4aef30223b0c83409e1ddc20588f25f96323bdddf7526e0e794971b77096c"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\DHG_BalanceSheet_Quarterly.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:17.545007+00:00",
+    "sha256": "23b04bf5ccb212984c721f9922223c5b1fcff6fe6be1868c1771904bf0cde75d"
+  },
+  {
+    "ticker": "DHG",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\DHG_CashFlow_Quarterly.parquet",
+    "row_count": 39,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:19.562039+00:00",
+    "sha256": "fbb26ca4b231692f0c87951ea9378e1dcb9a3ff66f5789a146e9efe20eec9727"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\KBC_IncomeStatement_Quarterly.parquet",
+    "row_count": 24,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:20.237509+00:00",
+    "sha256": "ecf1cdfc482336dc63fde8fdd46847629f52ab4bf3a6c46356e95efcad7a89a0"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\KBC_BalanceSheet_Quarterly.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:21.467261+00:00",
+    "sha256": "9b0e59e63116351512b60aabbff7841386b8252ac71600e82d615a96544aea97"
+  },
+  {
+    "ticker": "KBC",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\KBC_CashFlow_Quarterly.parquet",
+    "row_count": 39,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:23.321991+00:00",
+    "sha256": "c0eedb83a412b986138540a17abfc753fb176027e082205a70e74740cd0938dc"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "IncomeStatement",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\PVD_IncomeStatement_Quarterly.parquet",
+    "row_count": 24,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:23.953355+00:00",
+    "sha256": "c95e5ceda66a66c772580309d53018b43fdfcbe71344101acc06ef921873c756"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\PVD_BalanceSheet_Quarterly.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:25.238744+00:00",
+    "sha256": "fab50d1fbac35b83c18e97cd0c21361dfe72c461e2bcb3a6feed9c42f9e2cc6a"
+  },
+  {
+    "ticker": "PVD",
+    "statement": "CashFlow",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\PVD_CashFlow_Quarterly.parquet",
+    "row_count": 39,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:27.058686+00:00",
+    "sha256": "31614d0d3bfed4dc6881969e1de0b9ace2e8f28877e17308276bfa3f6ff63be7"
+  },
+  {
+    "ticker": "ACB",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\ACB_BalanceSheet_Quarterly_backfill.parquet",
+    "row_count": 85,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:29.179074+00:00",
+    "sha256": "0e00f66ef97ee3c160bfd10140be2fa75f6b8e877cb516029a48db9969e2932c"
+  },
+  {
+    "ticker": "MBB",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\MBB_BalanceSheet_Quarterly_backfill.parquet",
+    "row_count": 85,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:30.172360+00:00",
+    "sha256": "5f3a2c09175f9a2b95ecfdb973dcfa85675a1584994073d1f19b742462b257e6"
+  },
+  {
+    "ticker": "POW",
+    "statement": "BalanceSheet",
+    "frequency": "Quarterly",
+    "status": "success",
+    "file_path": "data/raw\\POW_BalanceSheet_Quarterly_backfill.parquet",
+    "row_count": 132,
+    "source": "cafef_apiweb",
+    "downloaded_at": "2026-12-13T19:43:31.776943+00:00",
+    "sha256": "c2003286e9c4263934a77a5f76be4cc2e15f7665532afa559279f2c9a0f6d0a6"
   }
 ]

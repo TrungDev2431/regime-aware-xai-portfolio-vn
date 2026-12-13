@@ -29,6 +29,7 @@ FIN_TYPES = ["bank", "insurance", "securities"]
 # Core items that the summary API can provide, per statement_type: target -> expression
 SUMMARY_MAP = {
     "corporate": {
+        "net_revenue": "DTTBHCCDV",
         "total_assets": "TotalAsset",
         "total_liabilities": "TotalDebt",
         "total_equity": "TotalOwnerCapital",
@@ -103,7 +104,17 @@ def load_summary_wide(api_dir: str) -> pd.DataFrame:
     long["value"] = pd.to_numeric(long["value_raw"], errors="coerce") * UNIT_MULTIPLIER
     wide = long.pivot_table(index=["ticker", "period_end"], columns="code", values="value", aggfunc="first")
     wide.columns = [f"sum_{c}" for c in wide.columns]
-    return wide.reset_index()
+    wide = wide.reset_index()
+
+    # Core balance-sheet summary items returned as exact 0.0 when TotalAsset > 0 are API blanks (e.g. GAS 2024Q1)
+    if "sum_TotalAsset" in wide.columns:
+        has_assets = wide["sum_TotalAsset"].fillna(0) > 0
+        for bs_col in ("sum_TotalDebt", "sum_TotalOwnerCapital", "sum_VonQui", "sum_TotalShortTermDebt"):
+            if bs_col in wide.columns:
+                mask_zero = has_assets & (wide[bs_col] == 0.0)
+                wide.loc[mask_zero, bs_col] = np.nan
+
+    return wide
 
 
 def statement_types(summary_wide: pd.DataFrame, tickers) -> dict[str, str]:
@@ -118,11 +129,12 @@ def statement_types(summary_wide: pd.DataFrame, tickers) -> dict[str, str]:
 def apply_statement_type(df: pd.DataFrame, summary_wide: pd.DataFrame, types: dict[str, str]) -> pd.DataFrame:
     """
     Attach summary items and statement_type.
-    - bank / insurance: CafeF's detailed HTML page renders them in the corporate template with
-      misaligned values, so every detailed column except FIN_KEEP_DETAILED is set to NaN and the
-      core items come from the sector-specific summary.
-    - corporate / securities: detailed values are kept; missing core items are filled from the
-      summary and counted in `n_filled_from_summary`.
+    - bank / insurance / securities: CafeF's detailed HTML page renders them in the corporate
+      template with misaligned values, so every detailed column except FIN_KEEP_DETAILED is set
+      to NaN and the core items come from the sector-specific summary (for securities like SSI,
+      DTTBHCCDV restores net_revenue cleanly).
+    - corporate: detailed values are kept; missing core items are filled from the summary and
+      counted in `n_filled_from_summary`.
     """
     df = df.merge(summary_wide, on=["ticker", "period_end"], how="outer")
     df["statement_type"] = df["ticker"].map(types)
@@ -160,16 +172,29 @@ def apply_statement_type(df: pd.DataFrame, summary_wide: pd.DataFrame, types: di
 
 def clean_share_capital(df: pd.DataFrame, ffill_limit: int = 4) -> pd.DataFrame:
     """
-    - share_capital >= 99.9% of total_equity is implausible (misaligned source row) -> NaN.
-    - Gaps are forward-filled from PAST quarters only (max `ffill_limit` quarters), which is
-      PIT-safe because the earlier value was published earlier. Source tracked in
-      `share_capital_source` (reported / ffill / NaN).
+    Validate and forward-fill share_capital (charter capital) from past quarters only:
+    Invalid rows (set to NaN before PIT-safe ffill):
+      1. share_capital <= 0
+      2. Source row copied total_equity into share_capital: abs(sc - eq) / eq < 0.001 (e.g. BVH 2024Q1)
+      3. Implausibly high share_capital > 3.0 * total_equity WITHOUT evidence of accumulated losses
+         (retained_earnings < 0 when present and non-null), catching misaligned source values while
+         preserving legitimate loss-making firms (e.g. HAG, HNG).
     """
     df = df.sort_values(["ticker", "period_end"]).copy()
-    bad = df["share_capital"].notna() & df["total_equity"].notna() & \
-        (df["share_capital"] >= 0.999 * df["total_equity"])
+    sc = df["share_capital"]
+    eq = df["total_equity"] if "total_equity" in df.columns else pd.Series(np.nan, index=df.index)
+    pos_eq = sc.notna() & eq.notna() & (eq > 0)
+
+    is_equity_copy = pos_eq & ((sc - eq).abs() / eq < 0.001)
+    if "retained_earnings" in df.columns:
+        has_acc_loss = df["retained_earnings"].notna() & (df["retained_earnings"] < 0)
+    else:
+        has_acc_loss = pd.Series(False, index=df.index)
+    is_implausible_spike = pos_eq & (sc > 3.0 * eq) & (~has_acc_loss)
+
+    bad = is_equity_copy | is_implausible_spike
     df["share_capital_invalid"] = bad
-    df.loc[bad | (df["share_capital"] <= 0), "share_capital"] = np.nan
+    df.loc[bad | (sc <= 0), "share_capital"] = np.nan
     df["share_capital_source"] = np.where(df["share_capital"].notna(), "reported", None)
     filled = df.groupby("ticker")["share_capital"].ffill(limit=ffill_limit)
     newly = df["share_capital"].isna() & filled.notna()
@@ -246,13 +271,22 @@ def next_trading_day(dates: pd.Series, calendar: pd.DatetimeIndex | None = None)
 
 
 def assign_available_date(df: pd.DataFrame, quarterly_lag_days: int = 45,
-                          calendar: pd.DatetimeIndex | None = None) -> pd.DataFrame:
+                          calendar: pd.DatetimeIndex | None = None,
+                          q4_lag_days: int | None = None) -> pd.DataFrame:
     """
     available_date = period_end + regulatory lag, aligned to next business/trading day.
+    When `q4_lag_days` is provided, Q4 rows (month == 12) use `q4_lag_days` (e.g. 90 days
+    per Circular 96/2020/TT-BTC for annual audited statements), while Q1-Q3 use `quarterly_lag_days`.
     Recomputed per row (no forward fill across rows to prevent look-ahead bias).
     """
     df = df.copy()
-    base = df["period_end"] + pd.Timedelta(days=quarterly_lag_days)
+    p_end = pd.to_datetime(df["period_end"])
+    if q4_lag_days is not None:
+        is_q4 = p_end.dt.month == 12
+        lag_series = pd.Series(quarterly_lag_days, index=df.index, dtype="int64").mask(is_q4, int(q4_lag_days))
+        base = p_end + pd.to_timedelta(lag_series, unit="D")
+    else:
+        base = p_end + pd.Timedelta(days=quarterly_lag_days)
     df["available_date"] = next_trading_day(base, calendar=calendar)
     df["date_source"] = "regulatory_lag"
     return df

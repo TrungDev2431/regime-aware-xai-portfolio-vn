@@ -15,13 +15,13 @@ class CafeFCrawler:
             "CashFlow": "cashflow"
         }
 
-    def fetch_report(self, ticker, report_type, frequency="Quarterly", max_clicks=30):
+    def fetch_report(self, ticker, report_type, frequency="Quarterly", max_clicks=30, end_year=2024):
         """
         Fetch fundamental report for a ticker using Playwright on CafeF.
         """
         rtype = self.report_map.get(report_type, "incsta")
         q_param = "4" if frequency == "Quarterly" else "0"
-        url = f"https://s.cafef.vn/bao-cao-tai-chinh/{ticker}/{rtype}/2024/{q_param}/0/0/bao-cao.chn"
+        url = f"https://s.cafef.vn/bao-cao-tai-chinh/{ticker}/{rtype}/{end_year}/{q_param}/0/0/bao-cao.chn"
         all_dfs = []
         
         with sync_playwright() as p:
@@ -77,8 +77,15 @@ class CafeFCrawler:
                 # Check for "Trước" button (Previous)
                 prev_btn = page.locator("a[onclick*=rePre]")
                 if prev_btn.count() > 0 and prev_btn.is_visible():
+                    prev_header_text = tbl_header.get_text(" ", strip=True)
                     print(f"[{ticker}] Clicking previous (step {i})...")
                     prev_btn.click()
+                    # Poll up to 4 seconds for AJAX header update
+                    for _ in range(13):
+                        time.sleep(0.3)
+                        cur_hdr = page.locator("#tblGridData").inner_text(timeout=2000) if page.locator("#tblGridData").count() > 0 else ""
+                        if " ".join(cur_hdr.split()) != prev_header_text:
+                            break
                 else:
                     print(f"[{ticker}] No previous button found. Stopping.")
                     break

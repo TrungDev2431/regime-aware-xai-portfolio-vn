@@ -1,71 +1,135 @@
 {
   "generated_from": "data\\processed\\fundamental_pit.parquet",
   "window": "2017Q1-2024Q4",
-  "n_tickers": 49,
+  "n_tickers": 54,
   "universe_missing": [],
   "statement_type_counts": {
-    "corporate": 33,
+    "corporate": 38,
     "bank": 14,
     "insurance": 1,
     "securities": 1
   },
-  "rows": 1568,
-  "quarter_coverage_pct": 100.0,
+  "rows": 1727,
+  "quarter_coverage_pct": 99.94,
   "pit_violations": 0,
   "weekend_available_dates": 0,
   "pct_regulatory_lag": 100.0,
-  "balance_check_rows": 1518,
-  "balance_check_pass_pct": 99.6,
+  "balance_check_rows": 1676,
+  "balance_check_pass_pct": 99.7,
   "inf_values": 0,
   "duplicate_keys": 0,
   "cross_source_check_corporate": {
     "total_assets": {
-      "n_pairs": 968,
+      "n_pairs": 1144,
       "pct_match_lt_0_5pct": 100.0
     },
     "total_equity": {
-      "n_pairs": 967,
+      "n_pairs": 1143,
       "pct_match_lt_0_5pct": 100.0
     },
     "net_income": {
-      "n_pairs": 969,
+      "n_pairs": 1126,
       "pct_match_lt_0_5pct": 100.0
     }
   },
   "core_non_null_pct": {
-    "total_assets": 96.8,
-    "total_equity": 96.8,
-    "net_income": 96.8,
-    "shares_outstanding": 90.8,
-    "net_income_ttm": 88.5,
-    "ROE_ttm": 84.9,
-    "operating_margin_ttm": 54.3,
-    "revenue_growth_yoy": 81.8,
-    "net_income_growth_yoy": 81.8,
-    "asset_growth_yoy": 86.3,
-    "debt_to_assets": 96.8,
-    "ocf_to_assets": 44.8,
-    "free_cash_flow_ttm": 46.3
+    "total_assets": 97.1,
+    "total_equity": 97.0,
+    "net_income": 97.1,
+    "shares_outstanding": 97.0,
+    "net_income_ttm": 88.8,
+    "ROE_ttm": 85.2,
+    "operating_margin_ttm": 57.4,
+    "revenue_growth_yoy": 86.3,
+    "net_income_growth_yoy": 81.5,
+    "asset_growth_yoy": 86.5,
+    "debt_to_assets": 97.0,
+    "ocf_to_assets": 52.5,
+    "free_cash_flow_ttm": 52.9
   },
   "tickers_to_watch": [
-    "ACB",
     "BVH",
-    "GAS",
-    "HAG",
-    "HNG",
-    "MBB",
+    "DHG",
     "POW",
     "VIC",
     "VNM"
   ],
+  "khoa_vn30_coverage": {
+    "khoa_total": 49,
+    "fundamental_pit_matched": 49,
+    "fundamental_pit_missing": [],
+    "valuation_pit_matched": 49,
+    "valuation_pit_missing": []
+  },
   "valuation_table": {
     "path": "data\\processed\\valuation_pit.parquet",
-    "rows": 79081,
-    "tickers": 44,
+    "rows": 87698,
+    "tickers": 53,
     "inf_values": 0,
-    "market_cap_non_null_pct": 93.2,
-    "PE_non_null_pct": 88.4,
-    "PB_non_null_pct": 92.3,
-    "EV_EBITDA_non_null_pct": 53.5
+    "pit_violations": 0,
+    "non_trading_dates": 0,
+    "market_cap_non_null_pct": 98.3,
+    "PE_non_null_pct": 91.2,
+    "PB_non_null_pct": 97.0,
+    "EV_EBITDA_non_null_pct": 51.9,
+    "dividend_yield_non_null_pct": 36.5,
+    "PE_median": 13.87,
+    "PB_median": 1.72,
+    "EV_EBITDA_median": 12.45
+  },
+  "anchor_valuation_2018_vs_2024": {
+    "FPT": {
+      "2018": {
+        "close_unadjusted_med": 45300.0,
+        "PE_med": 7.21,
+        "PB_med": 1.95
+      },
+      "2024": {
+        "close_unadjusted_med": 131400.0,
+        "PE_med": 19.96,
+        "PB_med": 5.2
+      }
+    },
+    "HPG": {
+      "2018": {
+        "close_unadjusted_med": 41000.0,
+        "PE_med": 7.84,
+        "PB_med": 1.87
+      },
+      "2024": {
+        "close_unadjusted_med": 27800.0,
+        "PE_med": 17.91,
+        "PB_med": 1.59
+      }
+    },
+    "VCB": {
+      "2018": {
+        "close_unadjusted_med": 59050.0,
+        "PE_med": 20.09,
+        "PB_med": 3.79
+      },
+      "2024": {
+        "close_unadjusted_med": 91150.0,
+        "PE_med": 15.2,
+        "PB_med": 2.84
+      }
+    },
+    "VNM": {
+      "2018": {
+        "close_unadjusted_med": 167950.0,
+        "PE_med": 22.79,
+        "PB_med": 8.48
+      },
+      "2024": {
+        "close_unadjusted_med": 67200.0,
+        "PE_med": 13.67,
+        "PB_med": 3.9
+      }
+    }
+  },
+  "parquet_metadata_present": {
+    "fundamental_pit.parquet": true,
+    "valuation_pit.parquet": true,
+    "fundamental_features.parquet": true
   }
 }

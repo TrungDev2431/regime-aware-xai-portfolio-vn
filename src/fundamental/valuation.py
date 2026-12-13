@@ -126,15 +126,17 @@ def compute_daily_valuation(df: pd.DataFrame) -> pd.DataFrame:
     Compute daily valuation multiples and yields:
         - market_cap = shares_outstanding * close_unadjusted
         - log_market_cap = log(market_cap)
-        - enterprise_value = market_cap + total_liabilities - cash (corporate only)
+        - enterprise_value = market_cap + total_debt - cash_and_equivalents (corporate only;
+          falls back to total_liabilities only when total_debt column is absent)
         - PE = market_cap / net_income_ttm (NaN if net_income_ttm <= 0)
         - PB = market_cap / total_equity (NaN if total_equity <= 0)
-        - PS = market_cap / net_revenue_ttm (corporate only)
-        - EV_EBITDA = enterprise_value / operating_profit_ttm (corporate only)
+        - PS = market_cap / net_revenue_ttm (corporate & securities; Bank/Insurance = NaN)
+        - EV_EBITDA = enterprise_value / ebitda_ttm (corporate only; falls back to operating_profit_ttm)
         - earnings_yield = net_income_ttm / market_cap
         - book_to_market = total_equity / market_cap
-        - sales_to_price = net_revenue_ttm / market_cap (corporate only)
+        - sales_to_price = net_revenue_ttm / market_cap (corporate & securities; Bank/Insurance = NaN)
         - FCF_yield = free_cash_flow_ttm / market_cap (corporate only)
+        - dividend_yield = |dividends_paid_ttm| / market_cap (corporate only)
     """
     out = df.copy()
 
@@ -146,7 +148,7 @@ def compute_daily_valuation(df: pd.DataFrame) -> pd.DataFrame:
         out["market_cap"] = np.nan
         out["log_market_cap"] = np.nan
 
-    # Enterprise Value (corporate only)
+    # Enterprise Value (corporate only) - prefer financial debt (`total_debt`) over `total_liabilities`
     cash_col = None
     for cand in ("cash_and_equivalents", "cash"):
         if cand in out.columns:
@@ -154,11 +156,16 @@ def compute_daily_valuation(df: pd.DataFrame) -> pd.DataFrame:
             break
 
     cash_val = out[cash_col].fillna(0.0) if cash_col else 0.0
-    liab_val = out["total_liabilities"].fillna(0.0) if "total_liabilities" in out.columns else 0.0
+    if "total_debt" in out.columns:
+        debt_val = out["total_debt"]
+    elif "total_liabilities" in out.columns:
+        debt_val = out["total_liabilities"].fillna(0.0)
+    else:
+        debt_val = 0.0
 
-    ev = out["market_cap"] + liab_val - cash_val
+    ev = out["market_cap"] + debt_val - cash_val
     if "statement_type" in out.columns:
-        ev = ev.where(out["statement_type"].isin(["corporate", "securities"]), np.nan)
+        ev = ev.where(out["statement_type"] == "corporate", np.nan)
     out["enterprise_value"] = ev
 
     # Valuation Multiples via safe_div
@@ -174,16 +181,28 @@ def compute_daily_valuation(df: pd.DataFrame) -> pd.DataFrame:
         out["PS"] = safe_div(out["market_cap"], out["net_revenue_ttm"])
         out["sales_to_price"] = safe_div(out["net_revenue_ttm"], out["market_cap"])
 
-    if "operating_profit_ttm" in out.columns:
+    # Prefer true EBITDA (operating_profit_ttm + |depreciation_ttm|) when available
+    if "ebitda_ttm" in out.columns:
+        out["EV_EBITDA"] = safe_div(out["enterprise_value"], out["ebitda_ttm"])
+    elif "operating_profit_ttm" in out.columns:
         out["EV_EBITDA"] = safe_div(out["enterprise_value"], out["operating_profit_ttm"])
 
     if "free_cash_flow_ttm" in out.columns:
         out["FCF_yield"] = safe_div(out["free_cash_flow_ttm"], out["market_cap"])
 
-    # Enforce sector limitations: banks & insurance have no meaningful PS, EV_EBITDA, sales_to_price, FCF_yield
+    if "dividends_paid_ttm" in out.columns:
+        out["dividend_yield"] = safe_div(out["dividends_paid_ttm"].abs(), out["market_cap"])
+
+    # Enforce sector limitations:
+    # - Bank & insurance have no meaningful PS, sales_to_price
+    # - Non-corporate (bank, insurance, securities) have no meaningful EV_EBITDA, FCF_yield, dividend_yield
     if "statement_type" in out.columns:
-        non_corp = out["statement_type"].isin(FINANCIAL_SECTORS)
-        mask_cols = [c for c in ["PS", "EV_EBITDA", "sales_to_price", "FCF_yield"] if c in out.columns]
-        out.loc[non_corp, mask_cols] = np.nan
+        fin_no_rev = out["statement_type"].isin(FINANCIAL_SECTORS)
+        rev_cols = [c for c in ["PS", "sales_to_price"] if c in out.columns]
+        out.loc[fin_no_rev, rev_cols] = np.nan
+
+        non_corp = out["statement_type"] != "corporate"
+        corp_only_cols = [c for c in ["EV_EBITDA", "FCF_yield", "dividend_yield"] if c in out.columns]
+        out.loc[non_corp, corp_only_cols] = np.nan
 
     return out
