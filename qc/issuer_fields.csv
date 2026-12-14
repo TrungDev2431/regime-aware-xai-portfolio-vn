@@ -1,0 +1,641 @@
+ticker,fiscal_period,report_type,publication_date,document_id,document_hash,unit_evidence,balance_pass,financial_field,page,row_code,extraction,matches_reference,verification_status,available_from,basis
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,total_assets,8.0,270,ocr,False,B,,closing
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,total_liabilities,9.0,300,ocr,False,B,,closing
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,total_equity,9.0,400,ocr,False,B,,closing
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,total_capital,9.0,440,ocr,False,B,,closing
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,net_revenue,11.0,10,statement row,False,C,,other flow
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,net_income,11.0,60,statement row,False,C,,other flow
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,cfo,11.0,20,statement row,False,C,,YTD
+PNJ,2024Q4,annual,2025-03-28,PNJ-eab2ae223d1679fc54d6,eab2ae223d1679fc54d6f5b5d05e50f4ebb2e6ece8a18806c3dd0dd33571a437,True,True,capex,11.0,21,statement row,True,C,,YTD
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,total_assets,,,,False,C,,closing
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,total_equity,,,,False,C,,closing
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,total_capital,,,,False,C,,closing
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,net_income,,,,False,C,,quarter
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,cfo,,,,False,C,,YTD
+PNJ,2024Q4,quarterly,2025-01-24,PNJ-6a27b68d7eae925afb66,6a27b68d7eae925afb66cc87714ae96fc8f9ac7830c1ab27db4bc47c39fcd1f4,True,False,capex,,,,False,C,,YTD
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,total_assets,4.0,A+B,current column OCR,True,B,2024-10-23,closing
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,total_liabilities,5.0,C,current column OCR,True,B,2024-10-23,closing
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,total_equity,5.0,D,current column OCR,True,B,2024-10-23,closing
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,total_capital,5.0,C+D,current column OCR,True,B,2024-10-23,closing
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,net_revenue,,,,False,C,,quarter
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,net_income,,,,False,C,,quarter
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,cfo,,,,False,C,,YTD
+PNJ,2024Q3,quarterly,2024-10-22,PNJ-24d2d19d42ee56e0b9b5,24d2d19d42ee56e0b9b582cf3c26e47619215e559c4123360a3d81134ccea8c1,True,True,capex,,,,False,C,,YTD
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,total_assets,8.0,270,ocr,False,B,2024-08-30,closing
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,total_liabilities,9.0,300,ocr,False,B,2024-08-30,closing
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,total_equity,9.0,400,ocr,False,B,2024-08-30,closing
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,total_capital,9.0,440,ocr,False,B,2024-08-30,closing
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,net_revenue,11.0,10,statement row,False,C,,other flow
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,net_income,11.0,60,statement row,False,C,,other flow
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,cfo,11.0,20,statement row,False,C,,YTD
+PNJ,2024Q2,reviewed,2024-08-29,PNJ-634cd38be5679733c974,634cd38be5679733c974f90b117663adc86f85158a4a9b1cb8eecf718529c5ae,True,True,capex,11.0,21,statement row,False,C,,YTD
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,total_assets,,,,False,C,,closing
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,total_equity,,,,False,C,,closing
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,total_capital,,,,False,C,,closing
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,net_income,,,,False,C,,quarter
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,cfo,,,,False,C,,YTD
+PNJ,2024Q2,quarterly,2024-07-29,PNJ-5889229cd0e715452275,5889229cd0e7154522753fde2a65ed2009491e2b9664b328fefa7d6739e07a5a,True,False,capex,,,,False,C,,YTD
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,total_assets,4.0,A+B,current column OCR,True,B,2024-04-23,closing
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,total_liabilities,5.0,C,current column OCR,True,B,2024-04-23,closing
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,total_equity,5.0,D,current column OCR,True,B,2024-04-23,closing
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,total_capital,5.0,C+D,current column OCR,True,B,2024-04-23,closing
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,net_revenue,,,,False,C,,quarter
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,net_income,,,,False,C,,quarter
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,cfo,,,,False,C,,YTD
+PNJ,2024Q1,quarterly,2024-04-22,PNJ-8e588606b38301f0fbe4,8e588606b38301f0fbe47d8cac6960738c3c8cca4a69680c65833c3e785c6d4c,True,True,capex,,,,False,C,,YTD
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,total_assets,8.0,270,ocr,False,B,2024-03-27,closing
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,total_liabilities,9.0,300,ocr,False,B,2024-03-27,closing
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,total_equity,9.0,400,ocr,False,B,2024-03-27,closing
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,total_capital,9.0,440,ocr,False,B,2024-03-27,closing
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,net_revenue,,,,False,C,,other flow
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,net_income,,,,False,C,,other flow
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,cfo,,,,False,C,,YTD
+PNJ,2023Q4,annual,2024-03-26,PNJ-e00e7ebd7e6e4969676c,e00e7ebd7e6e4969676c72095fcfc95be8cd7f63b3df73e93a9d2f0afe92a52a,True,True,capex,,,,False,C,,YTD
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,total_assets,4.0,A+B,current column OCR,True,B,2024-01-31,closing
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,total_liabilities,5.0,C,current column OCR,True,B,2024-01-31,closing
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,total_equity,5.0,D,current column OCR,True,B,2024-01-31,closing
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,total_capital,5.0,C+D,current column OCR,True,B,2024-01-31,closing
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,net_revenue,,,,False,C,,quarter
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,net_income,,,,False,C,,quarter
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,cfo,,,,False,C,,YTD
+PNJ,2023Q4,quarterly,2024-01-30,PNJ-1f381628f561484854db,1f381628f561484854db6d7e04dd1e43da78ca12f8eea37e3aa29909714efb0a,True,True,capex,,,,False,C,,YTD
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,total_assets,,,,False,C,,closing
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,total_liabilities,5.0,300,ocr,True,C,,closing
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,total_capital,5.0,C+D,current column OCR,True,C,,closing
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,net_revenue,,,,False,C,,other flow
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,net_income,,,,False,C,,other flow
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,cfo,,,,False,C,,YTD
+PNJ,2023Q3,correction,2023-10-20,PNJ-da88ea4e4a707ede79ff,da88ea4e4a707ede79ff819ffcd2127c34bf402c278377623a9533364ef8081c,True,False,capex,,,,False,C,,YTD
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,total_assets,,,,False,C,,closing
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,total_liabilities,5.0,300,ocr,True,C,,closing
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,total_capital,5.0,C+D,current column OCR,True,C,,closing
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,net_income,,,,False,C,,quarter
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,cfo,,,,False,C,,YTD
+PNJ,2023Q3,quarterly,2023-10-20,PNJ-5a96253047836f306bbf,5a96253047836f306bbf6c5761ee8a6de293cb9d8a1e66ff4a56ae2d443c002d,True,False,capex,,,,False,C,,YTD
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,total_assets,8.0,270,ocr,True,B,2023-08-25,closing
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,total_liabilities,9.0,300,ocr,True,B,2023-08-25,closing
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,total_equity,9.0,400,ocr,True,B,2023-08-25,closing
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,total_capital,9.0,440,ocr,True,B,2023-08-25,closing
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,net_revenue,,,,False,C,,other flow
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,net_income,,,,False,C,,other flow
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,cfo,,,,False,C,,YTD
+PNJ,2023Q2,reviewed,2023-08-24,PNJ-0125d4f9ddd6bb64b76b,0125d4f9ddd6bb64b76bc147c4b75ec8272b27d69f4f3740e2d5032f6d7dfcfb,True,True,capex,,,,False,C,,YTD
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,total_assets,4.0,A+B,current column OCR,True,C,,closing
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,total_liabilities,5.0,300,ocr,False,C,,closing
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,total_capital,5.0,440,ocr,False,C,,closing
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,net_revenue,6.0,10,statement row,False,C,,quarter
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,net_income,,,,False,C,,quarter
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,cfo,,,,False,C,,YTD
+PNJ,2023Q2,quarterly,2023-07-27,PNJ-eb4b9aadaba77d74cf70,eb4b9aadaba77d74cf707d8f6abe6c22abc4a3fc8579cf0375e14d95f836e0a3,True,False,capex,,,,False,C,,YTD
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,total_assets,4.0,270,ocr,False,C,,closing
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,total_liabilities,5.0,300,ocr,True,C,,closing
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,total_capital,5.0,440,ocr,True,C,,closing
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,net_income,,,,False,C,,quarter
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,cfo,,,,False,C,,YTD
+PNJ,2023Q1,quarterly,2023-04-26,PNJ-c1efe3aa200b72177bc0,c1efe3aa200b72177bc0231f64aaa903b7b326321dd15aec3f9e4187567f7557,True,False,capex,,,,False,C,,YTD
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,total_assets,9.0,270,ocr,False,C,,closing
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,total_liabilities,10.0,300,ocr,False,C,,closing
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,total_equity,10.0,400,ocr,False,C,,closing
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,total_capital,,,,False,C,,closing
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,net_revenue,12.0,10,statement row,False,C,,other flow
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,net_income,,,,False,C,,other flow
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,cfo,12.0,20,statement row,False,C,,YTD
+PNJ,2022Q4,annual,2023-03-29,PNJ-a21f1b0d0afad3e82717,a21f1b0d0afad3e82717eed7c0537c4abe13f0a828f313b13f8421b2ba6f334e,True,False,capex,,,,False,C,,YTD
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,total_assets,4.0,A+B,current column OCR,True,C,,closing
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,total_capital,,,,False,C,,closing
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,net_income,,,,False,C,,quarter
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,cfo,,,,False,C,,YTD
+PNJ,2022Q4,quarterly,2023-01-30,PNJ-5d583708a8395aeeda4f,5d583708a8395aeeda4faf2562e1124e373aeff86f266c3ac914c4fd91313025,True,False,capex,,,,False,C,,YTD
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,total_assets,4.0,A+B,current column OCR,True,C,,closing
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,total_capital,,,,False,C,,closing
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,net_income,,,,False,C,,quarter
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,cfo,,,,False,C,,YTD
+PNJ,2022Q3,quarterly,2022-10-24,PNJ-19d3a69fe55ff0a4238c,19d3a69fe55ff0a4238c7bd2a5620d3d3b26b3b4c3874ae07c37fd909f554172,True,False,capex,,,,False,C,,YTD
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,total_assets,8.0,270,ocr,True,B,2022-08-16,closing
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,total_liabilities,9.0,300,ocr,False,B,2022-08-16,closing
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,total_equity,9.0,400,ocr,False,B,2022-08-16,closing
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,total_capital,9.0,440,ocr,True,B,2022-08-16,closing
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,net_revenue,11.0,10,statement row,False,C,,other flow
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,net_income,11.0,60,statement row,False,C,,other flow
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,cfo,,,,False,C,,YTD
+PNJ,2022Q2,reviewed,2022-08-15,PNJ-88c0d6231e459198ef20,88c0d6231e459198ef20123b750cb74f050852b49b8d288168a01261e313b225,True,True,capex,,,,False,C,,YTD
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,total_assets,4.0,A+B,current column OCR,True,C,,closing
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,total_capital,,,,False,C,,closing
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,net_income,,,,False,C,,quarter
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,cfo,,,,False,C,,YTD
+PNJ,2022Q2,quarterly,2022-07-21,PNJ-50e5bd089f9130d847e8,50e5bd089f9130d847e818ccf1c2d7716dc407e461e1c8e46d9b720adb055c3f,True,False,capex,,,,False,C,,YTD
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,total_assets,4.0,A+B,current column OCR,True,C,,closing
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,total_liabilities,5.0,300,ocr,False,C,,closing
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,total_capital,5.0,440,ocr,False,C,,closing
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,net_income,,,,False,C,,quarter
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,cfo,,,,False,C,,YTD
+PNJ,2022Q1,quarterly,2022-04-20,PNJ-43298d9fe4a4e2348e30,43298d9fe4a4e2348e30b66777e1004425327e1c157ce91ed9e1f60121ad6dac,True,False,capex,,,,False,C,,YTD
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,total_assets,7.0,270,ocr,False,B,2022-03-18,closing
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,total_liabilities,8.0,300,ocr,False,B,2022-03-18,closing
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,total_equity,8.0,400,ocr,False,B,2022-03-18,closing
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,total_capital,8.0,440,ocr,False,B,2022-03-18,closing
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,net_revenue,10.0,10,statement row,False,C,,other flow
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,net_income,9.0,60,statement row,False,C,,other flow
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,cfo,10.0,20,statement row,False,C,,YTD
+PNJ,2021Q4,annual,2022-03-17,PNJ-7f851f8e611f6c03c033,7f851f8e611f6c03c033700ad9e49f52aab34cd9d64a66aa9098d69b1736aa7f,True,True,capex,,,,False,C,,YTD
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,total_assets,4.0,270,ocr,False,C,,closing
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,total_capital,5.0,C+D,current column OCR,True,C,,closing
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,net_income,,,,False,C,,quarter
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,cfo,,,,False,C,,YTD
+PNJ,2021Q4,quarterly,2022-01-20,PNJ-340b781541535cc61e93,340b781541535cc61e9312d859d8afbe027e179fc4d222a21aea0586d570f708,True,False,capex,,,,False,C,,YTD
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,total_assets,4.0,A+B,current column OCR,True,B,2021-10-22,closing
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,total_liabilities,5.0,300,ocr,True,B,2021-10-22,closing
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,total_equity,5.0,400,ocr,True,B,2021-10-22,closing
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,total_capital,5.0,440,ocr,True,B,2021-10-22,closing
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,net_revenue,,,,False,C,,quarter
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,net_income,,,,False,C,,quarter
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,cfo,,,,False,C,,YTD
+PNJ,2021Q3,quarterly,2021-10-21,PNJ-17075b2c3d8af7d021de,17075b2c3d8af7d021debc0c790f0eef667a798cf8e667c2e3a527e724953862,True,True,capex,,,,False,C,,YTD
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,total_assets,,,,False,C,,closing
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,total_capital,5.0,440,ocr,False,C,,closing
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,net_income,,,,False,C,,quarter
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,cfo,,,,False,C,,YTD
+PNJ,2021Q2,quarterly,2021-07-23,PNJ-d9b894aa4ae181f47eb6,d9b894aa4ae181f47eb6e1c2431312f5952869d7dffdde3e1a52faa7f8ba3fe2,True,False,capex,,,,False,C,,YTD
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,total_assets,4.0,270,ocr,True,C,,closing
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,total_liabilities,5.0,300,ocr,False,C,,closing
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,total_capital,5.0,440,ocr,False,C,,closing
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,net_income,,,,False,C,,quarter
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,cfo,,,,False,C,,YTD
+PNJ,2021Q1,quarterly,2021-04-20,PNJ-a9fbdba8ecf51c6bf1d7,a9fbdba8ecf51c6bf1d70ed93fc5db269b989ef1e71739b6907704485f8e1995,True,False,capex,,,,False,C,,YTD
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,total_assets,7.0,270,ocr,False,B,2021-03-23,closing
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,total_liabilities,8.0,300,ocr,False,B,2021-03-23,closing
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,total_equity,8.0,400,ocr,True,B,2021-03-23,closing
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,total_capital,8.0,440,ocr,False,B,2021-03-23,closing
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,net_revenue,10.0,10,statement row,False,C,,other flow
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,net_income,,,,False,C,,other flow
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,cfo,10.0,20,statement row,False,C,,YTD
+PNJ,2020Q4,annual,2021-03-22,PNJ-556897063323a37c0832,556897063323a37c08326888ee09f2106dafc9336fbcdb9e8dcd9f9821a9337c,True,True,capex,,,,False,C,,YTD
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,total_assets,,,,False,C,,closing
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,total_liabilities,5.0,300,ocr,False,C,,closing
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,total_equity,,,,False,C,,closing
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,total_capital,,,,False,C,,closing
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,net_income,,,,False,C,,quarter
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,cfo,,,,False,C,,YTD
+PNJ,2020Q4,quarterly,2021-01-20,PNJ-d2eb8a2c98a0d4064105,d2eb8a2c98a0d4064105e32b6ccd59b380735ab431e0a77bd2b51ca99048f1f7,True,False,capex,,,,False,C,,YTD
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,total_assets,,,,False,C,,closing
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,total_equity,5.0,400,ocr,True,C,,closing
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,total_capital,,,,False,C,,closing
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,net_income,,,,False,C,,quarter
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,cfo,,,,False,C,,YTD
+PNJ,2020Q3,quarterly,2020-10-21,PNJ-8d635e66b518f7ae3a1e,8d635e66b518f7ae3a1e1f265f6e8ee1105494017a0050b000198ba02100d856,True,False,capex,,,,False,C,,YTD
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,total_assets,7.0,270,ocr,False,B,2020-08-17,closing
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,total_liabilities,8.0,300,ocr,False,B,2020-08-17,closing
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,total_equity,8.0,400,ocr,True,B,2020-08-17,closing
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,total_capital,8.0,440,ocr,False,B,2020-08-17,closing
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,net_revenue,10.0,10,statement row,False,C,,other flow
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,net_income,,,,False,C,,other flow
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,cfo,10.0,20,statement row,False,C,,YTD
+PNJ,2020Q2,reviewed,2020-08-14,PNJ-78fbb72579d5dc8d7a79,78fbb72579d5dc8d7a7953d25a318ccbff1f65beadab29cb03a73f06e1026150,True,True,capex,,,,False,C,,YTD
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,total_assets,,,,False,C,,closing
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,total_liabilities,5.0,300,ocr,False,C,,closing
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,total_equity,,,,False,C,,closing
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,total_capital,,,,False,C,,closing
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,net_income,,,,False,C,,quarter
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,cfo,,,,False,C,,YTD
+PNJ,2020Q2,quarterly,2020-07-21,PNJ-7f770ab265032e6509c4,7f770ab265032e6509c44f625c7f36ad6b7348e77698f7aa857c9195ecb2df2a,True,False,capex,,,,False,C,,YTD
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,total_assets,,,,False,C,,closing
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,total_liabilities,,,,False,C,,closing
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,total_equity,4.0,400,ocr,True,C,,closing
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,total_capital,,,,False,C,,closing
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,net_revenue,,,,False,C,,quarter
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,net_income,,,,False,C,,quarter
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,cfo,,,,False,C,,YTD
+PNJ,2020Q1,quarterly,2020-04-20,PNJ-13dbe4c79fdc3c783e9e,13dbe4c79fdc3c783e9ea8949a0cf3f8585b53e484f08ac232e8463ef67b46f1,True,False,capex,,,,False,C,,YTD
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,total_assets,10.0,270,txt,False,A,,closing
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,total_liabilities,11.0,300,txt,False,A,,closing
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,total_equity,11.0,400,txt,False,A,,closing
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,total_capital,11.0,440,txt,False,A,,closing
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,net_revenue,,,,False,C,,other flow
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,net_income,13.0,60,statement row,False,C,,other flow
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,cfo,,,,False,C,,YTD
+REE,2024Q4,annual,2025-03-11,REE-cb390ca3020463661fe7,cb390ca3020463661fe79fd653e7c5ba5d270221b1eeaed08c6978fc35993627,True,True,capex,,,,False,C,,YTD
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,total_assets,3.0,270,txt,True,A,,closing
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,total_liabilities,3.0,300,txt,True,A,,closing
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,total_equity,4.0,400,txt,True,A,,closing
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,total_capital,4.0,440,txt,True,A,,closing
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,net_revenue,5.0,10,statement row,True,A,,quarter
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,net_income,5.0,60,statement row,True,A,,quarter
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,cfo,7.0,20,statement row,True,A,,YTD
+REE,2024Q4,quarterly,2025-01-24,REE-940f1a0739ef0e096d04,940f1a0739ef0e096d04f5392690e791f6b8337be926ac538b2c2c647995cd9b,True,True,capex,7.0,21,statement row,True,A,,YTD
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,total_assets,3.0,270,txt,True,A,2024-10-31,closing
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,total_liabilities,3.0,300,txt,True,A,2024-10-31,closing
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,total_equity,4.0,400,txt,True,A,2024-10-31,closing
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,total_capital,4.0,440,txt,True,A,2024-10-31,closing
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,net_revenue,5.0,10,statement row,True,C,,quarter
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,cfo,7.0,20,statement row,True,A,2024-10-31,YTD
+REE,2024Q3,quarterly,2024-10-30,REE-5a168d0e3baee3b31952,5a168d0e3baee3b31952b45d9610846d5879a1fe02d4030b828e90afd1021717,True,True,capex,7.0,21,statement row,True,A,2024-10-31,YTD
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,total_assets,,,,False,C,,closing
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,total_liabilities,10.0,300,ocr,False,C,,closing
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,total_equity,,,,False,C,,closing
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,total_capital,,,,False,C,,closing
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,net_revenue,13.0,10,statement row,False,C,,other flow
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,net_income,12.0,60,statement row,False,C,,other flow
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,cfo,,,,False,C,,YTD
+REE,2024Q2,reviewed,2024-08-15,REE-868b317ae756da4f0e92,868b317ae756da4f0e92d64a5b31ca4e867809743091e392173d4aa739d855d3,True,False,capex,,,,False,C,,YTD
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,total_assets,4.0,270,txt,False,A,2024-07-31,closing
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,total_liabilities,4.0,300,txt,False,A,2024-07-31,closing
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,total_equity,5.0,400,txt,False,A,2024-07-31,closing
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,total_capital,5.0,440,txt,False,A,2024-07-31,closing
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,net_revenue,6.0,10,statement row,False,C,,quarter
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,net_income,6.0,60,statement row,False,C,,quarter
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,cfo,8.0,20,statement row,False,C,,YTD
+REE,2024Q2,quarterly,2024-07-30,REE-4dfb980eb2a1924781af,4dfb980eb2a1924781afab89694c5ee1d440c802e3bf36ed49238d3e1d744641,True,True,capex,8.0,21,statement row,False,C,,YTD
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,total_assets,3.0,270,txt,True,A,2024-05-02,closing
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,total_liabilities,3.0,300,txt,True,A,2024-05-02,closing
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,total_equity,4.0,400,txt,True,A,2024-05-02,closing
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,total_capital,4.0,440,txt,True,A,2024-05-02,closing
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,net_revenue,,,,False,C,,quarter
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,net_income,,,,False,C,,quarter
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,cfo,7.0,20,statement row,True,A,2024-05-02,YTD
+REE,2024Q1,quarterly,2024-04-26,REE-acdd0de863705b31fb6e,acdd0de863705b31fb6e19f1e1381f60fd668491ce2dfeeda6ae78aceb2cdcfb,True,True,capex,7.0,21,statement row,True,A,2024-05-02,YTD
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,total_assets,12.0,270,txt,False,C,,closing
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,total_liabilities,13.0,300,txt,False,C,,closing
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,total_equity,13.0,400,txt,False,C,,closing
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,total_capital,13.0,440,txt,False,C,,closing
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,net_revenue,,,,False,C,,other flow
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,net_income,,,,False,C,,other flow
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,cfo,,,,False,C,,YTD
+REE,2023Q4,annual,2024-03-08,REE-8db0539c86a3b85b9e3f,8db0539c86a3b85b9e3fe9285451a135052b17304f33e6e5a84dbcbc85d0a55c,True,False,capex,,,,False,C,,YTD
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,total_assets,4.0,270,txt,True,A,2024-01-31,closing
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,total_liabilities,4.0,300,txt,True,A,2024-01-31,closing
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,total_equity,5.0,400,txt,True,A,2024-01-31,closing
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,total_capital,5.0,440,txt,True,A,2024-01-31,closing
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,net_revenue,,,,False,C,,quarter
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,net_income,,,,False,C,,quarter
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,cfo,8.0,20,statement row,True,A,2024-01-31,YTD
+REE,2023Q4,quarterly,2024-01-30,REE-cee977cbba733c6f8569,cee977cbba733c6f85694aca6f422318716989772a90381d874b0a6bfabdecb7,True,True,capex,8.0,21,statement row,True,A,2024-01-31,YTD
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,total_assets,3.0,270,txt,True,A,2023-10-31,closing
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,total_liabilities,3.0,300,txt,True,A,2023-10-31,closing
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,total_equity,4.0,400,txt,True,A,2023-10-31,closing
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,total_capital,4.0,440,txt,True,A,2023-10-31,closing
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,net_revenue,5.0,10,statement row,True,C,,quarter
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,cfo,7.0,20,statement row,False,C,,YTD
+REE,2023Q3,quarterly,2023-10-30,REE-20bd5127dffe0a65e65b,20bd5127dffe0a65e65b82dc7cf823055b571a02faaa0cf62c04bffe924b4727,True,True,capex,7.0,21,statement row,False,C,,YTD
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,total_assets,,,,False,C,,closing
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,total_liabilities,10.0,300,ocr,False,C,,closing
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,total_equity,10.0,400,ocr,False,C,,closing
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,total_capital,10.0,440,ocr,False,C,,closing
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,net_revenue,13.0,10,statement row,False,C,,other flow
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,net_income,,,,False,C,,other flow
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,cfo,,,,False,C,,YTD
+REE,2023Q2,reviewed,2023-08-17,REE-1ee89d55fcc3e4e862c5,1ee89d55fcc3e4e862c5e676ccf7a9b869c1db110955ef2cbed357fcc65b5646,True,False,capex,,,,False,C,,YTD
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,total_assets,3.0,270,txt,True,C,,closing
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,total_liabilities,3.0,300,txt,True,C,,closing
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,total_equity,4.0,400,txt,False,C,,closing
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,total_capital,,,,False,C,,closing
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,net_revenue,,,,False,C,,quarter
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,net_income,,,,False,C,,quarter
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,cfo,,,,False,C,,YTD
+REE,2023Q2,quarterly,2023-07-28,REE-1c5127f8122dc52af2c3,1c5127f8122dc52af2c39c4e37eb4a8b6d1d256bbf88ebb563092bed1c70d814,True,False,capex,,,,False,C,,YTD
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,total_assets,3.0,270,txt,True,C,,closing
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,total_liabilities,3.0,300,txt,True,C,,closing
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,total_equity,4.0,400,txt,False,C,,closing
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,total_capital,4.0,440,txt,True,C,,closing
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,net_revenue,,,,False,C,,quarter
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,net_income,,,,False,C,,quarter
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,cfo,,,,False,C,,YTD
+REE,2023Q1,quarterly,2023-04-27,REE-a711012d9389da57efe1,a711012d9389da57efe18b626f29d97d886ed2b1ed4a6a98655883c4fe01655a,True,False,capex,7.0,21,statement row,True,A,2023-04-28,YTD
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,total_assets,10.0,270,txt,False,A,2023-03-09,closing
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,total_liabilities,11.0,300,txt,False,A,2023-03-09,closing
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,total_equity,11.0,400,txt,False,A,2023-03-09,closing
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,total_capital,11.0,440,txt,False,A,2023-03-09,closing
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,net_revenue,,,,False,C,,other flow
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,net_income,13.0,60,statement row,False,C,,other flow
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,cfo,,,,False,C,,YTD
+REE,2022Q4,annual,2023-03-08,REE-da3ca48c0299ba78caf3,da3ca48c0299ba78caf3f240d36d08e87b58872b6f1bb81c1dae648ea3876149,True,True,capex,,,,False,C,,YTD
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,total_assets,,,,False,C,,closing
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,total_liabilities,3.0,300,txt,True,C,,closing
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,total_equity,4.0,400,txt,True,C,,closing
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,total_capital,,,,False,C,,closing
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,net_revenue,5.0,10,statement row,True,A,2023-01-31,quarter
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,net_income,5.0,60,statement row,True,A,2023-01-31,quarter
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,cfo,6.0,20,statement row,True,A,2023-01-31,YTD
+REE,2022Q4,quarterly,2023-01-30,REE-3adc1aa4ff0481611dc4,3adc1aa4ff0481611dc4d033aaef91970d5c3888632d24c018470ae13f177fd2,True,False,capex,6.0,21,statement row,True,A,2023-01-31,YTD
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,total_assets,,,,False,C,,closing
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,total_liabilities,3.0,300,txt,True,C,,closing
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,total_equity,4.0,400,txt,True,C,,closing
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,total_capital,4.0,440,txt,True,C,,closing
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,net_revenue,,,,False,C,,quarter
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,net_income,,,,False,C,,quarter
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,cfo,,,,False,C,,YTD
+REE,2022Q3,quarterly,2022-10-28,REE-56b42ec47bd4daaf7c0b,56b42ec47bd4daaf7c0b7ec99c097b361389acb431226845b0cf4cdbeae21fd4,True,False,capex,,,,False,C,,YTD
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,total_assets,9.0,270,txt,False,C,,closing
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,total_liabilities,10.0,300,txt,False,C,,closing
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,total_equity,10.0,400,txt,False,C,,closing
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,total_capital,10.0,440,txt,False,C,,closing
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,net_revenue,,,,False,C,,other flow
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,net_income,12.0,60,statement row,False,C,,other flow
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,cfo,,,,False,C,,YTD
+REE,2022Q2,reviewed,2022-08-18,REE-4e7752bf7d18eaa0f046,4e7752bf7d18eaa0f04640c1f9723661ada108a8caec2c393686808f96dd5614,True,False,capex,,,,False,C,,YTD
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,total_assets,3.0,270,txt,True,A,2022-07-29,closing
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,total_liabilities,3.0,300,txt,True,A,2022-07-29,closing
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,total_equity,4.0,400,txt,True,A,2022-07-29,closing
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,total_capital,4.0,440,txt,True,A,2022-07-29,closing
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,net_revenue,5.0,10,statement row,True,A,2022-07-29,quarter
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,net_income,5.0,60,statement row,True,A,2022-07-29,quarter
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,cfo,7.0,20,statement row,True,A,2022-07-29,YTD
+REE,2022Q2,quarterly,2022-07-28,REE-f0ae73c208579cfa311a,f0ae73c208579cfa311a1f666ba6d174d8065a0c3a0559b9551afeb58030c947,True,True,capex,7.0,21,statement row,True,A,2022-07-29,YTD
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,total_assets,3.0,270,txt,True,A,2022-04-28,closing
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,total_liabilities,3.0,300,txt,True,A,2022-04-28,closing
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,total_equity,4.0,400,txt,True,A,2022-04-28,closing
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,total_capital,4.0,440,txt,True,A,2022-04-28,closing
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,net_revenue,5.0,10,statement row,True,A,2022-04-28,quarter
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,net_income,5.0,60,statement row,True,A,2022-04-28,quarter
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,cfo,7.0,20,statement row,True,A,2022-04-28,YTD
+REE,2022Q1,quarterly,2022-04-27,REE-bc78214562afa1ea0207,bc78214562afa1ea020771f26355799476c68e44ad20b58f4d1d12b6f0d540e8,True,True,capex,7.0,21,statement row,True,A,2022-04-28,YTD
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,total_assets,8.0,270,txt,False,C,,closing
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,total_liabilities,9.0,300,txt,False,C,,closing
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,total_equity,,,,False,C,,closing
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,total_capital,9.0,440,txt,False,C,,closing
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,net_revenue,,,,False,C,,other flow
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,cfo,,,,False,C,,YTD
+REE,2021Q4,annual,2022-03-08,REE-fc5340d7ceef68fa90bc,fc5340d7ceef68fa90bcd407572442db2bf70a7cf06e03883466bca170e26faa,True,False,capex,,,,False,C,,YTD
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,total_assets,3.0,270,ocr,True,A,2022-01-28,closing
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,total_liabilities,3.0,300,ocr,True,A,2022-01-28,closing
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,total_equity,4.0,400,ocr,True,A,2022-01-28,closing
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,total_capital,4.0,440,ocr,True,A,2022-01-28,closing
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,net_revenue,5.0,10,statement row,True,A,2022-01-28,quarter
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,net_income,5.0,60,statement row,True,A,2022-01-28,quarter
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,cfo,,,,False,C,,YTD
+REE,2021Q4,quarterly,2022-01-27,REE-1961b6462b6cf6c47705,1961b6462b6cf6c4770513a9cfea27f8788c9c23703d449d9f9b55ce87890ac0,True,True,capex,7.0,21,statement row,True,A,2022-01-28,YTD
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,total_assets,3.0,270,txt,False,A,2021-11-01,closing
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,total_liabilities,3.0,300,txt,False,A,2021-11-01,closing
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,total_equity,4.0,400,txt,False,A,2021-11-01,closing
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,total_capital,4.0,440,txt,False,A,2021-11-01,closing
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,net_revenue,5.0,10,statement row,False,C,,quarter
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,net_income,5.0,60,statement row,False,C,,quarter
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,cfo,7.0,20,statement row,False,C,,YTD
+REE,2021Q3,quarterly,2021-10-29,REE-e9377793735612ee32d0,e9377793735612ee32d0cb8124089334b07bd7d0f42fb696918e341472c1094a,True,True,capex,7.0,21,statement row,False,C,,YTD
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,total_assets,,,,False,C,,closing
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,total_liabilities,9.0,300,ocr,False,C,,closing
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,total_equity,9.0,400,ocr,False,C,,closing
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,total_capital,,,,False,C,,closing
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,net_revenue,12.0,10,statement row,False,C,,other flow
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,cfo,,,,False,C,,YTD
+REE,2021Q2,reviewed,2021-08-13,REE-0338e10e68778bbe2422,0338e10e68778bbe24223d39e2b5fe31448677e47517356ac0575f85d758b322,True,False,capex,,,,False,C,,YTD
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,total_assets,3.0,270,txt,True,A,2021-07-30,closing
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,total_liabilities,3.0,300,txt,True,A,2021-07-30,closing
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,total_equity,4.0,400,txt,True,A,2021-07-30,closing
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,total_capital,4.0,440,txt,True,A,2021-07-30,closing
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,net_revenue,5.0,10,statement row,True,A,2021-07-30,quarter
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,net_income,5.0,60,statement row,True,A,2021-07-30,quarter
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,cfo,7.0,20,statement row,True,A,2021-07-30,YTD
+REE,2021Q2,quarterly,2021-07-29,REE-cfde23df37d3d6e2f1c7,cfde23df37d3d6e2f1c75a49d171a6c04b0198cae6c34f498d7458c8b530a8c1,True,True,capex,7.0,21,statement row,True,A,2021-07-30,YTD
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,total_assets,3.0,270,txt,True,A,2021-05-04,closing
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,total_liabilities,3.0,300,txt,True,A,2021-05-04,closing
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,total_equity,4.0,400,txt,True,A,2021-05-04,closing
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,total_capital,4.0,440,txt,True,A,2021-05-04,closing
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,net_revenue,5.0,10,statement row,True,C,,quarter
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,cfo,7.0,20,statement row,True,A,2021-05-04,YTD
+REE,2021Q1,quarterly,2021-04-29,REE-ffa8747f6149b3e928ca,ffa8747f6149b3e928cafc3732cecb6d555d0606de99485f2d2c337ac5bb538b,True,True,capex,7.0,21,statement row,True,A,2021-05-04,YTD
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,total_assets,8.0,270,txt,False,C,,closing
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,total_liabilities,9.0,300,txt,False,C,,closing
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,total_equity,9.0,400,txt,False,C,,closing
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,total_capital,,,,False,C,,closing
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,net_revenue,,,,False,C,,other flow
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,cfo,,,,False,C,,YTD
+REE,2020Q4,annual,2021-03-03,REE-e559f66dc1b5ee04080c,e559f66dc1b5ee04080c7bac89eef5fa7a7f4917ebed974c501cc22a00595c2b,True,False,capex,,,,False,C,,YTD
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,total_assets,3.0,270,txt,True,A,2021-02-01,closing
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,total_liabilities,3.0,300,txt,True,A,2021-02-01,closing
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,total_equity,4.0,400,txt,True,A,2021-02-01,closing
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,total_capital,4.0,440,txt,True,A,2021-02-01,closing
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,net_revenue,5.0,10,statement row,True,C,,quarter
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,cfo,7.0,20,statement row,True,A,2021-02-01,YTD
+REE,2020Q4,quarterly,2021-01-29,REE-a68f6c780ce07f0005ca,a68f6c780ce07f0005cabb407e6cca4652998af9f7339c2e604977087f785170,True,True,capex,7.0,21,statement row,True,A,2021-02-01,YTD
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,total_assets,3.0,270,txt,True,A,2020-11-02,closing
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,total_liabilities,3.0,300,txt,True,A,2020-11-02,closing
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,total_equity,4.0,400,txt,True,A,2020-11-02,closing
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,total_capital,4.0,440,txt,True,A,2020-11-02,closing
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,net_revenue,,,,False,C,,quarter
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,net_income,,,,False,C,,quarter
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,cfo,7.0,20,statement row,True,A,2020-11-02,YTD
+REE,2020Q3,quarterly,2020-10-30,REE-54d9e8ace93f7ac23c24,54d9e8ace93f7ac23c240350adedb7b2df9dc5cf8b698582e3183281d7b1ae32,True,True,capex,7.0,21,statement row,True,A,2020-11-02,YTD
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,total_assets,8.0,270,txt,False,A,2020-08-12,closing
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,total_liabilities,9.0,300,txt,False,A,2020-08-12,closing
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,total_equity,9.0,400,txt,False,A,2020-08-12,closing
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,total_capital,9.0,440,txt,False,A,2020-08-12,closing
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,net_revenue,,,,False,C,,other flow
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,net_income,11.0,60,statement row,False,C,,other flow
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,cfo,,,,False,C,,YTD
+REE,2020Q2,reviewed,2020-08-11,REE-01579bd8f3b2de6b1caf,01579bd8f3b2de6b1caf60e747983f79921bfc9fa34579396579d31d88bc594d,True,True,capex,,,,False,C,,YTD
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,total_assets,3.0,270,txt,True,A,2020-07-28,closing
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,total_liabilities,3.0,300,txt,True,A,2020-07-28,closing
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,total_equity,4.0,400,txt,True,A,2020-07-28,closing
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,total_capital,4.0,440,txt,True,A,2020-07-28,closing
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,net_revenue,,,,False,C,,quarter
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,cfo,7.0,20,statement row,True,A,2020-07-28,YTD
+REE,2020Q2,quarterly,2020-07-27,REE-fd10ed6555fd7042113c,fd10ed6555fd7042113cf3caa5b364dea36bdd9aef307acd48fe75b3c0bcf774,True,True,capex,7.0,21,statement row,True,A,2020-07-28,YTD
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,total_assets,3.0,270,txt,True,A,2020-05-04,closing
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,total_liabilities,3.0,300,txt,True,A,2020-05-04,closing
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,total_equity,4.0,400,txt,True,A,2020-05-04,closing
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,total_capital,4.0,440,txt,True,A,2020-05-04,closing
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,net_revenue,5.0,10,statement row,True,C,,quarter
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,cfo,7.0,20,statement row,True,A,2020-05-04,YTD
+REE,2020Q1,quarterly,2020-04-29,REE-1ceffe65d78cc6c1e8cf,1ceffe65d78cc6c1e8cf98530dcbcfeaaaf60520408e4383a633c08d02f83971,True,True,capex,7.0,21,statement row,True,A,2020-05-04,YTD
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,total_assets,8.0,270,txt,False,C,,closing
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,total_liabilities,9.0,300,txt,False,C,,closing
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,total_equity,9.0,400,txt,False,C,,closing
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,total_capital,9.0,440,txt,False,C,,closing
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,net_revenue,,,,False,C,,other flow
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,cfo,,,,False,C,,YTD
+REE,2019Q4,annual,2020-03-10,REE-762f3c09a9f1e8b76271,762f3c09a9f1e8b76271a3300e956adc4ad8f35dc7d42fa92d76849fb5da2786,True,False,capex,,,,False,C,,YTD
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,total_assets,3.0,270,txt,True,C,,closing
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,total_liabilities,3.0,300,txt,False,C,,closing
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,total_equity,4.0,400,txt,True,C,,closing
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,total_capital,4.0,440,txt,True,C,,closing
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,net_revenue,,,,False,C,,quarter
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,net_income,5.0,60,statement row,True,A,2020-01-30,quarter
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,cfo,7.0,20,statement row,True,C,,YTD
+REE,2019Q4,quarterly,2020-01-22,REE-788163b860a8f9e271a8,788163b860a8f9e271a8e5b352d79db9bc452bbe7842b86cded007027ceed54a,True,False,capex,7.0,21,statement row,False,C,,YTD
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,total_assets,3.0,270,txt,True,C,,closing
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,total_liabilities,3.0,300,txt,True,C,,closing
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,total_equity,4.0,400,txt,True,C,,closing
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,total_capital,4.0,440,txt,True,C,,closing
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,net_revenue,,,,False,C,,quarter
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,net_income,5.0,60,statement row,False,C,,quarter
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,cfo,7.0,20,statement row,True,A,2019-10-30,YTD
+REE,2019Q3,quarterly,2019-10-29,REE-72683e098649215f203b,72683e098649215f203bcdfa7af1e4bef3781a4c862371621a96c415482cf0cb,True,False,capex,7.0,21,statement row,True,A,2019-10-30,YTD
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,total_assets,8.0,270,txt,False,C,,closing
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,total_liabilities,9.0,300,txt,False,C,,closing
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,total_equity,9.0,400,txt,False,C,,closing
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,total_capital,9.0,440,txt,False,C,,closing
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,net_revenue,,,,False,C,,other flow
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,cfo,,,,False,C,,YTD
+REE,2019Q2,reviewed,2019-08-14,REE-960b2d62362dc52358f7,960b2d62362dc52358f7334fd4863846f5a4c121fc0022a3c8ed52a518aefb21,True,False,capex,,,,False,C,,YTD
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,total_assets,3.0,270,txt,True,A,2019-07-30,closing
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,total_liabilities,3.0,300,txt,True,A,2019-07-30,closing
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,total_equity,4.0,400,txt,True,A,2019-07-30,closing
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,total_capital,4.0,440,txt,True,A,2019-07-30,closing
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,net_revenue,,,,False,C,,quarter
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,net_income,5.0,60,statement row,True,C,,quarter
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,cfo,7.0,20,statement row,True,A,2019-07-30,YTD
+REE,2019Q2,quarterly,2019-07-29,REE-8f27c3ff9cc471a61677,8f27c3ff9cc471a6167764c14e9d676c71e394bc2a11a3f6a4aac8efe59928ba,True,True,capex,7.0,21,statement row,True,A,2019-07-30,YTD
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,total_assets,3.0,270,ocr,True,A,2019-05-02,closing
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,total_liabilities,3.0,300,ocr,True,A,2019-05-02,closing
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,total_equity,4.0,400,ocr,True,A,2019-05-02,closing
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,total_capital,4.0,440,ocr,True,A,2019-05-02,closing
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,net_revenue,6.0,10,statement row,False,C,,quarter
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,net_income,,,,False,C,,quarter
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,cfo,6.0,20,statement row,True,A,2019-05-02,YTD
+REE,2019Q1,quarterly,2019-04-26,REE-19bbe2ed72972516bcee,19bbe2ed72972516bceedb1c41e4c0286de8b2e19c340514c3eabed0de019c54,True,True,capex,6.0,21,statement row,True,A,2019-05-02,YTD
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,total_assets,8.0,270,txt,False,C,,closing
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,total_liabilities,9.0,300,txt,False,C,,closing
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,total_equity,9.0,400,txt,False,C,,closing
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,total_capital,,,,False,C,,closing
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,net_revenue,,,,False,C,,other flow
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,cfo,,,,False,C,,YTD
+REE,2018Q4,annual,2019-03-08,REE-4ca18e225b4b4250fbfb,4ca18e225b4b4250fbfb50fdb6f6e09bd20ab6e5f83f42851632bac450632f8c,True,False,capex,,,,False,C,,YTD
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,total_assets,3.0,270,ocr,True,A,2019-01-30,closing
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,total_liabilities,3.0,300,ocr,True,A,2019-01-30,closing
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,total_equity,4.0,400,ocr,True,A,2019-01-30,closing
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,total_capital,4.0,440,ocr,True,A,2019-01-30,closing
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,net_revenue,7.0,10,statement row,False,C,,quarter
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,net_income,5.0,60,statement row,True,A,2019-01-30,quarter
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,cfo,,,,False,C,,YTD
+REE,2018Q4,quarterly,2019-01-29,REE-7da2332ce0a1dbfacc91,7da2332ce0a1dbfacc9151b9a996970496e90f3f69b10a9f7e17b44a66115ca1,True,True,capex,7.0,21,statement row,True,A,2019-01-30,YTD
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,total_assets,3.0,270,ocr,True,C,,closing
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,total_liabilities,3.0,300,ocr,False,C,,closing
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,total_equity,4.0,400,ocr,True,C,,closing
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,total_capital,4.0,440,ocr,True,C,,closing
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,net_revenue,,,,False,C,,quarter
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,net_income,5.0,60,statement row,True,A,2018-10-30,quarter
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,cfo,7.0,20,statement row,True,A,2018-10-30,YTD
+REE,2018Q3,quarterly,2018-10-29,REE-fd025b48d9fa691eb88b,fd025b48d9fa691eb88bf1686e450b54aa84fdb8e5b3fb03c89a07f6614c56ce,True,False,capex,7.0,21,statement row,True,A,2018-10-30,YTD
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,total_assets,,,,False,C,,closing
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,total_liabilities,8.0,300,ocr,False,C,,closing
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,total_equity,8.0,400,ocr,False,C,,closing
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,total_capital,8.0,440,ocr,False,C,,closing
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,net_revenue,11.0,10,statement row,False,C,,other flow
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,net_income,10.0,60,statement row,False,C,,other flow
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,cfo,,,,False,C,,YTD
+REE,2018Q2,reviewed,2018-08-10,REE-e27f09f89ee66beee544,e27f09f89ee66beee5443f34f1537ef59767a12bdf2397109980a17477abe05f,True,False,capex,,,,False,C,,YTD
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,total_assets,3.0,270,ocr,True,A,2018-07-31,closing
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,total_liabilities,3.0,300,ocr,True,A,2018-07-31,closing
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,total_equity,4.0,400,ocr,True,A,2018-07-31,closing
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,total_capital,4.0,440,ocr,True,A,2018-07-31,closing
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,net_revenue,,,,False,C,,quarter
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,net_income,5.0,60,statement row,True,A,2018-07-31,quarter
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,cfo,,,,False,C,,YTD
+REE,2018Q2,quarterly,2018-07-30,REE-28ab8594695a3b92bd93,28ab8594695a3b92bd93acf17faf4ea1c6976f864ea026a9ff5a367c3a3e351d,True,True,capex,7.0,21,statement row,True,A,2018-07-31,YTD
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,total_assets,3.0,270,ocr,True,A,2018-04-27,closing
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,total_liabilities,3.0,300,ocr,True,A,2018-04-27,closing
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,total_equity,4.0,400,ocr,True,A,2018-04-27,closing
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,total_capital,4.0,440,ocr,True,A,2018-04-27,closing
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,net_revenue,,,,False,C,,quarter
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,net_income,5.0,60,statement row,True,A,2018-04-27,quarter
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,cfo,,,,False,C,,YTD
+REE,2018Q1,quarterly,2018-04-26,REE-311286adf8418b18167d,311286adf8418b18167df83381851dd2aa504844e49dd1914b647ec80d368371,True,True,capex,7.0,21,statement row,True,A,2018-04-27,YTD
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,total_assets,,,,False,C,,closing
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,total_liabilities,9.0,300,ocr,False,C,,closing
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,total_equity,9.0,400,ocr,False,C,,closing
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,total_capital,,,,False,C,,closing
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,net_revenue,12.0,10,statement row,False,C,,other flow
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,cfo,,,,False,C,,YTD
+REE,2017Q4,annual,2018-03-12,REE-ceee3781415d38640749,ceee3781415d3864074984f8f45228b2c5668ea632b956b96d72883eaa67c3c7,True,False,capex,,,,False,C,,YTD
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,total_assets,3.0,270,ocr,True,A,2018-01-31,closing
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,total_liabilities,3.0,300,ocr,True,A,2018-01-31,closing
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,total_equity,4.0,400,ocr,True,A,2018-01-31,closing
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,total_capital,4.0,440,ocr,True,A,2018-01-31,closing
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,net_revenue,,,,False,C,,quarter
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,net_income,,,,False,C,,quarter
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,cfo,,,,False,C,,YTD
+REE,2017Q4,quarterly,2018-01-30,REE-b51c8b521ba59387eaa9,b51c8b521ba59387eaa97a5da0c3bd6ce5b06bf04400e00216b09795ca908c48,True,True,capex,7.0,21,statement row,True,A,2018-01-31,YTD
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,total_assets,3.0,270,ocr,True,A,2018-01-02,closing
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,total_liabilities,3.0,300,ocr,True,A,2018-01-02,closing
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,total_equity,4.0,400,ocr,True,A,2018-01-02,closing
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,total_capital,4.0,440,ocr,True,A,2018-01-02,closing
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,net_revenue,,,,False,C,,quarter
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,net_income,5.0,60,statement row,True,A,2018-01-02,quarter
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,cfo,,,,False,C,,YTD
+REE,2017Q3,quarterly,2017-10-27,REE-0a0216e98e0fdadc5682,0a0216e98e0fdadc5682c3eed315a17dda2954fecb8952eb97448a7c6054a9cb,True,True,capex,,,,False,C,,YTD
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,total_assets,,,,False,C,,closing
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,total_liabilities,9.0,300,ocr,False,C,,closing
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,total_equity,9.0,400,ocr,False,C,,closing
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,total_capital,9.0,440,ocr,False,C,,closing
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,net_revenue,12.0,10,statement row,False,C,,other flow
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,cfo,,,,False,C,,YTD
+REE,2017Q2,reviewed,2017-08-21,REE-cc9df4ec2808ffa3c400,cc9df4ec2808ffa3c400e6eb89da6dd59195e9ff2af88cc9f16311ed43b0c4e0,True,False,capex,,,,False,C,,YTD
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,total_assets,3.0,270,ocr,True,A,2018-01-02,closing
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,total_liabilities,3.0,300,ocr,True,A,2018-01-02,closing
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,total_equity,4.0,400,ocr,True,A,2018-01-02,closing
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,total_capital,4.0,440,ocr,True,A,2018-01-02,closing
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,net_revenue,,,,False,C,,quarter
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,net_income,5.0,60,statement row,True,A,2018-01-02,quarter
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,cfo,7.0,20,statement row,True,A,2018-01-02,YTD
+REE,2017Q2,quarterly,2017-07-27,REE-3f64c0544e90bcf00c15,3f64c0544e90bcf00c1506abe2cc2027a0465af56c3b4a7425ee624fab562507,True,True,capex,7.0,21,statement row,True,A,2018-01-02,YTD
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,total_assets,3.0,270,ocr,True,C,,closing
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,total_liabilities,3.0,300,ocr,True,C,,closing
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,total_equity,4.0,400,ocr,False,C,,closing
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,total_capital,4.0,440,ocr,True,C,,closing
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,net_revenue,,,,False,C,,quarter
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,net_income,,,,False,C,,quarter
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,cfo,,,,False,C,,YTD
+REE,2017Q1,quarterly,2017-04-27,REE-50b682159f251ef67f9d,50b682159f251ef67f9d92ae78ad338f939693d1fa008d57033beacb9f4f63cb,True,False,capex,7.0,21,statement row,False,C,,YTD
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,total_assets,,,,False,C,,closing
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,total_liabilities,9.0,300,ocr,False,C,,closing
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,total_equity,9.0,400,ocr,False,C,,closing
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,total_capital,9.0,440,ocr,False,C,,closing
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,net_revenue,12.0,10,statement row,False,C,,other flow
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,net_income,11.0,60,statement row,False,C,,other flow
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,cfo,,,,False,C,,YTD
+REE,2016Q4,annual,2017-03-09,REE-d3f8e6f9153ac7638197,d3f8e6f9153ac76381971515c7aca21d34acec44b409b4a56bd280aa4986d889,True,False,capex,,,,False,C,,YTD
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,total_assets,3.0,270,ocr,True,A,2018-01-02,closing
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,total_liabilities,3.0,300,ocr,True,A,2018-01-02,closing
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,total_equity,4.0,400,ocr,True,A,2018-01-02,closing
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,total_capital,4.0,440,ocr,True,A,2018-01-02,closing
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,net_revenue,,,,False,C,,quarter
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,net_income,,,,False,C,,quarter
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,cfo,,,,False,C,,YTD
+REE,2016Q4,quarterly,2017-01-25,REE-36a2dc3e3e5ccb0c2890,36a2dc3e3e5ccb0c2890fbaa0930cba9ab5ca31d8281e8420667f3256317b660,True,True,capex,,,,False,C,,YTD

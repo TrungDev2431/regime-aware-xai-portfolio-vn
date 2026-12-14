@@ -1,0 +1,26 @@
+VN30 gaps DatetimeIndex(['2019-09-20', '2019-10-09', '2019-10-11', '2019-10-16',
+               '2019-10-25', '2019-10-28', '2019-11-20', '2020-01-06',
+               '2020-01-07', '2020-02-19'],
+              dtype='datetime64[ns]', name='date', freq=None)
+index pairs 1632 {'count': 1632.0, 'mean': 1.9510049019607851, 'std': 2.185760330674871, 'min': 0.0, '25%': 0.6200000000000045, '50%': 1.3349999999999227, '75%': 2.5524999999999523, 'max': 30.210000000000036}
+flow audit 1181 {'count': 1180.0, 'mean': -0.004547666048784156, 'std': 0.055256247561977244, 'min': -0.27234571419918097, '25%': -0.028578218350404926, '50%': -0.0063997016837568955, '75%': 0.014078421242942236, 'max': 0.8126685829211192} 0 0
+Missing members             date ticker
+3438  2018-04-17    STB
+4153  2018-05-11    BMP
+8428  2018-09-10    PNJ
+27116 2020-03-11    HPG
+36110 2020-11-24    EIB
+36111 2020-11-24    FPT
+36115 2020-11-24    HDB
+36125 2020-11-24    NVL
+36290 2020-11-27    TCH
+38825 2021-02-09    NVL extreme members Empty DataFrame
+Columns: [date, ticker, ret]
+Index: []
+{'date': 0, 'advances': 0, 'declines': 0, 'positive': 59, 'n': 0, 'ad_ratio': 90, 'above20': 59, 'above50': 59, 'above200': 199, 'mean_ret': 59, 'median_ret': 59, 'dispersion': 59, 'skew': 59, 'liquidity': 59, 'corr20': 78, 'vn30': 0, 'vnindex': 0, 'market_volume': 0, 'market_value': 0, 'market_ret': 1, 'trend': 20, 'drawdown': 0, 'mvol20': 20, 'mvol60': 60, 'volume_z': 19, 'fx_obs': 7, 'fx': 7, 'fx_change': 14, 'fx_vol': 147, 'on_obs': 8, 'on': 8, 'on_change': 16, 'on_vol': 168, 'sp_obs': 1, 'sp': 1, 'sp_change': 2, 'sp_vol': 21, 'dxy_obs': 1, 'dxy': 1, 'dxy_change': 2, 'dxy_vol': 21, 'dji_obs': 1, 'dji': 1, 'dji_change': 2, 'dji_vol': 21, 'flow_obs': 11, 'flow_z': 729, 'ratio': 575} 50076
+{'core': 'PASS_WITH_LIMITATIONS', 'checks': {'raw_unchanged': True, 'shared_snapshot': True, 'unique': True, 'membership': True, 'active_coverage': True, 'finite_prices': True, 'ranges': True, 'returns': True, 'benchmarks': True, 'lags': True, 'market_state': True, 'universe_calendar': True, 'time_range': True}, 'accounting': {'fiscal_rows': 1781, 'date_source': {'regulatory_lag': 1781}, 'valuation_rows': 87698, 'cap_disagreements': 0, 'valuation_early': 0}, 'statuses': {'expanded': 'MISSING', 'fundamental': 'BLOCKED', 'valuation': 'BLOCKED', 'macro_vintages': 'MISSING', 'full_weights': 'INSUFFICIENT_COVERAGE', 'official_actions': 'BLOCKED', 'foreign_market': 'VERIFIED_WITH_LIMITATIONS', 'foreign_stock': 'MISSING', 'sector_pit': 'BLOCKED'}, 'dates': 1748, 'members': 50, 'eligible_rows': 50076, 'missing_member_quotes': 10, 'invalid_ranges': 153, 'proxy_max_abs_member_return': 0.07277289836888334, 'sparse_weights': 1748}
+f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16
+inputs 936 differences []
+processing 6 differences []
+products 14 differences []
+PASS identical manifest

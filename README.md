@@ -4,13 +4,21 @@ Does adding estimated market states improve cross-sectional rankings and net por
 
 **Result.** Adding GMM probabilities to stock-only XGBoost increased mean monthly Rank IC by 0.0341 and net Sharpe by 0.0649 in this sample. Both paired 95% intervals include zero. Adding probabilities to raw market controls changed IC by just 0.0022. Momentum earned the highest net Sharpe among those five comparisons.
 
-## Current recovery edition · 15 December 2026
+## Final feature audit · 15 December 2026
+
+[Paper](reports/final/report.pdf) · [Editable paper](reports/final/report.md) · [Slides](slides/final/presentation.pdf) · [Final audit](docs/audit/FINAL_DATA_COMPLETION_REPORT.md) · [Matrices](docs/audit/final) · [Reproduction](docs/audit/REPRODUCIBILITY_REPORT.md)
+
+**91 scoring configurations, 274 portfolio scenarios and 112 passing tests.** The [inventory](docs/audit/ACTUAL_ALPHA_INVENTORY.md) identifies an available historical VN30-roster-union experiment. The 49 names cannot establish broader-market performance. [Disclosure recovery](docs/audit/FUNDAMENTAL_RECOVERY_COVERAGE.md) reached 86 company-quarters for five issuers. Four issuers had usable test coverage.
+
+The FPT-only regime model made zero splits on the two financial inputs. The four-issuer model made 54. Net Sharpe was 0.614 versus 0.612 with missingness flags alone. The [matched controls](docs/audit/FUNDAMENTAL_NEGATIVE_CONTROLS.md) leave the benefit of accounting values unresolved. Four indicative valuation snapshots remain outside daily training. Open **Feature audit** in Streamlit for the supporting results.
+
+## Earlier recovery edition · 15 December 2026
 
 [Paper](reports/recovered/report.pdf) · [Editable report](reports/recovered/report.md) · [Slides](slides/recovered/presentation.pdf) · [Figures](reports/recovered/figures) · [Recovery audit and replay](docs/audit/FUNDAMENTAL_RECOVERY_REPORT.md) · [Updated matrices](docs/audit/recovered)
 
-**81 scoring configurations, 264 portfolio scenarios and 103 passing tests.** The corrected A–V scope uses all 49 observed Alpha names without requiring dated membership. Platform capacity is irrelevant to acceptance. All 49 were historical VN30 names. Momentum led both liquidity screens. Verified and conservative balances cover 46 fiscal keys across two issuers. The regime-aware FPT result matches the two-constant control exactly. Daily valuation remains excluded.
+**81 scoring configurations, 264 portfolio scenarios and 103 passing tests.** The historical VN30-roster-union sensitivity uses all 49 observed Alpha names without requiring dated membership. Platform capacity is irrelevant to acceptance. All 49 were historical VN30 names. Momentum led both liquidity screens. Verified and conservative balances cover 46 fiscal keys across two issuers. The regime-aware FPT result matches the two-constant control exactly. Daily valuation remains excluded.
 
-Open **Recovery** in the Streamlit sidebar for eligibility, document status, external inputs and comparisons. The earlier publications below preserve the original research record. The current [requirements](docs/audit/recovered/REQUIREMENTS_TRACEABILITY.csv) supersede earlier archive requests.
+Open **Recovery** in the Streamlit sidebar for eligibility, document status, external inputs and comparisons. The earlier publications below preserve the original research record. The [final requirements](docs/audit/final/REQUIREMENTS_TRACEABILITY.csv) supersede earlier archive requests.
 
 ## Earlier integrated edition · 15 December 2026
 

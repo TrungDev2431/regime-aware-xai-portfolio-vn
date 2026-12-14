@@ -1,0 +1,10 @@
+financial_field  capex   cfo  ...  total_equity  total_liabilities
+ticker                        ...
+FPT                NaN   NaN  ...          26.0               26.0
+HPG                NaN   NaN  ...          37.0               37.0
+KDC                NaN   NaN  ...           3.0                3.0
+PNJ                NaN   NaN  ...          12.0               12.0
+REE               24.0  18.0  ...          28.0               28.0
+
+[5 rows x 7 columns]
+verified document fields 392

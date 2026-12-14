@@ -1,0 +1,269 @@
+path,source,tickers,count,start,end,rows,sha256
+data/processed/stock_daily_core_clean.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,50,2018-01-02 00:00:00,2024-12-31 00:00:00,87400,2f9bba2e81e8b334f4ea3380ffbfd4886a6eea3da62dbe1f3a00a321eab2fa6f
+data/recovery/v2/macro/dji_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,303c80982e0087c87deab41cb368dd192d14ff13ba78f2e90d5bebbd1deb15bb
+data/recovery/v2/macro/dxy_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,3ed9c8bdcfa265fe5efd451cdcda78e95af1f8fcd1ec0fdaacfbf57728d02938
+data/recovery/v2/macro/gold_xauusd_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1812,4f9f0ba22327cc4edcd41e1c2aafc5881bea699c3a4f8f6bd9f69fb146c4404b
+data/recovery/v2/macro/nasdaq_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1793,1fcba2c4df3a1867785f45a9ad95f3471310086ad701af3d6c08127f81c00d67
+data/recovery/v2/macro/oxy_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,184a20eaeb9929546928b9497e6042646b33bc8d9020cc74883fd7d2aca72b98
+data/recovery/v2/macro/sp500_clean.parquet,derived,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,75d8920e4369c2c8ee647fe65e71e93c3203e68347bf23ac959af1794e807a60
+data/recovery/v2/macro/vxx_clean.parquet,derived,,0,2018-01-25 00:00:00,2024-12-31 00:00:00,1745,b2c1c1e6c28c56803b4cdd6497158f408ac8f63e445e389750549b0cf480b117
+data/research/research_panel_core.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,50,2018-01-02 00:00:00,2024-12-31 00:00:00,87400,82714bd1b5b47bd3d0ab32c3eef559b3c7786b2c4c4213bb7b98608b2c025175
+data/snapshots/Trung/data/external_inputs/prices_unadjusted.parquet,other,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FLC FPT GAS GMD GVR HAG HDB HNG HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,53,2018-01-02 00:00:00,2024-12-31 00:00:00,87698,08927043419eec3afb515aed79673bfd459f67bed4894e1f70345338bc373715
+data/snapshots/Trung/data/external_inputs/trading_calendar.parquet,other,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,d42f278856344324441e3624fef8ebd2a61be96d2fd24155899ed83ce1751fa1
+data/snapshots/Trung/data/features/fundamental_features.parquet,other,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FLC FPT GAS GMD GVR HAG HDB HNG HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,53,2018-01-02 00:00:00,2024-12-31 00:00:00,87698,6426104e2c2b4cec6568b58f017e329ffd527d13ecb4d5b15e464751ab4ee8a6
+data/snapshots/Trung/data/processed/fundamental_features.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FLC FPT GAS GMD GVR HAG HDB HNG HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,53,2018-01-02 00:00:00,2024-12-31 00:00:00,87698,6426104e2c2b4cec6568b58f017e329ffd527d13ecb4d5b15e464751ab4ee8a6
+data/snapshots/Trung/data/processed/stock_features.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,49,2018-01-02 00:00:00,2024-12-31 00:00:00,84373,ab23e9af08148724f3451a151485c494ca68ef58b82b0ee301b3fdef1cd7d9f3
+data/snapshots/Trung/data/processed/valuation_pit.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FLC FPT GAS GMD GVR HAG HDB HNG HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,53,2018-01-02 00:00:00,2024-12-31 00:00:00,87698,9b5c7270218da4fb5a75532fc8d92024798971752db360c44bafd402bdf52184
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/acb.parquet,Alpha mirror,ACB,1,2018-01-01,2024-12-31,1819,1a1f540503a42881490dd230fb2e116a0c7b3f4623c49cea7084591775e97331
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/bcm.parquet,Alpha mirror,BCM,1,2018-02-21,2024-12-31,1766,ee6731483aedcbb5e70ef52c4531ed728ac016bb215f4755f6ad355989e2a8a9
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/bvh.parquet,Alpha mirror,BVH,1,2018-01-02,2024-12-31,1824,12690ef850ad24915bf8ad5fc91ce8564a10e41f631b8640af8ace3c44f5fcc1
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/ctd.parquet,Alpha mirror,CTD,1,2018-01-02,2024-12-31,1825,8cbb44e0bc2965aea1754445abf412ff073b66a06126c9e4cb11896051c645d4
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/dhg.parquet,Alpha mirror,DHG,1,2018-01-02,2024-12-31,1824,83ac7475bd10bb1372c4b3cc05b25e80068bc368fa639a94e2094baa7588bf13
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/dpm.parquet,Alpha mirror,DPM,1,2018-01-02,2024-12-31,1825,7f6d1de22db4d473b2cf1566df97b40139071b20de9de53c44451411da422777
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/eib.parquet,Alpha mirror,EIB,1,2018-01-02,2024-12-31,1824,316f5f34e80aecac3edc7d35a0e8bb6dba59abe8c3c4bcff8d5390e7b3288b4f
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/gvr.parquet,Alpha mirror,GVR,1,2018-03-21,2024-12-31,1755,c5f04b961f3acae8ce8bd1a4988b074f1c86b333de484924c0e78e21b47bc7eb
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/hdb.parquet,Alpha mirror,HDB,1,2018-01-05,2024-12-31,1822,349423f0c403daf419ccac6adeb0f03b96b36e645323caf336a8034867d5dccf
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/hsg.parquet,Alpha mirror,HSG,1,2018-01-02,2024-12-31,1825,deb9de04363e9136e5b496d3800877c00fbbe35bf54933212cf96bc52fcad082
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/kdc.parquet,Alpha mirror,KDC,1,2018-01-02,2024-12-31,1825,7d5b266204697e8b32a3ad51fa4bfc8ef131aa5091ea43659cacb4a94720b67e
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/msn.parquet,Alpha mirror,MSN,1,2018-01-02,2024-12-31,1825,490f5d0c0b9c2cbec591c40802f73ba50f6b47f67678a1b18fab2e558a70e375
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/mwg.parquet,Alpha mirror,MWG,1,2018-01-02,2024-12-31,1825,863be3ba02bd847fad3566a39e55dc83d557671c1b77ddbc5351ec4033ab066b
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/nvl.parquet,Alpha mirror,NVL,1,2018-01-02,2024-12-31,1825,a285cb5a5ef77ee62ac8772d7264821b9c5317a889c6a80405100c6ce3784f09
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/pow.parquet,Alpha mirror,POW,1,2018-03-06,2024-12-31,1779,0c6f3552e252523c5c1914380c13ae12b0b48f5b6403169b4d2fe4484ffdc2cb
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/pvd.parquet,Alpha mirror,PVD,1,2018-01-02,2024-12-31,1824,64f462d7285f4b43c579e1231a71eb67c6af26c38f21ad0a0485a80951878e6e
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/sab.parquet,Alpha mirror,SAB,1,2018-01-02,2024-12-31,1824,1c26649462c17b9a2be57d366e649fda7f6826b8c22507c431ac6f9d93c90109
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/sbt.parquet,Alpha mirror,SBT,1,2018-01-02,2024-12-31,1825,416f62f531c26ae88511984b03c5c95edee67319e5cd16f58b218a3c00032906
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/shb.parquet,Alpha mirror,SHB,1,2018-01-02,2024-12-31,1810,d70e55ed617032a9b4dbe709b672e59db79a26f3de323fada03a27f356114124
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/ssb.parquet,Alpha mirror,SSB,1,2021-03-24,2024-12-31,984,372ad69642721ba17d320b1429dd6a306ccdb273cda596f726a85fe62d6c22f3
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/ssi.parquet,Alpha mirror,SSI,1,2018-01-02,2024-12-31,1825,7bff1d6625888a62c5c39809e1eb0e7d4bf650157e27806cbd376270e7beed26
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/tch.parquet,Alpha mirror,TCH,1,2018-01-02,2024-12-31,1823,28b07bbb53b1ef03bf9cc0f1ad6c92fc107522e0d084f2bc968569b8c5222d3e
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/tpb.parquet,Alpha mirror,TPB,1,2018-04-19,2024-12-31,1748,cff353cb92f28edde8ac66be8cf35c007a355e39b2a55e772187d36e7b62ac5e
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vhm.parquet,Alpha mirror,VHM,1,2018-05-17,2024-12-31,1727,2390bdcaa15dadb13daa60614a142083a0c98b647314c47bc49b837fe3e75dc7
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vib.parquet,Alpha mirror,VIB,1,2018-01-02,2024-12-31,1820,9eadf652dca2111f6a92f36385c36914b456a509f03963206101ad5f27d26101
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vic.parquet,Alpha mirror,VIC,1,2018-01-02,2024-12-31,1825,9ea16343b6e31950e4df916481eec88ff3ab48088f900c3fdc78bb354fac600b
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vnm.parquet,Alpha mirror,VNM,1,2018-01-02,2024-12-31,1825,761046356dfd38871aa9455779336db6495a0cc297ec30a02ec0111a1f138330
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vpb.parquet,Alpha mirror,VPB,1,2018-01-02,2024-12-31,1825,19a26c15e880f07a31f9075b451530831cb48d18d0d2c7d8dc8c08da6c46cd76
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30/vre.parquet,Alpha mirror,VRE,1,2018-01-02,2024-12-31,1825,9d2e24b26919abb8cbeda6ef569750a4b6010610626ce31073119d7a74713c21
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/acb.parquet,Alpha mirror,ACB,1,2018-01-01,2024-12-31,1827,ba0aaafe4f9674f3950ef0ab4963ae0998c767450bb3c4ff11d143f9bc1eb983
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/bcm.parquet,Alpha mirror,BCM,1,2018-02-21,2024-12-31,1790,76d0eb67051543e538c02f6f9c0ea9d99636ce3bdaf40c7ad965a0b0c46b39be
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/bid.parquet,Alpha mirror,BID,1,2018-01-02,2024-12-31,1826,a9fdf1419c7623f7ab30c240c0cfb9cca328839dfb1779d40713be92dbd8653d
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/bmp.parquet,Alpha mirror,BMP,1,2018-01-02,2024-12-31,1826,adeaa8dfcabc950a9150fdff66567f457e2493f4bb386269c7bcd8c6c194d09d
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/bvh.parquet,Alpha mirror,BVH,1,2018-01-02,2024-12-31,1826,6e706435fdd9b6972a4a4672287dee2bf77d1c47b7c2761f48c177666c4e146f
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/cii.parquet,Alpha mirror,CII,1,2018-01-02,2024-12-31,1826,36c170762d07cb643e68873a7ed9657dc17dfcc37bf217d73ff08d026cbc9d92
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/ctd.parquet,Alpha mirror,CTD,1,2018-01-02,2024-12-31,1826,7775942b19f30d9ff5a34269a16f5981a2df695ba157cbeb6c5913a7c66fddcb
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/ctg.parquet,Alpha mirror,CTG,1,2018-01-02,2024-12-31,1826,b641ae6a2bc7b8531a07c82df734e2e59301f615494cafb660f7c5fd064b1bb8
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/dhg.parquet,Alpha mirror,DHG,1,2018-01-02,2024-12-31,1826,b6c9a8910d7bf4b1f9164d0b524ae0de6033e500263157fac3bd07c944a2d716
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/dpm.parquet,Alpha mirror,DPM,1,2018-01-02,2024-12-31,1826,50c4b8995975572ef36980ad04ea9028f1a480a819a73c1fdc61241cb0e5b86b
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/eib.parquet,Alpha mirror,EIB,1,2018-01-02,2024-12-31,1826,d89a32b60fc2c14cdc5805628fb902e2cb8bc8684c5befabc86c3543e542f464
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/fpt.parquet,Alpha mirror,FPT,1,2018-01-02,2024-12-31,1826,73f56b543ad7c21d2e98cf261122a451211016f91300b08b4a657f771f05b482
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/gas.parquet,Alpha mirror,GAS,1,2018-01-02,2024-12-31,1826,b19c76e9b7c4fb63842f15f0ca11d9da9f8c3d4c6343a17c0b2ff15d468379b8
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/gmd.parquet,Alpha mirror,GMD,1,2018-01-02,2024-12-31,1826,ebda8c9363b574f55895ceef2801d9cc5a72c11c578116aca0ae17de1e50a49c
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/gvr.parquet,Alpha mirror,GVR,1,2018-03-21,2024-12-31,1770,3a0924cebf15219a609d26a33a0dac44e3bcd9710a3c2fa4971073040a732869
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/hdb.parquet,Alpha mirror,HDB,1,2018-01-05,2024-12-31,1823,eb1e5471c02d292729fa12a24a700b6e5be475297297af805c47f7e2a7e1982d
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/hpg.parquet,Alpha mirror,HPG,1,2018-01-02,2024-12-31,1826,ad60f59ae4bdc20e5117262958f29e651a15a0f0c9a12fd328ea59b27d4ba8bd
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/hsg.parquet,Alpha mirror,HSG,1,2018-01-02,2024-12-31,1826,97c4a2f6970f3e54c41ec9f1c7ba3cb063f36ee0c29edc169d4cdf2d8a9f4894
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/kbc.parquet,Alpha mirror,KBC,1,2018-01-02,2024-12-31,1826,080950f6efe56aa5f9015c30bcf38292c43e86260b1643ba995515917a596973
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/kdc.parquet,Alpha mirror,KDC,1,2018-01-02,2024-12-31,1826,8a630857a5182ff80b9a361654c28f92c63e6861491acf9fbba51e94d69942a2
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/kdh.parquet,Alpha mirror,KDH,1,2018-01-02,2024-12-31,1826,3b54a2ded8b2531711bc2818f6484d75a4e91e0cc5f54858b4f7ee88d9e3b25c
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/mbb.parquet,Alpha mirror,MBB,1,2018-01-02,2024-12-31,1826,bc438915c0cb8499e32d85b83bc552934ddbce6c15771cf6c0ef506c1af361e2
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/msn.parquet,Alpha mirror,MSN,1,2018-01-02,2024-12-31,1826,92f274af7b4cd6c6caf1244e399c9aa34491a0178b73d61fa8e8e3e7e8c0da2a
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/mwg.parquet,Alpha mirror,MWG,1,2018-01-02,2024-12-31,1826,3b725a8f9719e6c435c5c32e13f480691feac1dfe4d45384851c3a1d065b0405
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/nt2.parquet,Alpha mirror,NT2,1,2018-01-02,2024-12-31,1826,e1594f26befa82a893f2a9913c2c86031814a3ffcb03eb918301715b5a956747
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/nvl.parquet,Alpha mirror,NVL,1,2018-01-02,2024-12-31,1826,a457d51d0c55408692b8aa3928bb085958fa87f4665121c2092048be1690b423
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/pdr.parquet,Alpha mirror,PDR,1,2018-01-02,2024-12-31,1826,af19de4e9d16a4c62df63587420a48f6d05c86736ae9ab067841378fafa88aac
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/plx.parquet,Alpha mirror,PLX,1,2018-01-02,2024-12-31,1826,cf0c6369d20dd59bb6253944c78bad066feb9624549d1700538a4c6b7f58d11f
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/pnj.parquet,Alpha mirror,PNJ,1,2018-01-02,2024-12-31,1826,7224a03afbbac865cae2f0365efee7134a9814341e10e61b62b888202d617cee
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/pow.parquet,Alpha mirror,POW,1,2018-03-06,2024-12-31,1781,be022aff83358e5c0da9f25723631b3b4777fd14bdd3c60cc5cad2a8586f6174
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/pvd.parquet,Alpha mirror,PVD,1,2018-01-02,2024-12-31,1826,006f6fd29b2c5c9d08428b5a392cc1212e3eaa59bb41e31e1dbcb39bf1a121b8
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/ree.parquet,Alpha mirror,REE,1,2018-01-02,2024-12-31,1826,0adbe09d73873fffd41a3067e442ada54b5b0ede993977145b4f06dbeaa7b4c3
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/sab.parquet,Alpha mirror,SAB,1,2018-01-02,2024-12-31,1826,50b4f90a16d147ade6c038d8e668ec38707e964162d090b54604c3a5974a2bbb
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/sbt.parquet,Alpha mirror,SBT,1,2018-01-02,2024-12-31,1826,2ede5f7e6d9a85436d9759b5efe4968f93e3fcaf953d6248fa6f135609df7495
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/shb.parquet,Alpha mirror,SHB,1,2018-01-02,2024-12-31,1826,774b8b52dd8fccea092676818032d4446bb099d133a66a930c1152c7f66e3a6c
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/ssb.parquet,Alpha mirror,SSB,1,2021-03-24,2024-12-31,985,9fd425a715caf42b525ddf6078354918f6a9abdd635c5d059b1461123270f7ad
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/ssi.parquet,Alpha mirror,SSI,1,2018-01-02,2024-12-31,1826,e64e4f62452dbe1f7d020c3fdc80425bf8735a49c421e2daa900a30b5f4a89f6
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/stb.parquet,Alpha mirror,STB,1,2018-01-02,2024-12-31,1826,c675ee558be82ff1df0ce89d081502d2f53349359d261a704a875a5002398b3d
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/tcb.parquet,Alpha mirror,TCB,1,2018-06-04,2024-12-31,1717,02c6bb31449e28a0657519b2e70ea613c11bc9ea4944ea2b67a416f4d268edcc
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/tch.parquet,Alpha mirror,TCH,1,2018-01-02,2024-12-31,1826,f6cf99d36e4f3d58e1f2d571534136edb49aae3c15e599c6ce13cf6e22102925
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/tpb.parquet,Alpha mirror,TPB,1,2018-04-19,2024-12-31,1749,1fa4dbbd900952f90a63da8f246d7f91c22dd1c79dc5fe63f29d0ec1b38404ee
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vcb.parquet,Alpha mirror,VCB,1,2018-01-02,2024-12-31,1826,6c091caba1851e24c62856b58e470815aa3fd83a6152afa6e61787b6f39817fa
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vhm.parquet,Alpha mirror,VHM,1,2018-05-17,2024-12-31,1729,306c289753dbf3af4ecdcc13735b2128e805720afd62f213ac18408ba988c763
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vib.parquet,Alpha mirror,VIB,1,2018-01-02,2024-12-31,1826,aef42e515a7b961e31dbf298980b6bd34aa1ec30c1e36d71c00002d91a5cf361
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vic.parquet,Alpha mirror,VIC,1,2018-01-02,2024-12-31,1826,ba59ae69046b8384ab97f41a234666853a2c925a25c8f058d697b8a3c5b62ffe
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vjc.parquet,Alpha mirror,VJC,1,2018-01-02,2024-12-31,1826,58049d4066a9585fa58efcbbfcb6b1162dc71d4aa6878aa4989aad0e473b1772
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vnm.parquet,Alpha mirror,VNM,1,2018-01-02,2024-12-31,1826,ce3062ae88b54780f3100583dcfc7d068d40fef13a4be544473252b0daabc598
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vpb.parquet,Alpha mirror,VPB,1,2018-01-02,2024-12-31,1826,0a39b5f06080f5bdc00761e3a4f899fe697d5e585bdd9cbea4b24f5ff1afa9be
+data/snapshots/Trung/data/quant_research_data/01_stock_vn30_orig_unadjusted/vre.parquet,Alpha mirror,VRE,1,2018-01-02,2024-12-31,1826,d9ae031d362ebd24e2799dc6ce598c8aab8b753628431963a039bf334107cd2e
+data/snapshots/Trung/data/quant_research_data/02_index_vn/vn30.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,6345da834ac5d0bd8c615da2c24208e0d9427de6ada7290338aba34eb79a18c6
+data/snapshots/Trung/data/quant_research_data/02_index_vn/vn30f1m.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,31d41abcd8e10d91a4e437f007c573a63eb9bea03b9c9e4e925c5e485bd17d5b
+data/snapshots/Trung/data/quant_research_data/02_index_vn/vn30f1m_raw.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,109e5eccc6c5042e728cae32583403b5b9c1bb35fcf9dee1fee283d504dd5cef
+data/snapshots/Trung/data/quant_research_data/02_index_vn/vnindex.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1826,a9e8ddcc079cef4adede96c15c90c6456bb8624c817fd89f85f6a71a009bc504
+data/snapshots/Trung/data/quant_research_data/03_index_global/dji.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,02765c421966f6f457588f318ba934b784b501969c550a1eec602aea99e5cbf2
+data/snapshots/Trung/data/quant_research_data/03_index_global/dxy.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,58bc97471a506fbcceb0ce503c05d5fea08a2d972d855d1eaa578c8513c1313c
+data/snapshots/Trung/data/quant_research_data/03_index_global/hsi.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1826,8953187deb5f650b353c4c49f86378d806a1df46310f1ad557402275e14d7b0e
+data/snapshots/Trung/data/quant_research_data/03_index_global/if1.parquet,non-stock Alpha series,,0,2021-03-11 00:00:00,2024-12-31 00:00:00,968,0ff38a049845f3ff789a11b6442cc373d0d56b801d3f05eb9c0cae9c46e8fe87
+data/snapshots/Trung/data/quant_research_data/03_index_global/kospi.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-30 00:00:00,1770,0ea3928e058c621f95b633915990bb82c96be096b47a801bf9edfc04837d6ece
+data/snapshots/Trung/data/quant_research_data/03_index_global/nasdaq.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1990,1882cfeab123032232147b185fb4861e530423b35fa10c2a0cbdd9ddc88140e5
+data/snapshots/Trung/data/quant_research_data/03_index_global/nikkei.parquet,non-stock Alpha series,,0,2018-01-04 00:00:00,2024-12-30 00:00:00,1751,d3286ddfbd13d0345ac812eefda8bba50cb2b2db5b6b97f7b6f9d081d63c6e97
+data/snapshots/Trung/data/quant_research_data/03_index_global/oxy.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,f28c0cf89772a8864239fae6e2c2ffe2c342369c7bae34092bcb4f58837f4efc
+data/snapshots/Trung/data/quant_research_data/03_index_global/sp500.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,983a44b54f335220ea3ad455280eed2c70c3bd167d49e1417e99ecd93a11ea85
+data/snapshots/Trung/data/quant_research_data/03_index_global/vxx.parquet,non-stock Alpha series,,0,2018-01-25 00:00:00,2024-12-31 00:00:00,1745,085cc6f48dfe116ad488fd8f89d23d062288196cb16cc49659655771924f531a
+data/snapshots/Trung/data/quant_research_data/04_commodity/xauusd.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,2170,e3426eed33fbd3e8c4a65e1ce39b1e4cadeb061a484b91bc8edb10632b6cbc0a
+data/snapshots/Trung/data/quant_research_data/04_commodity/xauusdt.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,2556,f0a41dc1387019d3daf830aa43a5450b888d7271083d9c500f3ca053b2d42d57
+data/snapshots/Trung/data/quant_research_data/06_universe/weight_vn30.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,0c27bcb792a559036090436c8e11f5085ed3b80d007887b875532689227f914b
+data/snapshots/Trung/data/quant_research_data/_transition_events.parquet,other,ACB BCM BVH CTD DHG DPM EIB GVR HDB HSG KDC MSN MWG NVL POW PVD SAB SBT SHB SSB SSI TCH TPB VHM VIB VIC VNM VPB VRE,29,2018-02-12 00:00:00,2023-10-31 00:00:00,103,603af04e39a278d82bd53d6fa3ed2d05e9e58b51b41a1399245ac56ba1c7a347
+data/snapshots/Trung/data/raw/cafef_prices/ACB_prices.parquet,CafeF,ACB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,2ede84dee351804a458ad088f8d7cf884333dc9fa82e5673eecc6cc7cad4f08b
+data/snapshots/Trung/data/raw/cafef_prices/BCM_prices.parquet,CafeF,BCM,1,2018-02-21 00:00:00,2024-12-31 00:00:00,1707,62be0a47e68b3dcc07577a40c5ddf86f6b56ef649590a1fee59b57e3a6ec482a
+data/snapshots/Trung/data/raw/cafef_prices/BID_prices.parquet,CafeF,BID,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,35d4a17c1a01135b2336381e1d9a600be3fd51a339c7500393a4c5b8648657bb
+data/snapshots/Trung/data/raw/cafef_prices/BMP_prices.parquet,CafeF,BMP,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,8e6c02e53925104a5af61cb8b9a65547ffc85e0d948f553b86ec015af6253a94
+data/snapshots/Trung/data/raw/cafef_prices/BVH_prices.parquet,CafeF,BVH,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,bdeaa6edfdebdb7ac12425a7df61cec3bc42d778434e0bbdabb6925557c52548
+data/snapshots/Trung/data/raw/cafef_prices/CII_prices.parquet,CafeF,CII,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,6c0b315ff5dc8574cf6a5301657ad2c8fd6a57d0891980a4c31d8cc98249d9f2
+data/snapshots/Trung/data/raw/cafef_prices/CTD_prices.parquet,CafeF,CTD,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,65b0a3ac000d602d706d50e732c9fab79eeb23f226d4b37c9f9bec0d7c5acdce
+data/snapshots/Trung/data/raw/cafef_prices/CTG_prices.parquet,CafeF,CTG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,a9c647e24d45dbe1671a843e5dfec2ddeb0877ac645fcff627b0428d4dea3653
+data/snapshots/Trung/data/raw/cafef_prices/DHG_prices.parquet,CafeF,DHG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,02aa19c6302b2d3e71f89fd4f86feaabf4be4ca2eb678d97790f55b32ac68913
+data/snapshots/Trung/data/raw/cafef_prices/DPM_prices.parquet,CafeF,DPM,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,fa95f9719dcad73a68e5af9c3fabb5d79f413ca45ff8bfddb892bc3d10c8bd05
+data/snapshots/Trung/data/raw/cafef_prices/EIB_prices.parquet,CafeF,EIB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,e1a1753b6660143da9b3c6f89fd0c280914a1747e7f88ae957de838ec32b4ddd
+data/snapshots/Trung/data/raw/cafef_prices/FLC_prices.parquet,CafeF,FLC,1,2023-03-03 00:00:00,2024-12-31 00:00:00,453,4aa05762843f3439fb1a0ec5d9facad9bd14372baf1d791139f4564e1968f0d0
+data/snapshots/Trung/data/raw/cafef_prices/FPT_prices.parquet,CafeF,FPT,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,9280bc80c461dee170e8cb32408d8fb493562d7026efc6115e7ffe8dd9429329
+data/snapshots/Trung/data/raw/cafef_prices/GAS_prices.parquet,CafeF,GAS,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1746,21b8d79c9ef9ccac1a2e4fda692c47c87a51681946cde640b880b37a6c1badac
+data/snapshots/Trung/data/raw/cafef_prices/GMD_prices.parquet,CafeF,GMD,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1747,6fdb774c19779cb1e70f3aba39acea06b7f4ad879b2098fa915a8276f98ff03f
+data/snapshots/Trung/data/raw/cafef_prices/GVR_prices.parquet,CafeF,GVR,1,2018-03-21 00:00:00,2024-12-31 00:00:00,1690,33b5bfc4eaef27e704d5203debdd6ec70dd1608c63e85a7f9958b023c35ef88c
+data/snapshots/Trung/data/raw/cafef_prices/HAG_prices.parquet,CafeF,HAG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,3e7159a60a138d59a0eae62a02a1e9364224b4d069b2171fafbee2a068c6107a
+data/snapshots/Trung/data/raw/cafef_prices/HDB_prices.parquet,CafeF,HDB,1,2018-01-05 00:00:00,2024-12-31 00:00:00,1741,973485eded2294d2dde416f805addc9332b0fb64292faf744fb75d7ff98053e7
+data/snapshots/Trung/data/raw/cafef_prices/HNG_prices.parquet,CafeF,HNG,1,2024-09-18 00:00:00,2024-12-31 00:00:00,70,085c30cb65f9d89f135eaa2121f3561daceafb8814c7843f035eeea8a3cd08ae
+data/snapshots/Trung/data/raw/cafef_prices/HPG_prices.parquet,CafeF,HPG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,ae8841c6361e403db70299073fd43d0dc515ea1f44dfd74a2af28f388f365229
+data/snapshots/Trung/data/raw/cafef_prices/HSG_prices.parquet,CafeF,HSG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,c3f28211365c00f07934fb0e1ecf94f067c8765287ad19ee0ccd6f35d1eae2f0
+data/snapshots/Trung/data/raw/cafef_prices/KBC_prices.parquet,CafeF,KBC,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1743,2547d8d146eb7013b4c0aece8ebf4a051f00873117f73c48b34b31ba7c59f7ff
+data/snapshots/Trung/data/raw/cafef_prices/KDC_prices.parquet,CafeF,KDC,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1743,6af1312f6ed00cf29c232069c4d33a520a6549f02e98435a85dd097019c5fe51
+data/snapshots/Trung/data/raw/cafef_prices/KDH_prices.parquet,CafeF,KDH,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,5f1831c561dee4d046b4eb6956588a8c3e9d306ceb2256e06f9383f7f757c589
+data/snapshots/Trung/data/raw/cafef_prices/MBB_prices.parquet,CafeF,MBB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,c4aa9bc43873853663636f085503c3f699b774f14c42515460fc95e6cbc644e3
+data/snapshots/Trung/data/raw/cafef_prices/MSN_prices.parquet,CafeF,MSN,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,84778cb171aa84a9f3cf958eba1361688e73f134e42cbc931aaee0f494290d36
+data/snapshots/Trung/data/raw/cafef_prices/MWG_prices.parquet,CafeF,MWG,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,583971913f1ea58bc33edaf7ca7cee9cfc88fdfa2ca922d5e1c846a76e3efa38
+data/snapshots/Trung/data/raw/cafef_prices/NT2_prices.parquet,CafeF,NT2,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,9ecc32a34a88cad9e233eb1390d1931191885f71f5d76264540b79617ac66a13
+data/snapshots/Trung/data/raw/cafef_prices/NVL_prices.parquet,CafeF,NVL,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1743,6bcad9db2df2c3ec58b20405c09676172aefcc50f77591671e760abdc0e09ec2
+data/snapshots/Trung/data/raw/cafef_prices/PDR_prices.parquet,CafeF,PDR,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,4b4537d42ea5241d22200b04ecfa39cd68d9ea93edcb704becaea22cc8eb96b2
+data/snapshots/Trung/data/raw/cafef_prices/PLX_prices.parquet,CafeF,PLX,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1746,9bc1262c59ee9d4217a5ff74f84ad08290576bf72b1f357864fd9fd63c56a149
+data/snapshots/Trung/data/raw/cafef_prices/PNJ_prices.parquet,CafeF,PNJ,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,453735071b39a6a0f92bdee1f20a7d30a5581e171971b580f3279692cdca305c
+data/snapshots/Trung/data/raw/cafef_prices/POW_prices.parquet,CafeF,POW,1,2018-03-06 00:00:00,2024-12-31 00:00:00,1696,ea708971f0607a186bad02bf567e7482baed541f20a5d13f45f04fd0a1b21ed0
+data/snapshots/Trung/data/raw/cafef_prices/PVD_prices.parquet,CafeF,PVD,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,ac2cd9d27f0eda2c5f9b5d6dbc62d71de48f0da5d36a8af6a4efec35fd5b5101
+data/snapshots/Trung/data/raw/cafef_prices/REE_prices.parquet,CafeF,REE,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,9e97f8738f93fef81b98485e029eef0a66c6e689a771ccb9c68d4006ce2e982a
+data/snapshots/Trung/data/raw/cafef_prices/ROS_prices.parquet,CafeF,ROS,1,2018-01-02 00:00:00,2022-08-12 00:00:00,1148,cab711e0dcc873873a2c18838f200048b1fdf6a0d9d1f1dc9ae4782cf0cab686
+data/snapshots/Trung/data/raw/cafef_prices/SAB_prices.parquet,CafeF,SAB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,4a815f8591a3f8fc5a56764408ee2ea9c9af80b65a59ce7f8716d7e3dcccdda3
+data/snapshots/Trung/data/raw/cafef_prices/SBT_prices.parquet,CafeF,SBT,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,efded3433848977f30813ec6ef55cb0625e08fe8584974e7f1b798d293615e7a
+data/snapshots/Trung/data/raw/cafef_prices/SHB_prices.parquet,CafeF,SHB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1746,c7e1e6fef8f15ca8d15ecf10b3fafd93e1384fb473236ae05d8a1f50e16af759
+data/snapshots/Trung/data/raw/cafef_prices/SSB_prices.parquet,CafeF,SSB,1,2021-03-24 00:00:00,2024-12-31 00:00:00,945,a94961d2edf56458ca4c383c5eada2919b0fe30778662a0dbc1939f681928c71
+data/snapshots/Trung/data/raw/cafef_prices/SSI_prices.parquet,CafeF,SSI,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,1e74633e16cb9824f3eada275d77f05cbdf99ce86aeb57a397831b6abb4d5702
+data/snapshots/Trung/data/raw/cafef_prices/STB_prices.parquet,CafeF,STB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,a09f56f8a9694d7843eba7d021c87adef27f71263cf7d4072521eb11ce5cb78e
+data/snapshots/Trung/data/raw/cafef_prices/TCB_prices.parquet,CafeF,TCB,1,2018-06-04 00:00:00,2024-12-31 00:00:00,1646,5aaf9fad4930947a7399c506d985570c9b70910fb468fa63795dd942488c06d7
+data/snapshots/Trung/data/raw/cafef_prices/TCH_prices.parquet,CafeF,TCH,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1744,980c2db67bcb965405670f2fb50445580dac727293ff0b8aa0d03e981fb9fa91
+data/snapshots/Trung/data/raw/cafef_prices/TPB_prices.parquet,CafeF,TPB,1,2018-04-19 00:00:00,2024-12-31 00:00:00,1673,03bbde47c05da1eab33983d3ee88971a4aaa76002492ec36c7100546c5cd9f63
+data/snapshots/Trung/data/raw/cafef_prices/VCB_prices.parquet,CafeF,VCB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,58e600f472ed076b98a81642b1a466d38519221ec45257af43d974872156c544
+data/snapshots/Trung/data/raw/cafef_prices/VHM_prices.parquet,CafeF,VHM,1,2018-05-17 00:00:00,2024-12-31 00:00:00,1659,b18a97ca2951860adfbbaf2965e2481908ac608cdf7495746017bb66a1e40175
+data/snapshots/Trung/data/raw/cafef_prices/VIB_prices.parquet,CafeF,VIB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1739,30cbe34e07f52a46a2aa073a59b29857f73ec461d7c8266d2540987d07ff9b98
+data/snapshots/Trung/data/raw/cafef_prices/VIC_prices.parquet,CafeF,VIC,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1746,2074a9e317d91155295cffb7a72e15306e45a712c58198a459b3dcb6b6197d24
+data/snapshots/Trung/data/raw/cafef_prices/VJC_prices.parquet,CafeF,VJC,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,a6bbb01fa00b0069bec5f4c35dabcc23043a8a9e3787d34cce66c9a9c99b17af
+data/snapshots/Trung/data/raw/cafef_prices/VNM_prices.parquet,CafeF,VNM,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,5c5cdf16fae6ae1c9fc19227a11d8a4ee59207019f1b51ec3d5132273b8111e4
+data/snapshots/Trung/data/raw/cafef_prices/VPB_prices.parquet,CafeF,VPB,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,fade34ce6d98ed5c72a68b84a041796f271fdaa0fd48c7cd836213f100964325
+data/snapshots/Trung/data/raw/cafef_prices/VRE_prices.parquet,CafeF,VRE,1,2018-01-02 00:00:00,2024-12-31 00:00:00,1746,f239a9828a4c8f9e6539f7d3acdfee6b4d927c4d8dcb851531b0dfa6eec69f2b
+data/snapshots/Trung/data/raw/market/index_daily.parquet,other,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,af609b23540c34f8d57e2bacf17959b6462a7bda5b7f2e63899f5cde83005218
+data/snapshots/Trung/data/raw/market/stock_daily.parquet,Trung compiled same roster,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,49,2018-01-02 00:00:00,2024-12-31 00:00:00,84373,36b398660b5c5f747bd4fc1a294cc24a7769316e736e3616b141831e0df3956c
+data/snapshots/qc/src/qc/transition_reconciliation.csv,other,ACB BCM BVH CTD DHG DPM EIB GVR HDB HSG KDC MSN MWG NVL POW PVD SAB SBT SHB SSB SSI TCH TPB VHM VIB VIC VNM VPB VRE,29,2018-02-12,2023-10-31,103,3c18a2e7a244af0671f31e60e2cd6a419638d055b6a7e88a4a54f115068deb25
+outputs/available/actions.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE SAB SBT SHB SSB SSI TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,48,2018-01-04 00:00:00,2024-12-30 00:00:00,930,2893bb27bba91f7f83b2fc0621e1b3fa11279421e9713a7c84f871c2dc1c562f
+outputs/available/panel.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,49,2018-01-02 00:00:00,2024-12-31 00:00:00,85652,e3fe077ce7e90ad1c874e533f005743f459c59855917f5d9936461c0ac6b8eef
+outputs/available/stress/panel.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,49,2018-01-02 00:00:00,2024-12-31 00:00:00,85652,c948b12df7c0bf2b0e0b755e29fb70c13b8027037e926e1e06264fa24c2f067f
+outputs/extended-v11/panel.parquet,derived,ACB BCM BID BMP BVH CII CTD CTG DHG DPM EIB FPT GAS GMD GVR HDB HPG HSG KBC KDC KDH MBB MSN MWG NT2 NVL PDR PLX PNJ POW PVD REE ROS SAB SBT SHB SSB SSI STB TCB TCH TPB VCB VHM VIB VIC VJC VNM VPB VRE,50,2018-01-02 00:00:00,2024-12-31 00:00:00,87400,4aa4fe14789993ef25f1da768b0e1c2b64ace5a9c73c159134873357bcd21ea6
+qc/transition_reconciliation.csv,derived,ACB BCM BVH CTD DHG DPM EIB GVR HDB HSG KDC MSN MWG NVL POW PVD SAB SBT SHB SSB SSI TCH TPB VHM VIB VIC VNM VPB VRE,29,2018-02-12,2023-10-31,103,9f7e280233af2718b1b0666969f1dc84c4909b48106ba2d4b3f3c086d58af218
+quant_research_data/01_stock_vn30/acb.parquet,Alpha core,ACB,1,2018-01-01,2024-12-31,1819,1a1f540503a42881490dd230fb2e116a0c7b3f4623c49cea7084591775e97331
+quant_research_data/01_stock_vn30/bcm.parquet,Alpha core,BCM,1,2018-02-21,2024-12-31,1766,ee6731483aedcbb5e70ef52c4531ed728ac016bb215f4755f6ad355989e2a8a9
+quant_research_data/01_stock_vn30/bvh.parquet,Alpha core,BVH,1,2018-01-02,2024-12-31,1824,12690ef850ad24915bf8ad5fc91ce8564a10e41f631b8640af8ace3c44f5fcc1
+quant_research_data/01_stock_vn30/ctd.parquet,Alpha core,CTD,1,2018-01-02,2024-12-31,1825,8cbb44e0bc2965aea1754445abf412ff073b66a06126c9e4cb11896051c645d4
+quant_research_data/01_stock_vn30/dhg.parquet,Alpha core,DHG,1,2018-01-02,2024-12-31,1824,83ac7475bd10bb1372c4b3cc05b25e80068bc368fa639a94e2094baa7588bf13
+quant_research_data/01_stock_vn30/dpm.parquet,Alpha core,DPM,1,2018-01-02,2024-12-31,1825,7f6d1de22db4d473b2cf1566df97b40139071b20de9de53c44451411da422777
+quant_research_data/01_stock_vn30/eib.parquet,Alpha core,EIB,1,2018-01-02,2024-12-31,1824,316f5f34e80aecac3edc7d35a0e8bb6dba59abe8c3c4bcff8d5390e7b3288b4f
+quant_research_data/01_stock_vn30/gvr.parquet,Alpha core,GVR,1,2018-03-21,2024-12-31,1755,c5f04b961f3acae8ce8bd1a4988b074f1c86b333de484924c0e78e21b47bc7eb
+quant_research_data/01_stock_vn30/hdb.parquet,Alpha core,HDB,1,2018-01-05,2024-12-31,1822,349423f0c403daf419ccac6adeb0f03b96b36e645323caf336a8034867d5dccf
+quant_research_data/01_stock_vn30/hsg.parquet,Alpha core,HSG,1,2018-01-02,2024-12-31,1825,deb9de04363e9136e5b496d3800877c00fbbe35bf54933212cf96bc52fcad082
+quant_research_data/01_stock_vn30/kdc.parquet,Alpha core,KDC,1,2018-01-02,2024-12-31,1825,7d5b266204697e8b32a3ad51fa4bfc8ef131aa5091ea43659cacb4a94720b67e
+quant_research_data/01_stock_vn30/msn.parquet,Alpha core,MSN,1,2018-01-02,2024-12-31,1825,490f5d0c0b9c2cbec591c40802f73ba50f6b47f67678a1b18fab2e558a70e375
+quant_research_data/01_stock_vn30/mwg.parquet,Alpha core,MWG,1,2018-01-02,2024-12-31,1825,863be3ba02bd847fad3566a39e55dc83d557671c1b77ddbc5351ec4033ab066b
+quant_research_data/01_stock_vn30/nvl.parquet,Alpha core,NVL,1,2018-01-02,2024-12-31,1825,a285cb5a5ef77ee62ac8772d7264821b9c5317a889c6a80405100c6ce3784f09
+quant_research_data/01_stock_vn30/pow.parquet,Alpha core,POW,1,2018-03-06,2024-12-31,1779,0c6f3552e252523c5c1914380c13ae12b0b48f5b6403169b4d2fe4484ffdc2cb
+quant_research_data/01_stock_vn30/pvd.parquet,Alpha core,PVD,1,2018-01-02,2024-12-31,1824,64f462d7285f4b43c579e1231a71eb67c6af26c38f21ad0a0485a80951878e6e
+quant_research_data/01_stock_vn30/sab.parquet,Alpha core,SAB,1,2018-01-02,2024-12-31,1824,1c26649462c17b9a2be57d366e649fda7f6826b8c22507c431ac6f9d93c90109
+quant_research_data/01_stock_vn30/sbt.parquet,Alpha core,SBT,1,2018-01-02,2024-12-31,1825,416f62f531c26ae88511984b03c5c95edee67319e5cd16f58b218a3c00032906
+quant_research_data/01_stock_vn30/shb.parquet,Alpha core,SHB,1,2018-01-02,2024-12-31,1810,d70e55ed617032a9b4dbe709b672e59db79a26f3de323fada03a27f356114124
+quant_research_data/01_stock_vn30/ssb.parquet,Alpha core,SSB,1,2021-03-24,2024-12-31,984,372ad69642721ba17d320b1429dd6a306ccdb273cda596f726a85fe62d6c22f3
+quant_research_data/01_stock_vn30/ssi.parquet,Alpha core,SSI,1,2018-01-02,2024-12-31,1825,7bff1d6625888a62c5c39809e1eb0e7d4bf650157e27806cbd376270e7beed26
+quant_research_data/01_stock_vn30/tch.parquet,Alpha core,TCH,1,2018-01-02,2024-12-31,1823,28b07bbb53b1ef03bf9cc0f1ad6c92fc107522e0d084f2bc968569b8c5222d3e
+quant_research_data/01_stock_vn30/tpb.parquet,Alpha core,TPB,1,2018-04-19,2024-12-31,1748,cff353cb92f28edde8ac66be8cf35c007a355e39b2a55e772187d36e7b62ac5e
+quant_research_data/01_stock_vn30/vhm.parquet,Alpha core,VHM,1,2018-05-17,2024-12-31,1727,2390bdcaa15dadb13daa60614a142083a0c98b647314c47bc49b837fe3e75dc7
+quant_research_data/01_stock_vn30/vib.parquet,Alpha core,VIB,1,2018-01-02,2024-12-31,1820,9eadf652dca2111f6a92f36385c36914b456a509f03963206101ad5f27d26101
+quant_research_data/01_stock_vn30/vic.parquet,Alpha core,VIC,1,2018-01-02,2024-12-31,1825,9ea16343b6e31950e4df916481eec88ff3ab48088f900c3fdc78bb354fac600b
+quant_research_data/01_stock_vn30/vnm.parquet,Alpha core,VNM,1,2018-01-02,2024-12-31,1825,761046356dfd38871aa9455779336db6495a0cc297ec30a02ec0111a1f138330
+quant_research_data/01_stock_vn30/vpb.parquet,Alpha core,VPB,1,2018-01-02,2024-12-31,1825,19a26c15e880f07a31f9075b451530831cb48d18d0d2c7d8dc8c08da6c46cd76
+quant_research_data/01_stock_vn30/vre.parquet,Alpha core,VRE,1,2018-01-02,2024-12-31,1825,9d2e24b26919abb8cbeda6ef569750a4b6010610626ce31073119d7a74713c21
+quant_research_data/01_stock_vn30_orig_unadjusted/acb.parquet,Alpha core,ACB,1,2018-01-01,2024-12-31,1827,ba0aaafe4f9674f3950ef0ab4963ae0998c767450bb3c4ff11d143f9bc1eb983
+quant_research_data/01_stock_vn30_orig_unadjusted/bcm.parquet,Alpha core,BCM,1,2018-02-21,2024-12-31,1790,76d0eb67051543e538c02f6f9c0ea9d99636ce3bdaf40c7ad965a0b0c46b39be
+quant_research_data/01_stock_vn30_orig_unadjusted/bid.parquet,Alpha core,BID,1,2018-01-02,2024-12-31,1826,a9fdf1419c7623f7ab30c240c0cfb9cca328839dfb1779d40713be92dbd8653d
+quant_research_data/01_stock_vn30_orig_unadjusted/bmp.parquet,Alpha core,BMP,1,2018-01-02,2024-12-31,1826,adeaa8dfcabc950a9150fdff66567f457e2493f4bb386269c7bcd8c6c194d09d
+quant_research_data/01_stock_vn30_orig_unadjusted/bvh.parquet,Alpha core,BVH,1,2018-01-02,2024-12-31,1826,6e706435fdd9b6972a4a4672287dee2bf77d1c47b7c2761f48c177666c4e146f
+quant_research_data/01_stock_vn30_orig_unadjusted/cii.parquet,Alpha core,CII,1,2018-01-02,2024-12-31,1826,36c170762d07cb643e68873a7ed9657dc17dfcc37bf217d73ff08d026cbc9d92
+quant_research_data/01_stock_vn30_orig_unadjusted/ctd.parquet,Alpha core,CTD,1,2018-01-02,2024-12-31,1826,7775942b19f30d9ff5a34269a16f5981a2df695ba157cbeb6c5913a7c66fddcb
+quant_research_data/01_stock_vn30_orig_unadjusted/ctg.parquet,Alpha core,CTG,1,2018-01-02,2024-12-31,1826,b641ae6a2bc7b8531a07c82df734e2e59301f615494cafb660f7c5fd064b1bb8
+quant_research_data/01_stock_vn30_orig_unadjusted/dhg.parquet,Alpha core,DHG,1,2018-01-02,2024-12-31,1826,b6c9a8910d7bf4b1f9164d0b524ae0de6033e500263157fac3bd07c944a2d716
+quant_research_data/01_stock_vn30_orig_unadjusted/dpm.parquet,Alpha core,DPM,1,2018-01-02,2024-12-31,1826,50c4b8995975572ef36980ad04ea9028f1a480a819a73c1fdc61241cb0e5b86b
+quant_research_data/01_stock_vn30_orig_unadjusted/eib.parquet,Alpha core,EIB,1,2018-01-02,2024-12-31,1826,d89a32b60fc2c14cdc5805628fb902e2cb8bc8684c5befabc86c3543e542f464
+quant_research_data/01_stock_vn30_orig_unadjusted/fpt.parquet,Alpha core,FPT,1,2018-01-02,2024-12-31,1826,73f56b543ad7c21d2e98cf261122a451211016f91300b08b4a657f771f05b482
+quant_research_data/01_stock_vn30_orig_unadjusted/gas.parquet,Alpha core,GAS,1,2018-01-02,2024-12-31,1826,b19c76e9b7c4fb63842f15f0ca11d9da9f8c3d4c6343a17c0b2ff15d468379b8
+quant_research_data/01_stock_vn30_orig_unadjusted/gmd.parquet,Alpha core,GMD,1,2018-01-02,2024-12-31,1826,ebda8c9363b574f55895ceef2801d9cc5a72c11c578116aca0ae17de1e50a49c
+quant_research_data/01_stock_vn30_orig_unadjusted/gvr.parquet,Alpha core,GVR,1,2018-03-21,2024-12-31,1770,3a0924cebf15219a609d26a33a0dac44e3bcd9710a3c2fa4971073040a732869
+quant_research_data/01_stock_vn30_orig_unadjusted/hdb.parquet,Alpha core,HDB,1,2018-01-05,2024-12-31,1823,eb1e5471c02d292729fa12a24a700b6e5be475297297af805c47f7e2a7e1982d
+quant_research_data/01_stock_vn30_orig_unadjusted/hpg.parquet,Alpha core,HPG,1,2018-01-02,2024-12-31,1826,ad60f59ae4bdc20e5117262958f29e651a15a0f0c9a12fd328ea59b27d4ba8bd
+quant_research_data/01_stock_vn30_orig_unadjusted/hsg.parquet,Alpha core,HSG,1,2018-01-02,2024-12-31,1826,97c4a2f6970f3e54c41ec9f1c7ba3cb063f36ee0c29edc169d4cdf2d8a9f4894
+quant_research_data/01_stock_vn30_orig_unadjusted/kbc.parquet,Alpha core,KBC,1,2018-01-02,2024-12-31,1826,080950f6efe56aa5f9015c30bcf38292c43e86260b1643ba995515917a596973
+quant_research_data/01_stock_vn30_orig_unadjusted/kdc.parquet,Alpha core,KDC,1,2018-01-02,2024-12-31,1826,8a630857a5182ff80b9a361654c28f92c63e6861491acf9fbba51e94d69942a2
+quant_research_data/01_stock_vn30_orig_unadjusted/kdh.parquet,Alpha core,KDH,1,2018-01-02,2024-12-31,1826,3b54a2ded8b2531711bc2818f6484d75a4e91e0cc5f54858b4f7ee88d9e3b25c
+quant_research_data/01_stock_vn30_orig_unadjusted/mbb.parquet,Alpha core,MBB,1,2018-01-02,2024-12-31,1826,bc438915c0cb8499e32d85b83bc552934ddbce6c15771cf6c0ef506c1af361e2
+quant_research_data/01_stock_vn30_orig_unadjusted/msn.parquet,Alpha core,MSN,1,2018-01-02,2024-12-31,1826,92f274af7b4cd6c6caf1244e399c9aa34491a0178b73d61fa8e8e3e7e8c0da2a
+quant_research_data/01_stock_vn30_orig_unadjusted/mwg.parquet,Alpha core,MWG,1,2018-01-02,2024-12-31,1826,3b725a8f9719e6c435c5c32e13f480691feac1dfe4d45384851c3a1d065b0405
+quant_research_data/01_stock_vn30_orig_unadjusted/nt2.parquet,Alpha core,NT2,1,2018-01-02,2024-12-31,1826,e1594f26befa82a893f2a9913c2c86031814a3ffcb03eb918301715b5a956747
+quant_research_data/01_stock_vn30_orig_unadjusted/nvl.parquet,Alpha core,NVL,1,2018-01-02,2024-12-31,1826,a457d51d0c55408692b8aa3928bb085958fa87f4665121c2092048be1690b423
+quant_research_data/01_stock_vn30_orig_unadjusted/pdr.parquet,Alpha core,PDR,1,2018-01-02,2024-12-31,1826,af19de4e9d16a4c62df63587420a48f6d05c86736ae9ab067841378fafa88aac
+quant_research_data/01_stock_vn30_orig_unadjusted/plx.parquet,Alpha core,PLX,1,2018-01-02,2024-12-31,1826,cf0c6369d20dd59bb6253944c78bad066feb9624549d1700538a4c6b7f58d11f
+quant_research_data/01_stock_vn30_orig_unadjusted/pnj.parquet,Alpha core,PNJ,1,2018-01-02,2024-12-31,1826,7224a03afbbac865cae2f0365efee7134a9814341e10e61b62b888202d617cee
+quant_research_data/01_stock_vn30_orig_unadjusted/pow.parquet,Alpha core,POW,1,2018-03-06,2024-12-31,1781,be022aff83358e5c0da9f25723631b3b4777fd14bdd3c60cc5cad2a8586f6174
+quant_research_data/01_stock_vn30_orig_unadjusted/pvd.parquet,Alpha core,PVD,1,2018-01-02,2024-12-31,1826,006f6fd29b2c5c9d08428b5a392cc1212e3eaa59bb41e31e1dbcb39bf1a121b8
+quant_research_data/01_stock_vn30_orig_unadjusted/ree.parquet,Alpha core,REE,1,2018-01-02,2024-12-31,1826,0adbe09d73873fffd41a3067e442ada54b5b0ede993977145b4f06dbeaa7b4c3
+quant_research_data/01_stock_vn30_orig_unadjusted/sab.parquet,Alpha core,SAB,1,2018-01-02,2024-12-31,1826,50b4f90a16d147ade6c038d8e668ec38707e964162d090b54604c3a5974a2bbb
+quant_research_data/01_stock_vn30_orig_unadjusted/sbt.parquet,Alpha core,SBT,1,2018-01-02,2024-12-31,1826,2ede5f7e6d9a85436d9759b5efe4968f93e3fcaf953d6248fa6f135609df7495
+quant_research_data/01_stock_vn30_orig_unadjusted/shb.parquet,Alpha core,SHB,1,2018-01-02,2024-12-31,1826,774b8b52dd8fccea092676818032d4446bb099d133a66a930c1152c7f66e3a6c
+quant_research_data/01_stock_vn30_orig_unadjusted/ssb.parquet,Alpha core,SSB,1,2021-03-24,2024-12-31,985,9fd425a715caf42b525ddf6078354918f6a9abdd635c5d059b1461123270f7ad
+quant_research_data/01_stock_vn30_orig_unadjusted/ssi.parquet,Alpha core,SSI,1,2018-01-02,2024-12-31,1826,e64e4f62452dbe1f7d020c3fdc80425bf8735a49c421e2daa900a30b5f4a89f6
+quant_research_data/01_stock_vn30_orig_unadjusted/stb.parquet,Alpha core,STB,1,2018-01-02,2024-12-31,1826,c675ee558be82ff1df0ce89d081502d2f53349359d261a704a875a5002398b3d
+quant_research_data/01_stock_vn30_orig_unadjusted/tcb.parquet,Alpha core,TCB,1,2018-06-04,2024-12-31,1717,02c6bb31449e28a0657519b2e70ea613c11bc9ea4944ea2b67a416f4d268edcc
+quant_research_data/01_stock_vn30_orig_unadjusted/tch.parquet,Alpha core,TCH,1,2018-01-02,2024-12-31,1826,f6cf99d36e4f3d58e1f2d571534136edb49aae3c15e599c6ce13cf6e22102925
+quant_research_data/01_stock_vn30_orig_unadjusted/tpb.parquet,Alpha core,TPB,1,2018-04-19,2024-12-31,1749,1fa4dbbd900952f90a63da8f246d7f91c22dd1c79dc5fe63f29d0ec1b38404ee
+quant_research_data/01_stock_vn30_orig_unadjusted/vcb.parquet,Alpha core,VCB,1,2018-01-02,2024-12-31,1826,6c091caba1851e24c62856b58e470815aa3fd83a6152afa6e61787b6f39817fa
+quant_research_data/01_stock_vn30_orig_unadjusted/vhm.parquet,Alpha core,VHM,1,2018-05-17,2024-12-31,1729,306c289753dbf3af4ecdcc13735b2128e805720afd62f213ac18408ba988c763
+quant_research_data/01_stock_vn30_orig_unadjusted/vib.parquet,Alpha core,VIB,1,2018-01-02,2024-12-31,1826,aef42e515a7b961e31dbf298980b6bd34aa1ec30c1e36d71c00002d91a5cf361
+quant_research_data/01_stock_vn30_orig_unadjusted/vic.parquet,Alpha core,VIC,1,2018-01-02,2024-12-31,1826,ba59ae69046b8384ab97f41a234666853a2c925a25c8f058d697b8a3c5b62ffe
+quant_research_data/01_stock_vn30_orig_unadjusted/vjc.parquet,Alpha core,VJC,1,2018-01-02,2024-12-31,1826,58049d4066a9585fa58efcbbfcb6b1162dc71d4aa6878aa4989aad0e473b1772
+quant_research_data/01_stock_vn30_orig_unadjusted/vnm.parquet,Alpha core,VNM,1,2018-01-02,2024-12-31,1826,ce3062ae88b54780f3100583dcfc7d068d40fef13a4be544473252b0daabc598
+quant_research_data/01_stock_vn30_orig_unadjusted/vpb.parquet,Alpha core,VPB,1,2018-01-02,2024-12-31,1826,0a39b5f06080f5bdc00761e3a4f899fe697d5e585bdd9cbea4b24f5ff1afa9be
+quant_research_data/01_stock_vn30_orig_unadjusted/vre.parquet,Alpha core,VRE,1,2018-01-02,2024-12-31,1826,d9ae031d362ebd24e2799dc6ce598c8aab8b753628431963a039bf334107cd2e
+quant_research_data/02_index_vn/vn30.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,6345da834ac5d0bd8c615da2c24208e0d9427de6ada7290338aba34eb79a18c6
+quant_research_data/02_index_vn/vn30f1m.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,31d41abcd8e10d91a4e437f007c573a63eb9bea03b9c9e4e925c5e485bd17d5b
+quant_research_data/02_index_vn/vn30f1m_raw.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1745,109e5eccc6c5042e728cae32583403b5b9c1bb35fcf9dee1fee283d504dd5cef
+quant_research_data/02_index_vn/vnindex.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1826,a9e8ddcc079cef4adede96c15c90c6456bb8624c817fd89f85f6a71a009bc504
+quant_research_data/03_index_global/dji.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,02765c421966f6f457588f318ba934b784b501969c550a1eec602aea99e5cbf2
+quant_research_data/03_index_global/dxy.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,58bc97471a506fbcceb0ce503c05d5fea08a2d972d855d1eaa578c8513c1313c
+quant_research_data/03_index_global/hsi.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1826,8953187deb5f650b353c4c49f86378d806a1df46310f1ad557402275e14d7b0e
+quant_research_data/03_index_global/if1.parquet,non-stock Alpha series,,0,2021-03-11 00:00:00,2024-12-31 00:00:00,968,0ff38a049845f3ff789a11b6442cc373d0d56b801d3f05eb9c0cae9c46e8fe87
+quant_research_data/03_index_global/kospi.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-30 00:00:00,1770,0ea3928e058c621f95b633915990bb82c96be096b47a801bf9edfc04837d6ece
+quant_research_data/03_index_global/nasdaq.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1990,1882cfeab123032232147b185fb4861e530423b35fa10c2a0cbdd9ddc88140e5
+quant_research_data/03_index_global/nikkei.parquet,non-stock Alpha series,,0,2018-01-04 00:00:00,2024-12-30 00:00:00,1751,d3286ddfbd13d0345ac812eefda8bba50cb2b2db5b6b97f7b6f9d081d63c6e97
+quant_research_data/03_index_global/oxy.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,f28c0cf89772a8864239fae6e2c2ffe2c342369c7bae34092bcb4f58837f4efc
+quant_research_data/03_index_global/sp500.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1761,983a44b54f335220ea3ad455280eed2c70c3bd167d49e1417e99ecd93a11ea85
+quant_research_data/03_index_global/vxx.parquet,non-stock Alpha series,,0,2018-01-25 00:00:00,2024-12-31 00:00:00,1745,085cc6f48dfe116ad488fd8f89d23d062288196cb16cc49659655771924f531a
+quant_research_data/04_commodity/xauusd.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,2170,e3426eed33fbd3e8c4a65e1ce39b1e4cadeb061a484b91bc8edb10632b6cbc0a
+quant_research_data/04_commodity/xauusdt.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,2556,f0a41dc1387019d3daf830aa43a5450b888d7271083d9c500f3ca053b2d42d57
+quant_research_data/06_universe/weight_vn30.parquet,non-stock Alpha series,,0,2018-01-02 00:00:00,2024-12-31 00:00:00,1748,0c27bcb792a559036090436c8e11f5085ed3b80d007887b875532689227f914b
+quant_research_data/_transition_events.parquet,other,ACB BCM BVH CTD DHG DPM EIB GVR HDB HSG KDC MSN MWG NVL POW PVD SAB SBT SHB SSB SSI TCH TPB VHM VIB VIC VNM VPB VRE,29,2018-02-12 00:00:00,2023-10-31 00:00:00,103,603af04e39a278d82bd53d6fa3ed2d05e9e58b51b41a1399245ac56ba1c7a347

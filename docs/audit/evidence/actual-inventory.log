@@ -1,0 +1,19 @@
+Parquet 857 archives []
+other ['data/snapshots/Trung/data/external_inputs/prices_unadjusted.parquet', 'data/snapshots/Trung/data/external_inputs/trading_calendar.parquet', 'data/snapshots/Trung/data/features/fundamental_features.parquet', 'data/snapshots/Trung/data/quant_research_data/_transition_events.parquet', 'data/snapshots/Trung/data/raw/market/index_daily.parquet', 'data/snapshots/qc/src/qc/transition_reconciliation.csv', 'quant_research_data/_transition_events.parquet']
+source
+Alpha core                    78
+Alpha mirror                  78
+CafeF                         53
+Trung compiled same roster     1
+derived                       17
+non-stock Alpha series        34
+other                          7
+dtype: int64
+origin 549322023a3f9d3ef3bada0bf2807c22c2994f84 8 0 0
+origin/Trung 1f430d1a72f0ac1e26b3bc6bcf1260ce39a895c5 508 441 78
+origin/hien 63315c7ba66b90032ef26162a19b3fddf1ac1860 28 0 0
+origin/main 549322023a3f9d3ef3bada0bf2807c22c2994f84 8 0 0
+origin/qc 374b590c2d4e29d2730cff2964623f9eaf6b0fe3 23 0 0
+History archives []
+LFS ['38a54b7 Verify reporting-lag sensitivity and HMM stability and deliver integrated research audit'] 0
+49 3822 84 691 2077

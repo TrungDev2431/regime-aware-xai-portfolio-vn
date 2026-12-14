@@ -1,5 +1,11 @@
 # Scientific validity
 
+## Final evidence supplement · 15 December 2026
+
+The [inventory](ACTUAL_ALPHA_INVENTORY.md) limits inference to a historical roster union. Retrospective entrants account for 84 monthly scores before first observed entry. Four issuers provide balances to the pooled test and the sample includes conservative dates. Three additional KDC quarters overlap training only. Full-panel median imputation fixes sample composition while allowing financial features to identify firms. Missingness and within-date permutation are therefore essential comparisons.
+
+The [fitted-tree audit](FUNDAMENTAL_FEATURE_UTILIZATION.md) explains exact score invariance for the original regime model. In the pooled test, distinct predictions and 54 splits coexist with a negligible Sharpe difference versus missing flags. The positive regime ranking contrast is exploratory and unadjusted for multiplicity. [Paired intervals](FUNDAMENTAL_NEGATIVE_CONTROLS.md) provide no convincing net advantage. Neither full daily valuation nor the externally described broader universe is identified. See the [submission decision](FINAL_DATA_COMPLETION_REPORT.md).
+
 ## What is identified
 
 The population is the eligible historical VN30 cross-section. The comparison measures the effect of changing a fitted learner's inputs under fixed simulation rules. It cannot identify the causal effect of a market state or the performance of a deployable mandate. The pre-outcome [protocol](PROTOCOL.md) fixes M2 versus M0. The additional diagnostics and all secondary comparisons are exploratory.
