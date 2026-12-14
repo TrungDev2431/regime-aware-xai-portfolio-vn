@@ -35,11 +35,21 @@ logs/
 !config/*.csv
 # Event audit carries original bar values. Keep locally.
 qc/transition_reconciliation.csv
-reports/core/
-reports/smoke/
-slides/core/
-slides/smoke/
-!reports/full/tables/*.csv
+!report/tables/*.csv
+/report/build/
+/slides/build/
 !docs/audit/scope/*.csv
 !docs/audit/recovered/*.csv
 !docs/audit/final/*.csv
+# Interrupted typesetting jobs
+/report/tmp*/
+/slides/tmp*/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.toc
+*.synctex.gz

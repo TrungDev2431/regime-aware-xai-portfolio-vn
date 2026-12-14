@@ -28,7 +28,7 @@ def test_lag_boundaries(days):
 
 
 def test_scope_integrity():
-    for path, digest in json.loads(Path("reports/scope/publication.json").read_text()).items():
+    for path, digest in json.loads(Path("report/publication.json").read_text())["files"].items():
         assert sha(Path(path)) == digest, path
     models = pd.read_csv(S / "MODEL_FEATURE_USAGE_MATRIX.csv").set_index("experiment_id")
     paths = pd.read_csv(S / "PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv").set_index("id")

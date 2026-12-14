@@ -10,11 +10,11 @@ import streamlit as st
 st.set_page_config(page_title="Evidence recovery", layout="wide")
 st.title("Available equities and disclosure evidence")
 root = Path("docs/audit/recovered")
-manifest = Path("reports/recovered/publication.json")
+manifest = Path("report/publication.json")
 if not manifest.exists():
     st.warning("Missing recovery publication. See README.")
     st.stop()
-hashes = json.loads(manifest.read_text())
+hashes = json.loads(manifest.read_text())["files"]
 
 
 def table(path):
@@ -52,13 +52,14 @@ if page == "Universe":
     )
 elif page == "Disclosure dates":
     st.write(
-        "A uses FPT issuer dates. B uses conservative Hòa Phát archive dates. Only balance-sheet fields passed. No effective share register supports daily multiples."
+        "The initial pair used FPT posting dates and conservative HPG dates. The expanded test adds REE and PNJ. Four valuation snapshots cannot support a daily series."
     )
-    d = table("qc/disclosure_recovery_status.csv")
+    d = table("qc/final_period_status.csv")
     t = st.selectbox(
         "Issuer", sorted(d.ticker.unique()), index=sorted(d.ticker.unique()).index("FPT")
     )
     st.dataframe(d[d.ticker == t], hide_index=True)
+    st.caption("Attribution below covers the initial pair only.")
     z = table("qc/recovered_shap.csv")
     st.caption(
         "Annual TreeSHAP magnitude by inferred state. Present counts include only observed inputs."
@@ -68,6 +69,8 @@ elif page == "Model comparisons":
     st.write(
         "The two-constant control isolates changes in the number of predictors under random column sampling. Intervals use paired blocks and fixed predictions."
     )
+    st.caption("For the four-issuer negative controls, open Feature audit.")
+    st.subheader("Initial disclosure experiments")
     st.dataframe(table(root / "paired.csv"), hide_index=True)
     st.dataframe(table(root / "MODEL_FEATURE_USAGE_MATRIX.csv"), hide_index=True)
 else:

@@ -306,7 +306,7 @@ def test_execution_stress():
 
 
 def test_publication():
-    root = Path("reports/full")
+    root = Path("report")
     published = json.loads((root / "publication.json").read_text())
     assert all(sha(k) == v for k, v in published["files"].items())
     assert published["data"] == data.check_gate()
@@ -339,3 +339,24 @@ def test_extra_future_after_cutoff(panel):
     a = features.stock_features(panel[panel.date <= end])
     b = features.stock_features(panel)
     pd.testing.assert_frame_equal(a, b[b.date <= end], check_exact=True)
+
+
+def test_canonical_publication():
+    root = Path("report")
+    files = json.loads((root / "publication.json").read_text())["files"]
+    assert {
+        "report/main.tex",
+        "report/report.pdf",
+        "report/references.bib",
+        "slides/main.tex",
+        "slides/presentation.pdf",
+    } <= files.keys()
+    for name in ("states", "wealth", "shap", "intervals", "costs"):
+        for ext in ("png", "pdf"):
+            assert f"report/figures/{name}.{ext}" in files
+        assert "{" + name + "}" in (root / "main.tex").read_text()
+        assert "{" + name + "}" in Path("slides/main.tex").read_text()
+    for name in ("scores", "states", "controls", "variants", "alternatives", "years"):
+        assert f"report/tables/{name}.tex" in files
+    for name in ("report/report.pdf", "slides/presentation.pdf"):
+        assert Path(name).read_bytes().startswith(b"%PDF-")

@@ -1,0 +1,259 @@
+\documentclass[11pt,a4paper]{article}
+% Omit path-dependent file identifiers and embedded PDF metadata.
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx}
+\usepackage[margin=26mm,top=24mm,bottom=25mm]{geometry}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage[round,authoryear]{natbib}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{204A69}
+\usepackage[breaklinks,colorlinks,allcolors=ink]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do\-\do\.\do\_\do\a\do\b\do\c\do\d\do\e\do\f}
+\newcommand{\Authors}{[Author names and student identifiers to be confirmed]}
+\newcommand{\Affiliation}{[Institution to be confirmed]}
+\newcommand{\note}[1]{\par\smallskip\begin{minipage}{.96\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\plot}[3]{\begin{figure}[!htb]\centering
+\includegraphics[width=#1\linewidth]{figures/#2.pdf}\caption{#3}\label{fig:#2}\end{figure}}
+\newcommand{\exhibit}[3]{\begin{table}[!htb]\centering\small
+\caption{#2}\label{tab:#1}\input{tables/#1.tex}\note{#3}\end{table}}
+\setlength{\parindent}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\textfloatsep}{14pt}
+\setlength{\intextsep}{13pt}
+\setlength{\bibsep}{5pt}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Regime-Aware Explainable Machine Learning for Stock Selection and Portfolio Construction in the Vietnamese Stock Market\par}
+\vspace{10pt}
+{\normalsize \Authors\par}
+\small Data Mining and Analysis \quad $\cdot$ \quad \Affiliation
+\end{center}
+\begin{abstract}
+Can a description of the market improve the ranking of individual stocks?
+We study historical VN30 constituents from 2018 to 2024 and evaluate annual expanding-window forecasts over 2021--2024. We compare a stock-only boosted tree model with an otherwise identical model that adds three Gaussian mixture probabilities estimated from prior market history. At 47 month ends with observable forward returns, the mean cross-sectional rank correlation rises from 0.0112 to 0.0453. The paired difference is 0.0341, with a 95\% block bootstrap interval of $[-0.0111,0.0783]$. An equal-weight portfolio of the five highest scores earns a net annualized Sharpe ratio of 0.462 against 0.397 for the stock-only model and 0.777 for simple momentum. Adding probabilities to a model that already observes the market variables changes mean rank correlation by only 0.0022. Feature attributions indicate that much of the state contribution is common to stocks on the same date. In a separate four-issuer experiment, financial values and indicators of data availability produce similar net Sharpe ratios. The short evaluation period, uncertain price adjustments and sparse historical disclosures limit inference. The results support a descriptive role for regimes but leave their incremental investment value unresolved.
+\end{abstract}
+\noindent\small\textit{Keywords}\quad Vietnam, stock selection, regime probabilities, walk-forward evaluation, transaction costs, explainable machine learning\normalsize
+
+\section{Introduction}
+A stock can rise because its industry is recovering, because nearly all stocks are rising, or because investors are revising their view of the firm. A model trained on relative stock characteristics alone may treat the same price move similarly in all three cases. A market variable gives the model a way to condition its response. Yet a better forecast of the market as a whole can leave the order of individual stocks unchanged.
+
+We ask whether market states can be distinguished in Vietnamese equities, how their return and risk characteristics differ, and whether the relationship between stock characteristics and subsequent returns varies across them. We then ask whether knowing the state changes stock rankings, which features drive those changes and how stable the associations are across years. The economic test is whether a concentrated portfolio improves on simple benchmarks after turnover and trading costs.
+
+The key comparison holds the learner and trading rule fixed. A second comparison gives the learner the underlying market variables directly. This separates the value of adding market information from the value of compressing it into probabilities. Two further diagnostics address interpretation. We remove the common component of feature attributions within each date, and we compare sparse financial variables with controls that preserve their pattern of availability.
+
+\section{Related literature}
+Common risk factors provide one explanation for correlated returns across securities \citep{ff}. Predictability from relative past performance motivates a direct momentum comparison \citep{jt}. We use a shorter, long-only rule to match our investable set. Evidence on nonlinear interactions in cross-sectional prediction \citep{gu} motivates using boosted trees \citep{xgb}. With a small universe, the sample available to estimate an interaction may matter more than the flexibility of the estimator. We therefore also evaluate linear scores and models fitted separately by state.
+
+Regime shifts can change the distribution of portfolio returns \citep{ang}. Our question concerns the ordering of securities within a single market. Mixture clustering \citep{fraley} produces a probability vector without a transition law. A hidden Markov model (HMM) adds temporal dependence. Its forward recursion \citep{rabiner} allows us to estimate a state using only information available at the decision date. Both descriptions depend on the variables and training history that define them.
+
+Additive explanations \citep{shap} and their tree implementation \citep{tree} allow us to compare contributions to a forecast across dates. They explain fitted functions under a particular allocation of interactions. They cannot identify an economic mechanism. Likewise, the cost of changing positions can alter the ordering of strategies \citep{cost}. We track both the forecasts and the resulting trades. The danger of selecting trading rules after examining their performance \citep{snoop} motivates reporting the original comparison alongside its less favorable alternatives.
+
+\section{Data}
+\subsection{Historical constituents and prices}
+The VN30 tracks a large, liquid segment of the Ho Chi Minh City market. A constituent list effective on a signal date defines the primary universe. We reconstruct semiannual membership from dated notices, including the opening interval inferred by reversing the January 2018 change. Sparse observed index weights provide checks on membership. We do not attempt to recover the official index weights for every session.
+
+The calendar has 1,748 sessions in 2018--2024. The union of the dated lists has 50 names, giving 87,400 stock--date keys. Of 52,440 constituent observations, 52,430 have positive close, volume and traded value. The history and return screens leave 50,076 observations in 48 names. Across the prediction folds, 47 names enter training and 38 receive scores. A list formed from all historical constituents would reveal some future entrants in earlier years. We examine that retrospective selection separately in Section~\ref{sec:extensions}.
+
+CafeF daily records supply stock prices and trading activity. Cached vendor responses supplement the contributor history. The local Alpha export supplies independent checks and fills ten missing early VN30 index observations. We use the VN-Index as the broad market series, including the FHSC bulletin close on 17 May 2024. We use the adjusted VN30 field because the reported close on 1 February 2021 conflicts with the next reference price. The data register in Appendix~\ref{app:data} records the source conventions.
+
+\subsection{Price adjustments and incomplete information}
+We apply one vendor adjustment basis across the stock price fields. For MWG on 30 August 2021 the raw and adjusted series both show a break. A share distribution of one new share per two held and a cash amount of VND 500 imply a continuity multiplier of $1.5P_-/(P_--500)$ from the event day, where $P_-$ is the preceding raw close in VND. We keep this documented correction separate from the Alpha factors. The resulting prices are proxies. They cannot establish total shareholder return, and later vendor revisions may affect reconstructed history.
+
+We mask inconsistent high--low ranges on 92 constituent rows and retain separately valid closes. Missing prices remain missing. A static sector classification supports descriptive checks only. Historical classification changes are unknown. Exchange rates, overnight rates, foreign market series and foreign flows have uneven observation or release histories. Their lagged variants enter exploratory comparisons only. Sixteen planned contributor products were unavailable in their original form. They remain outside the primary data set.
+
+The financial archive contains dated and undated copies of statements, sometimes with multiple versions for one period. Fiscal period end alone gives no evidence that a balance was public. We retain document identity, reporting scope, release evidence and revisions separately. A later experiment uses only fields passing these checks and distinguishes issuer posting days from conservative archive dates.
+
+\section{Methodology}
+\subsection{Information sets and targets}
+Let $P_{it}$ denote the adjusted close of stock $i$ on session $t$ and $r_{it}=P_{it}/P_{i,t-1}-1$. The eligible set $E_t$ contains current members with positive close, volume and value on each of the last 60 sessions and no observed absolute daily return above 10\% in the trailing 252 sessions. The latter check includes pre-entry history. It screens the signal universe without truncating realized portfolio losses.
+
+Each of 27 stock characteristics $x_{ijt}$ is clipped at the first and 99th percentiles in $E_t$. For a clipped observation $u_{ijt}$ the input is
+\[
+ z_{ijt}=\frac{u_{ijt}-\bar u_{jt}}{s_{jt}},\qquad
+ y_{it}^{(h)}=\frac{P_{i,t+1+h}}{P_{i,t+1}}-1 .
+\]
+The mean and sample standard deviation use observed names on that date. A zero denominator or fewer than five observations leaves a missing feature. We impute from training medians and standardize with training moments inside each fold. A label requires trading at both endpoints. End-of-day features carry a 17:00 Vietnam time convention. Entry occurs at the next session's close. The forward target spans $h=20$ sessions even when the next calendar rebalance occurs sooner or later.
+
+\subsection{Market representation}
+The vector $m_t$ includes the one-day market return, 20-session trend, 20- and 60-day volatility, drawdown from the running peak, the fractions advancing and above a 50-day average, mean pairwise correlation, cross-sectional dispersion and standardized market volume. The first 80 sessions are reserved for lookbacks. At each year boundary from 2019 we estimate medians, scales and regime parameters on previous years only. Let $v_t$ be the resulting standardized market vector. For three diagonal Gaussian components,
+\begin{equation}
+ p_{tk}=\frac{\pi_k\,\mathcal N(v_t\mid\mu_k,\Sigma_k)}
+ {\sum_{j=1}^3\pi_j\,\mathcal N(v_t\mid\mu_j,\Sigma_j)},
+ \qquad s_t=\arg\max_k p_{tk}.
+\end{equation}
+We order components by their probability-weighted mean training trend. Low, middle and high are relative labels within a fit. Their interpretation can change at the next refit. We use the contemporaneous probabilities $p_t$ for forecasting and $s_t$ for descriptive grouping.
+
+K-means assigns the nearest centroid and supplies a one-hot vector. For the Gaussian HMM with transition matrix $A$ and emission density $b_k$, we normalize $b_k(v_t)\sum_j A_{jk}q_{t-1,j}$ over $k$ to obtain $q_{tk}$. The recursion runs forward through the prior history and then through each new observation. Smoothing would use future emissions and would violate the decision rule.
+
+\subsection{Scores and explanations}
+For annual fold $a$, the regression score is $f_a(z_{it},c_t)$ under squared error. Model M0 omits $c_t$, M1 uses $m_t$, M2 uses $p_t$ and M3 uses both. Trees can use the common input to route all stocks into a different subtree. Separate-state regression instead uses $f_{a,s_t}(z_{it})$, reverting to the global regression with fewer than 60 distinct state training dates. A hard-state alternative adds the indicator vector to a single model.
+
+For M0 and M2, tree contributions satisfy $f_{it}=\phi_{0,a}+\sum_j\phi_{ijt}$. We check that the contributions sum to the fitted prediction. To measure variation that can affect relative scores, we also report
+\[
+ \widetilde\phi_{ijt}=\phi_{ijt}-|E_t|^{-1}\sum_{\ell\in E_t}\phi_{\ell jt}.
+\]
+A constant shift cancels. Interactions can give a common variable different contributions across stocks. Mean absolute centered contribution measures variation in score units, without directly measuring rank changes.
+
+\subsection{Execution and evaluation}
+We sort scores in descending order, breaking ties by input order. For the top five $S_t$, the target weight is $w^*_{i,t+1}=\mathbf 1\{i\in S_t\}/5$. Let $V_d^-$ be wealth marked at close $d$ before trades and $D_{id}$ the signed value traded. With proportional cost $b$ in basis points,
+\begin{equation}
+ T_d=\frac{\sum_i|D_{id}|}{V_d^-},\quad
+ V_d=V_d^- -10^{-4}b\sum_i|D_{id}|,\quad
+ R_d=\frac{V_d}{V_{d-1}}-1 .
+\end{equation}
+The ledger solves for target positions as fractions of post-cost wealth. It freezes unavailable positions, scales purchases to available funds and carries residual cash at zero interest. Missing marks use the last observed mark for valuation. Annual turnover is $252\bar T$, counting purchases and sales. Closing fills assume divisible shares and sufficient liquidity. There is no order book, impact model, settlement delay or separate tax schedule.
+
+Rank information coefficient (IC) is the cross-sectional Spearman correlation of score and realized target on each labeled date, averaged with equal date weights. Precision at five (P@5) is the fraction of the five selections in the realized top $\lceil0.30n_t\rceil$ by average rank among $n_t$ valid targets. With $D$ daily observations, annualized Sharpe is $\sqrt{252}\bar R/s_R$ at zero risk-free return. Annualized growth is $(V_D/V_0)^{252/D}-1$ and maximum drawdown is the minimum of $V_d/\max_{0\le j\le d} V_j-1$.
+
+\section{Experimental design}
+The primary hypothesis is that adding regime probabilities to a stock-only model improves ranking, potentially in a subset of states. Related hypotheses concern distinct state characteristics, variation in stock signals and feature importance, improvement in Sharpe or drawdown, and deterioration after costs. We distinguish the primary average ranking contrast from descriptive state comparisons and economic outcomes.
+
+\begin{table}[!htb]\centering\small
+\caption{Primary experiment fixed before comparison}\label{tab:design}
+\begin{tabular}{@{}ll@{}}\toprule
+Decision & Specification \\ \midrule
+Forecast & Daily training, 20-session return, month-end selection \\
+Learning rule & XGBoost regression, 60 trees, depth 3, rate 0.05 \\
+Contrast & M2 minus M0, with M3 minus M1 as information control \\
+Evaluation & Annual expanding folds, 2021--2024, purged labels \\
+Portfolio & Five equal targets, next close, 20 bp each side \\
+Benchmarks & 60-session momentum, eligible basket, price indices \\
+\bottomrule\end{tabular}
+\end{table}
+
+The 2018 history initializes market estimation. Supervised training begins in 2019 using the state estimates available in each historical year. For test year $a$ every training label must end strictly before 1 January of $a$. An inner fit applies the same purge at 1 October of the preceding year. The final quarter supplies validation diagnostics. We use fixed settings and refit on all permissible training rows, which number 14,326, 21,504, 28,974 and 36,444. No validation or test outcome selects hyperparameters.
+
+There are 48 month-end signals with 1,431 scores per primary model. The final month has no complete forward window, leaving 1,401 labeled stock observations on 47 dates. The portfolio covers 978 sessions from 1 February 2021 through 31 December 2024. All eligible names receive equal weights in the basket benchmark. Momentum ranks unscaled trailing returns, with training median replacement if missing. Index comparisons use price changes without trading fees.
+
+We draw 2,000 paired circular block bootstrap samples, resampling dates jointly across strategies. Blocks span three month ends for mean IC and 63 sessions for Sharpe. Each draw recomputes both statistics, including both return standard deviations. We report percentile endpoints at 2.5\% and 97.5\%. These intervals condition on the forecasts and omit retraining uncertainty. The initial internal protocol specified the primary comparison and secondary variants. Paired Sharpe intervals, year omissions, centered explanations and disclosure controls are subsequent analyses. Repeated use of the same years makes their intervals nominal.
+
+\section{Empirical results}
+\subsection{Market regimes}
+The low-trend component combines high daily volatility with stronger co-movement (Table~\ref{tab:states}). Its average pairwise correlation is 0.48, almost twice the high-state value. The middle state has the weakest breadth but the highest median traded value on average. Thus trend ordering alone does not order every indicator of market stress. Returns and volatility enter the clustering directly, so differences in their conditional means are descriptive evidence.
+
+\exhibit{states}{Market characteristics by most probable component, 2019--2024}{Return, trailing 20-session daily volatility, drawdown (DD) and advancing share (breadth) are daily averages in percent. Correlation averages eligible stock pairs. Value is mean daily median traded value in billions of VND.}
+
+\plot{.93}{states}{VN-Index trend and stacked mixture probabilities. Each column sums to one. Component ordering uses prior training observations only.}
+
+The probabilities often concentrate on one state (Figure~\ref{fig:states}). Empirical one-session retention rates are 90.8\%, 79.9\% and 89.6\% in trend order. Overlapping market windows contribute to persistence. The three-component training silhouette declines from 0.288 in 2019 to 0.119 in 2024. Agreement across successive fits on shared history varies, with adjusted Rand indices between 0.354 and 0.883. The labels describe a changing partition.
+
+\subsection{Predictive performance}
+Adding probabilities raises mean IC from 0.0112 to 0.0453 (Table~\ref{tab:scores}). Raw market inputs alone give 0.0561. The combined specification achieves 0.0583 but selects a top group with lower precision than M0. A stock-only linear regression reaches 0.0726, and a random forest reaches 0.0149 (Appendix~\ref{app:robust}). Nonlinear fitting by itself offers no dependable advantage here.
+
+\exhibit{scores}{Monthly ranking and portfolio outcomes, 2021--2024}{IC and precision use 47 dates. Annual growth (CAGR), annual volatility and maximum drawdown are percentages. Turnover is annual traded value divided by wealth, in multiples. Portfolios include 20 bp per unit traded.}
+
+Of the labeled months, 17 fall in the low state, six in the middle and 24 in the high state. Mean M2 versus M0 IC is 0.114 versus 0.024, $-0.076$ versus $-0.059$, and 0.027 versus 0.020, respectively. The largest difference occurs in the low state. Six observations in the middle state leave substantial room for sampling variation. These estimates cannot justify a rule that trades selectively by state.
+
+\subsection{Portfolio performance}
+One unit of initial wealth grows to 1.403 for M2, 1.314 for M0 and 1.893 for momentum (Figure~\ref{fig:wealth}). M2 reduces the magnitude of maximum drawdown by 10.8 percentage points relative to M0, yet loses more than two fifths of peak wealth. The eligible equal-weight basket earns a net Sharpe ratio of 0.508. The VN30 and VN-Index price benchmarks earn 0.439 and 0.368 without costs. The treatment of distributions differs between stock proxies and price indices, which limits direct comparison.
+
+\plot{.95}{wealth}{Wealth after costs and drawdown from the running peak. All strategies use the same month-end schedule and the same execution convention.}
+
+Momentum has a slightly lower full-universe IC than M2 but its precision is 0.379 versus 0.302. Its selected stocks have a mean forward return of 1.44\% against 0.70\% for M2. These are target-window returns before fees. The wealth paths also reflect calendar holding periods and the cost of replacing positions. This distinction helps explain why a higher average rank correlation can coexist with lower portfolio growth.
+
+\subsection{Explainability and stability}
+In M0, illiquidity and 60-session drawdown have the largest mean absolute contributions, 0.573 and 0.455 percentage points of predicted return. In M2, low-state probability alone contributes 1.804 points on average in absolute value. After centering each date, its magnitude falls to 0.135 points. Illiquidity retains 0.448 points. The score level and the ordering of stocks therefore give different pictures of importance.
+
+\plot{.96}{shap}{Selected M2 TreeSHAP contributions by state. Each point averages absolute values in percentage points of predicted return. Panel (b) subtracts each feature's mean contribution across names before taking absolute values. Horizontal scales differ.}
+
+In Figure~\ref{fig:shap}, drawdown has greater relative influence in the low state, while residual risk ranks second by centered magnitude in the middle state. The signals themselves also vary. Mean feature IC for the 60-session return is $-0.012$, 0.181 and 0.047 across the three states. This association uses normalized features and can differ from the unscaled momentum benchmark. Pairwise Spearman correlations of annual M2 importance ranks range from 0.745 to 0.858. Relative ordering persists to some extent even as predictive performance changes.
+
+\subsection{Statistical evidence}
+The paired M2 minus M0 difference is 0.0341 in IC, with a 95\% interval of $[-0.0111,0.0783]$. The Sharpe difference is 0.0649 with interval $[-0.4102,0.5067]$. Adding probabilities conditional on raw market variables gives much smaller ranking gains. M3 minus M1 is 0.0022 in IC $[-0.0374,0.0415]$ and $-0.0880$ in Sharpe $[-0.5095,0.3984]$. Figure~\ref{fig:intervals} places both comparisons alongside the remaining information and momentum contrasts.
+
+\plot{1}{intervals}{Paired differences with nominal 95\% circular block intervals. The dashed line marks zero. The highlighted first row is the primary model comparison.}
+
+There are only 47 calendar positions at which to start a monthly block, and adjacent blocks overlap. Stock-level observations on the same date share market conditions. Treating them as independent replications would misrepresent the precision of the ranking comparison. Omitting 2022 changes the estimated Sharpe difference to $-0.176$ (Table~\ref{tab:years}). Avoiding some of the losses in that year accounts for an important part of the pooled advantage.
+
+\section{Robustness and extensions}\label{sec:extensions}
+\subsection{Alternative representations and trading rules}
+The predefined alternatives in Tables~\ref{tab:alternatives} and \ref{tab:variants} show sensitivity to both representation and implementation. Hard assignment gives a Sharpe ratio of 0.423 and separate fits give 0.137. A three-state filtered HMM gives 0.286. The three-state HMM shows a small likelihood decrease in the 2019 fit. In the later expanded market specification a similar warning occurs in 2023. Continuing the 2023 fit changes no most probable labels, while a different initialization changes two. We retain this warning and treat expanded HMM results as exploratory.
+
+The M2 advantage over M0 reverses with a five-session target, ten holdings or inverse-volatility weights. Weekly M2 trading raises annual turnover to 37.81 times wealth and lowers Sharpe to 0.146. A two-year rolling fit raises M2 Sharpe to 0.565. The sensitivity to these choices precludes using the best observed setting as evidence for the original hypothesis.
+
+\plot{.87}{costs}{Sharpe ratios under six proportional fee assumptions. Each point comes from a separate self-financing ledger. Lines connect the tested rates.}
+
+At zero cost M2 earns a Sharpe ratio of 0.573. At 50 bp it earns 0.295 (Figure~\ref{fig:costs}). Momentum retains 0.642 at that rate. Rejecting fills with a single price or incomplete daily ranges leaves M0 and M2 Sharpe unchanged and raises momentum to 0.808. That stress test cannot establish execution at the close under actual order queues.
+
+\subsection{How much does the universe matter?}
+The local Alpha archive contains 49 equities, all members of the historical VN30 union. ROS is absent. We remove the contemporaneous membership condition, require observed Alpha activity, 95\% coverage over 252 sessions and a 20-session median traded value of at least VND 5 billion, alongside continuous trading, valid ranges and price screens. We retain the primary price basis and market states. The screen admits 62,280 stock-days, including 14,474 outside the dated roster during the test years.
+
+M0 and M2 earn mean ICs of $-0.0100$ and $-0.0113$ and Sharpe ratios of 0.678 and 0.257. Momentum earns 0.851. Raising the floor to VND 20 billion gives Sharpe ratios of 0.486 and 0.521 for M0 and M2. These comparisons change eligibility within a retrospectively chosen set. Evidence about a broader Vietnamese market would require a historical listing universe that also includes firms never selected into the index.
+
+\subsection{Availability and the use of financial information}
+An initial delay analysis assigns 60, 90, 120 or 180 days to fiscal data from a later snapshot. M2 Sharpe varies from 0.217 to 0.594. A delay cannot restore earlier versions of revised values. Similarly, adding lagged external market series or flow variables to M1 gives Sharpe ratios of 0.163 and 0.261, subject to release-time uncertainty.
+
+We therefore examine actual statement versions. Of 1,650 issuer--quarter search keys, 86 yield usable balances across five issuers. We fix a four-issuer sample spanning 83 quarters across firms. Only 112 of 1,431 monthly predictions have observed balances. The model receives log assets and liabilities divided by assets, with training-median imputation elsewhere. Appendix~\ref{app:data} describes timing, version checks and the limited valuation exercise.
+
+The FPT-only M2 model never splits on either financial column in 240 trees. Replacing the pair with constants reproduces all 6,882 weekly or monthly scores. The 0.0126 increase in mean IC over the baseline also occurs with constants. With random column sampling, adding columns can change which existing predictors are considered. The gain cannot be attributed to the observed FPT balances.
+
+With FPT, REE, HPG and PNJ, the M2 trees make 54 financial splits. The values affect decisions, replacing 44 selected positions relative to missingness indicators alone. Yet the estimated Sharpe advantage over those indicators is only 0.0022, with interval $[-0.2395,0.2051]$. The four-issuer exercise establishes feature use while leaving incremental value unresolved. Table~\ref{tab:controls} reports the controls, including those with higher precision than the observed-value model.
+
+\section{Discussion}
+A regime variable can help a shallow tree distinguish a volatile decline from a quieter market. The largest conditional ranking difference occurs in the low-trend state, where co-movement is strongest. One possible explanation is that the same relative price signal has a different meaning in a broad decline. A competing explanation is that the model has learned an association peculiar to a few difficult months. The year omissions and changing cluster definitions give weight to this concern.
+
+The probabilities are functions of observable market history and estimated parameters. When the raw variables are available, a tree ensemble can already approximate some of the partitions that the mixture supplies. The small M3 versus M1 difference is consistent with such overlap. The raw variables also illustrate the distinction between broad ordering and the extreme tail. M1 ranks the full cross-section more accurately on average than M2 but makes fewer successful top-five selections.
+
+Momentum remains an informative benchmark because it uses one transparent stock signal and trades less. Its favorable result in these years does not establish persistent abnormal returns. We have no independent factor-adjusted alpha estimate. Exposure to a narrow index segment, price adjustments, execution constraints and the particular stress episodes in the sample limit economic interpretation. The financial controls add another caution. When a handful of issuers supply nearly all observed values, a split may distinguish issuer identity or document availability as readily as financial condition.
+
+\section{Conclusion}
+Conditioning on market probabilities improves the point estimate of ranking accuracy relative to a stock-only boosted tree. The paired uncertainty admits a decline, and the incremental difference largely disappears once the learner sees raw market conditions. The simulated portfolio suffers a smaller drawdown than its stock-only counterpart but trails momentum on net Sharpe. This sample provides insufficient evidence for deploying a regime-based stock-selection rule. A prospective test should preserve the information comparison on new dates, with dated listing histories, archived disclosures and independently validated execution costs.
+
+\clearpage
+\appendix
+\section{Variables and estimation}\label{app:features}
+All rolling windows count trading sessions and end on the signal date. Let $C$, $H$, $L$, $Q$ and $A$ denote adjusted close, high, low, volume and traded value in VND. Write $\bar x_n$ and $s_n(x)$ for a trailing mean and sample standard deviation.
+
+\paragraph{Prices and liquidity.}
+The seven price inputs are returns over 1, 5, 20, 60 and 120 sessions, $C_t/\max_{j=0}^{251} C_{t-j}-1$ and $C_{t-20}/C_{t-120}-1$. Four liquidity inputs are $\bar Q_{20}$, $\bar A_{20}$, $(Q-\bar Q_{20})/s_{20}(Q)$ and the 20-session mean of $10^9|r|/A$. A zero traded value is unavailable in the denominator.
+
+\paragraph{Risk and technical indicators.}
+Eleven risk features include daily volatility over 5, 20 and 60 days, the root mean square of $\min(r,0)$ over 20 days, $(H-L)/C$, and 14-day average true range divided by $C$. True range is $\max(H,C_{t-1})-\min(L,C_{t-1})$. We include 60-day market beta, correlation $\rho$, residual volatility $s_{60}(r)\sqrt{1-\rho^2}$ and worst peak-to-trough returns within 20 and 60 days. Five technical features are the percentage share of positive changes in total absolute price movement over 14 days, the difference of 12- and 26-day exponential means divided by $C$, $(C-\bar C_{20})/[2s_{20}(C)]$ and relative gaps $C/\bar C_n-1$ for $n=20,60$.
+
+\paragraph{Market features.}
+The VN-Index supplies returns, trend, drawdown, volume and volatility. Market volume uses a 20-session z-score. Breadth and the dispersion of daily returns use eligible names. Mean pairwise correlation requires 20 shared returns per pair. Median traded value in Table~\ref{tab:states} is a descriptive statistic outside the ten market inputs.
+
+\paragraph{Estimation.}
+Seed 42 applies unless indicated. The mixture uses four starts and diagonal regularization 0.01. K-means uses 12 starts. The diagonal HMM allows 150 iterations and sets minimum covariance to 0.01. We examine two through four components in regime diagnostics. XGBoost uses histogram splits, 85\% row sampling and 90\% column sampling per tree. Random forests use 60 trees, depth six, a minimum leaf size of 30 and a 60\% feature fraction. LightGBM uses 60 rounds, eight leaves and rate 0.05. Logistic regression predicts the upper 30\% class with a 500-iteration limit. Linear regression uses least squares.
+
+\section{Additional comparisons}\label{app:robust}
+\exhibit{alternatives}{Alternative monthly scores at 20 bp}{Each row uses the same five-stock selection rule. Separate trees use the most probable state. K-means uses indicator variables. All state alternatives use stock inputs.}
+\exhibit{variants}{One change at a time relative to the primary specifications}{SR is annualized net Sharpe. Turnover counts both sides in multiples per year. The weekly rule retains the 20-session target. The five-day target retains monthly trading.}
+
+Inverse volatility uses 20 complete observations. Minimum variance uses up to 60, shrinks off-diagonal covariances by 10\%, adds a ridge of 0.001 after scaling the covariance by $10^4$, and caps each weight at 40\%. Short histories revert to equal weights. Variable exposure allocates 40\%, 70\% or 100\% in trend order.
+
+\exhibit{years}{Annual estimates and sensitivity to individual years}{The final columns recompute M2 minus M0 on all remaining dates without refitting. The 2021 trading path begins in February. The 2024 IC uses 11 months.}
+
+With six-month blocks the primary IC interval is $[-0.0119,0.0777]$. With 21- and 126-session blocks the Sharpe intervals are $[-0.3202,0.4264]$ and $[-0.4270,0.5359]$. These checks preserve the paired paths and vary only the assumed dependence length.
+
+\section{Source evidence and negative controls}\label{app:data}
+Membership notices are indexed by effective date in \texttt{config/membership.csv}. The source register links CafeF prices, Alpha checks and the FHSC bulletin in \texttt{docs/DATA\_LINEAGE.md}. Earlier external observations must predate the local session and be within seven calendar days. Market flow is lagged by at least one session. A later archive observation cannot fill a gap in a primary predictor.
+
+\paragraph{Disclosure search.}
+The grid spans 2016Q4--2024Q4, including pre-listing and post-exit periods. It measures search coverage, without presuming a filing obligation for every key. The archive contains 426 distinct PDFs. We link 284 issuer--quarters to documents and 179 to date candidates, with 174 in both sets. Of these, 88 fail the balance check. We require legible consolidated amounts, comparable units, a matching fiscal period, reconciled balances and version-specific evidence. We quarantine conflicting or unresolved replacements. For example, the PNJ 2023Q3 correction and same-day original are excluded.
+
+FPT and REE supply 19 and 26 quarters with issuer posting days. HPG and PNJ supply 27 and 11 with conservative archive dates. Three additional KDC quarters remain outside the fixed experiment. Multiple versions can occur in one quarter. A verified observation enters on the next trading session and expires 185 calendar days after period end. The available date cannot authenticate the history of a link or its original time of day.
+
+\exhibit{controls}{Financial feature controls in the four-issuer sample}{F0 uses the baseline. F1 adds values, F2 constants, F3 reassigned pairs and F4 missingness indicators. F5 restricts F0 to F1 keys and coincides with F0. Swaps count F1 positions absent under each control across 235 selections.}
+
+F3 permutes observed pairs jointly within date. A singleton draws from a shuffled pool of already observed pairs, keeping the draw until the pair changes. In the first FPT training fold this changes nothing. A single permutation provides a sensitivity check. For M2, F1 minus F3 IC is 0.0151 $[-0.0111,0.0403]$. For M0, F1 beats constants by 0.0231 $[0.0044,0.0409]$ but trails F3 by 0.0055. M2 minus M0 with F1 yields 0.0421 in IC $[0.0049,0.0815]$ and 0.0709 in Sharpe $[-0.2065,0.3410]$. These are exploratory comparisons on the original test dates.
+
+\paragraph{Valuation feasibility.}
+Four FPT snapshots combine price, voting-share evidence and available financial statements on 23 June 2022, 13 July 2023, 19 June 2024 and 14 October 2024. They illustrate how to reconstruct individual valuation observations. Effective shares between notices and consistent daily statement vintages remain unresolved. No strict daily valuation series or valuation-based strategy enters the results.
+
+\paragraph{Reproduction and contributions.}
+The licensed inputs and historical document cache remain private. The input manifests, model and portfolio matrices, public aggregate tables and fixed software versions identify the computations. The offline publication build reads the checked exhibits. The authorized replay and verification commands are in \texttt{docs/REPRODUCIBILITY.md}. Khoa led the team and held Alpha access. The Trung snapshot supplies market and accounting records, the hien snapshot documents external-data quality checks, and the qc snapshot provides reconciliation evidence. These source roles do not determine author order.
+
+\clearpage
+\begingroup\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+\end{document}

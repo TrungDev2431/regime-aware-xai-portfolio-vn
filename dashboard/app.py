@@ -25,11 +25,11 @@ if page == "Extended comparisons":
     st.header(page)
     st.caption("Fixed audited runs • 2021–2024 • Top five at 20 bp for paired comparisons")
     root = Path("docs/audit/scope")
-    publication = Path("reports/scope/publication.json")
+    publication = Path("report/publication.json")
     if not publication.exists():
         st.warning("Missing comparison publication. See the README.")
         st.stop()
-    hashes = json.loads(publication.read_text())
+    hashes = json.loads(publication.read_text())["files"]
 
     def audited(name):
         path = root / (name + ".csv")
@@ -41,7 +41,7 @@ if page == "Extended comparisons":
         return pd.read_csv(path)
 
     st.warning(
-        "Accounting delays are assumptions. Revisions may bias every lag. The expanded HMM has a 2023 convergence warning."
+        "Accounting delays are assumptions. Revisions may bias every lag. HMM likelihood fell slightly in the 2019 baseline and 2023 expanded fits."
     )
     contrast = audited("contrasts")
     label = st.selectbox("Comparison", ["Regime inputs", "Accounting delay", "HMM initialization"])
@@ -65,12 +65,12 @@ if page == "Extended comparisons":
         st.dataframe(audited("tree_diagnostics"), hide_index=True)
         st.dataframe(audited("overlap"), hide_index=True)
         st.dataframe(audited("stability"), hide_index=True)
-    with st.expander("All scoring configurations and portfolio paths"):
+    with st.expander("Market and accounting delay experiments"):
         st.dataframe(audited("MODEL_FEATURE_USAGE_MATRIX"), hide_index=True)
         st.dataframe(audited("PORTFOLIO_EXPERIMENT_USAGE_MATRIX"), hide_index=True)
     st.stop()
 
-source = st.sidebar.selectbox("Experiment", ["replay-full", "clean-core", "clean-smoke"])
+source = st.sidebar.selectbox("Experiment", ["replay-full", "final-core", "clean-smoke"])
 out = Path("outputs") / source
 
 

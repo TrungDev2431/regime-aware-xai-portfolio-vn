@@ -16,7 +16,7 @@ def git(*args):
 
 
 def run():
-    roots = {"outputs", "data/recovery", "reports", "slides", "qc", "docs"}
+    roots = {"outputs", "data/recovery", "report", "slides", "qc", "docs"}
     files = set(
         git("ls-files", "--cached", "--others", "--exclude-standard")
         + git("ls-files", "--others", "--ignored", "--exclude-standard")

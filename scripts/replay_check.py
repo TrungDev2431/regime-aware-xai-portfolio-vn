@@ -61,7 +61,7 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--core", type=Path, default=Path("outputs/clean-core"))
+    parser.add_argument("--core", type=Path, default=Path("outputs/final-core"))
     parser.add_argument("--full", type=Path, default=Path("outputs/replay-full"))
     args = parser.parse_args()
     compare(args.core, True)

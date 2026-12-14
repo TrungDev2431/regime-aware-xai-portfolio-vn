@@ -1,7 +1,7 @@
 """Independent eligibility, score, lineage and paired effect checks."""
 
-from scripts.available import OUT, BASE, KEY, PROC, QC, data, sha, dump, Path, pd, np, json
-from scripts.disclosures import ROOT, read, index, Q
+from scripts.available import OUT, BASE, KEY, PROC, QC, sha, Path, pd, np, json
+from scripts.disclosures import read, index
 from scripts.recovered_models import OUT as FIN, EXT
 from scripts.check_extended import bootstrap
 from scipy.stats import spearmanr

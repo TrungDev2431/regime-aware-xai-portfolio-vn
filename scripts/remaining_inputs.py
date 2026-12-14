@@ -8,7 +8,8 @@ import pandas as pd
 
 from scripts import restore_macro as macro
 from scripts.field_sources import STORE, activate, d, flow_url, members
-from scripts.vintages import PROC, QC, nextday, sha
+from scripts.vintages import PROC, QC, nextday
+from src.vnresearch.audit import sha
 
 
 def valuations():
@@ -161,9 +162,15 @@ def flows():
 
 
 def check_macro():
-    macro.ROOT = STORE
-    macro.QC = STORE
-    macro.run()
+    from tempfile import TemporaryDirectory
+
+    with TemporaryDirectory() as directory:
+        root = Path(directory)
+        macro.run(root, root)
+        compare_macro(root)
+
+
+def compare_macro(root):
     status = pd.read_csv(QC / "macro_recovery.csv").dropna(subset=["sha256"])
     assert len(status) == 12
     for r in status.itertuples():
@@ -171,7 +178,7 @@ def check_macro():
         assert sha(old) == r.sha256
         a = pd.read_parquet(old)
         pd.testing.assert_frame_equal(
-            a, pd.read_parquet(STORE / "macro" / r.dataset), check_exact=True
+            a, pd.read_parquet(root / "macro" / r.dataset), check_exact=True
         )
         key = a.date if "date" in a else a.datetime
         assert key.is_unique and key.is_monotonic_increasing and (key.dt.weekday < 5).all()

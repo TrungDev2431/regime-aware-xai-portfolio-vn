@@ -17,10 +17,9 @@ from scripts.available import (
     shutil,
     data,
     dump,
-    sha,
 )
 from scripts.disclosures import ROOT
-from src.vnresearch.utilization import FULL, EXT as EXTERNAL
+from src.vnresearch.utilization import FULL
 from xgboost import DMatrix
 import joblib
 

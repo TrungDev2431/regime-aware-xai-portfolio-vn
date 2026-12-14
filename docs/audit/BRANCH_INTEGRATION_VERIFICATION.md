@@ -1,5 +1,7 @@
 # Contributor integration verification · 15 December 2026
 
+This record describes the earlier verification stage. See [final coverage](FUNDAMENTAL_RECOVERY_COVERAGE.md) and [feature use](FUNDAMENTAL_FEATURE_UTILIZATION.md) for the subsequent experiments.
+
 **Finding.** The integration branch uses selected inputs from pinned snapshots. None of the three contributor heads is an ancestor of the integration branch. The supplier of many Alpha series is the local workspace. Trung carries a duplicate of most of that export. Crediting both copies as independent sources would overstate coverage.
 
 ## Git evidence

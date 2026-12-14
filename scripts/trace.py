@@ -9,7 +9,7 @@ import pandas as pd
 
 audit = Path("docs/audit")
 out = Path("outputs/replay-full")
-tables = Path("reports/full/tables")
+tables = Path("report/tables")
 data = next(Path(".").glob("KE_HOACH*.md"))
 design = Path("regime_aware_quant_research_full_report.md")
 src = "src/vnresearch/"
@@ -37,7 +37,7 @@ def group(
 def blocked(key, evidence, limitation, action):
     group(
         key,
-        "docs/audit/REMAINING_LIMITATIONS.md",
+        "docs/LIMITATIONS.md",
         evidence,
         "No validated experiment",
         limitation,
@@ -56,7 +56,7 @@ def add(uid, source, title, key, **fields):
 
 def register():
     qc = "qc/FINAL_QC_REPORT.json"
-    info = "docs/audit/DATA_VERIFICATION_REPORT.md"
+    info = "docs/DATA_LINEAGE.md"
     test = log + "pytest.log"
     cmp = str(tables / "paired.csv")
     verify = log + "full-verification.json"
@@ -66,7 +66,7 @@ def register():
         "repo",
         "scripts/snapshot.py",
         "qc/branch_file_inventory.csv",
-        "docs/audit/BRANCH_INTEGRATION_REPORT.md",
+        "docs/audit/BRANCH_INTEGRATION_VERIFICATION.md",
     )
     group(
         "raw",
@@ -228,31 +228,31 @@ def register():
         "repro",
         "scripts/replay_check.py",
         log + "equality.log",
-        "docs/audit/REPRODUCIBILITY_REPORT.md",
+        "docs/REPRODUCIBILITY.md",
         "Exact comparisons need original local artifacts",
         "Retain archived run",
     )
     group(
-        "decision", "docs/audit/PROTOCOL.md", "docs/audit/RECOVERY.md", "docs/audit/DECISION_LOG.md"
+        "decision", "docs/audit/PROTOCOL.md", "docs/REPRODUCIBILITY.md", "docs/audit/DECISION_LOG.md"
     )
     group("dashboard", "dashboard/app.py", test, log + "dashboard-startup.log")
-    group("slides", src + "manuscript.py", log + "final-render.log", "slides/full/presentation.pdf")
+    group("slides", "slides/main.tex", "scripts/publish.py", "slides/presentation.pdf")
     group(
         "paper",
-        src + "manuscript.py",
-        log + "final-render.log",
-        "reports/full/report.pdf",
+        "report/main.tex",
+        "scripts/publish.py",
+        "report/report.pdf",
         proxy,
         extra,
     )
-    group("fig", src + "figures.py", test, "reports/full/figures")
+    group("fig", src + "figures.py", test, "report/figures")
     group("summary", src + "report.py", test, str(tables / "comparison.csv"), proxy, extra)
     group(
         "interpret",
         src + "comparison.py",
         cmp,
-        "reports/full/report.md",
-        "Only 47 labeled monthly dates. See sections 8 and 14",
+        "report/main.tex",
+        "Only 47 labeled monthly dates",
         "Validate on new dates",
     )
     for key, module, evidence, artifact, limitation in [
@@ -470,13 +470,20 @@ def specifications():
                 design,
                 title,
                 key,
-                artifact="reports/full/report.md",
+                artifact="report/main.tex",
                 verification=groups[key]["artifact"],
             )
-    figures = "market coverage market market market missing coverage coverage states states state_returns state_returns transitions transitions ic ranking shap shap drift nav nav turnover turnover exposure cost"
     items = re.findall(r"^\d+\. (.+)$", text.split("# 58.")[1].split("# 59.")[0], re.MULTILINE)
-    for j, (item, fig) in enumerate(zip(items, figures.split(), strict=True), 1):
-        add(f"Fig{j}", design, item, "fig", artifact=f"reports/full/figures/{fig}.pdf")
+    for j, item in enumerate(items, 1):
+        add(
+            f"Fig{j}",
+            design,
+            item,
+            "fig",
+            artifact="docs/audit/MANUSCRIPT_VERIFICATION.md",
+            status=L,
+            limitation="Original figure plan condensed. See published figure and table mapping.",
+        )
     for (letter, name), key in zip(
         re.findall(r"^## Experiment ([A-H])\n(.+)$", text, re.MULTILINE),
         [
@@ -625,11 +632,11 @@ def specifications():
                 artifact="docs/audit/REQUIREMENTS_TRACEABILITY.csv",
             )
         if uid == "Delivery1":
-            row.update(verification=log + "equality.log", artifact="docs/audit/RECOVERY.md")
+            row.update(verification=log + "equality.log", artifact="docs/audit/DECISION_LOG.md")
         if uid == "Delivery14":
-            row.update(artifact="docs/audit/SCIENTIFIC_VALIDITY_REPORT.md")
+            row.update(artifact="docs/audit/MANUSCRIPT_VERIFICATION.md")
         if uid == "Delivery15":
-            row.update(artifact="README.md", verification="docs/audit/FINAL_PROJECT_AUDIT.md")
+            row.update(artifact="README.md", verification="docs/audit/MANUSCRIPT_VERIFICATION.md")
         if uid in {
             "Step16",
             "Step17",

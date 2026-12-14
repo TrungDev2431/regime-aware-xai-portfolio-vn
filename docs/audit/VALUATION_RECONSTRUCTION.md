@@ -1,5 +1,7 @@
 # Independent valuation reconstruction
 
+This record describes the earlier verification stage. See [final coverage](FUNDAMENTAL_RECOVERY_COVERAGE.md) and [feature use](FUNDAMENTAL_FEATURE_UTILIZATION.md) for the subsequent experiments.
+
 The [ticker-year audit](../../qc/valuation_verification.csv) covers all 87,698 contributor rows. Detailed comparisons are local in data/recovery/v2/daily_valuation_audit.parquet. All records use artificial fiscal availability. On 86,188 rows with inputs, unadjusted close times the contributor share estimate reproduced capitalization. The other 1,510 cannot support that calculation. The [capital audit](SHARES_HISTORY_VERIFICATION.md) gives direct counterexamples to relying on lagged shares.
 
 The independent arithmetic check divides capitalization by positive trailing earnings, equity or trailing sales for PE, PB and PS. Earnings, book value, sales and free cash flow divided by positive capitalization yield the inverse ratios and cash-flow yield. Negative earnings can produce negative yields while PE stays undefined. Corporate EV adds recorded debt and subtracts cash equivalents with the contributor zero-fill convention solely for reconciliation. EV/EBITDA requires positive EBITDA. Comparable nonmissing values agree at 1e−10 tolerance. Counts distinguish undefined inputs from vendor masks. This checks reported arithmetic conditional on supplied trailing values. It cannot independently establish those trailing vintages.

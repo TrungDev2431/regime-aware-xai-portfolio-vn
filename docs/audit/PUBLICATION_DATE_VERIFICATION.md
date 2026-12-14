@@ -1,6 +1,8 @@
 # Publication evidence and availability
 
-[Evidence by document](../../qc/publication_date_evidence.csv) links issuer listings and files to independent content hashes. [Period-level disposition](../../qc/disclosure_recovery_status.csv) covers all 1,781 fiscal keys including the exact issuer, period, requested evidence and attempted sources. See [discovery](FUNDAMENTAL_SOURCE_DISCOVERY.md) for source constraints.
+This record describes the earlier verification stage. See [final coverage](FUNDAMENTAL_RECOVERY_COVERAGE.md) and [feature use](FUNDAMENTAL_FEATURE_UTILIZATION.md) for the subsequent experiments.
+
+[Evidence by document](../../qc/publication_date_evidence.csv) links issuer listings and files to independent content hashes. [Period-level disposition](../../qc/disclosure_recovery_status.csv) covers all 1,781 fiscal keys including the exact issuer, period, requested evidence and attempted sources. See [discovery](FUNDAMENTAL_RECOVERY_COVERAGE.md) for source constraints.
 
 |Field|Interpretation|
 |---|---|

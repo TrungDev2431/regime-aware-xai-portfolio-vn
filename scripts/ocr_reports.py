@@ -1,7 +1,6 @@
 """Run local OCR only on pages without a usable text layer."""
 
 import subprocess, os, sys
-from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from scripts.disclosures import ROOT, CACHE, index
 

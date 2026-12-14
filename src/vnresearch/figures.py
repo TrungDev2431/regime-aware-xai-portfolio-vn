@@ -6,8 +6,6 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator
-from .comparison import NAMES
 
 BLUE = "#29486A"
 TEAL = "#007D77"
@@ -15,7 +13,6 @@ GOLD = "#CC711D"
 RED = "#BB4352"
 GREY = "#778899"
 COLORS = [BLUE, TEAL, GOLD, GREY, RED]
-STATE = [RED, "#969CA8", TEAL]
 plt.rcParams.update(
     {
         "font.family": "DejaVu Sans",
@@ -75,15 +72,6 @@ def heat(ax, x, title, cmap="GnBu", decimals=2):
         )
 
 
-def chart(ax, x, title, legend=True):
-    for col in x:
-        ax.plot(x.index, x[col], label=col)
-    ax.set_title(title)
-    if legend:
-        ax.legend(ncols=min(len(x.columns), 4), fontsize=9)
-    ax.xaxis.set_major_locator(MaxNLocator(6)) if x.index.dtype.kind in "fi" else None
-
-
 def eda(path, m, f):
     m = m.set_index("date")
     fig, ax = plt.subplots(2, 2, figsize=(10, 5.7), layout="constrained")
@@ -135,208 +123,101 @@ def eda(path, m, f):
     save(fig, path / "coverage")
 
 
-def draw(out, path, t):
-    def read(n):
-        return pd.read_csv(t / (n + ".csv"))
+def publication(out, folder, tables):
+    """Figures shared by the article and the slides. All units are display-only."""
+    from matplotlib.dates import DateFormatter, YearLocator
+    from .comparison import NAMES
 
-    def pq(n):
-        return pd.read_parquet(out / (n + ".parquet"))
+    def panel():
+        fig, axes = plt.subplots(2, 1, sharex=True, figsize=(7.1, 3.45), layout="constrained")
+        axes[1].xaxis.set_major_locator(YearLocator())
+        axes[1].xaxis.set_major_formatter(DateFormatter("%Y"))
+        for ax in axes:
+            ax.margins(x=0)
+        return fig, axes
 
-    m = pd.read_parquet("data/processed/market_features.parquet")
-    f = pq("features")
-    eda(path, m, f)
-    z = pq("regimes").query('family=="gmm3"').merge(m[["date", "vnindex"]], on="date", validate="1:1")
-    fig, (a, b) = canvas(vertical=True)
-    for j, label in enumerate(["Low", "Middle", "High"]):
-        g = z[z.state.eq(j)]
-        a.scatter(g.date, g.vnindex, s=6, color=STATE[j], label=label)
-    a.set_title("VNINDEX by GMM trend state  /  points")
-    a.legend(ncols=3, loc="upper left")
-    b.stackplot(z.date, *[z["p" + str(j)] for j in range(3)], colors=STATE)
-    b.set_title("GMM probabilities")
-    b.set_ylim(0, 1)
-    save(fig, path / "states")
-    fig, (a, b) = canvas()
-    tr = read("transitions").query('family=="gmm3"')[["0.0", "1.0", "2.0"]].copy()
-    tr.columns = tr.index = ["Low", "Middle", "High"]
-    heat(a, tr, "Daily transition probability")
-    state = z.groupby("state")[["positive", "corr20"]].mean()
-    state.index = tr.index
-    state.columns = ["Positive fraction", "Correlation"]
-    state.plot.bar(ax=b, rot=0, color=COLORS[:2])
-    b.set_title("Breadth and co-movement")
-    save(fig, path / "transitions")
-    state_stats = read("states").set_index("state")
-    fig, axes = canvas()
-    for ax, column, title in zip(
-        axes,
-        ["daily", "vol"],
-        ["Mean VNINDEX daily return  /  %", "Mean trailing 20-day daily volatility  /  %"],
-    ):
-        bars = ax.bar(
-            [tr.index[int(i)] for i in state_stats.index],
-            state_stats[column] * 100,
-            color=[STATE[int(i)] for i in state_stats.index],
-            width=0.6,
-        )
-        ax.set_title(title)
-        ax.margins(y=0.15)
-        ax.axhline(0, color=BLUE, lw=0.8)
-        ax.bar_label(bars, fmt="%.3f", padding=4)
-    save(fig, path / "state_returns")
-    names = [v for v in ["global", "soft", "momentum"] if v in read("predictive").model.values]
-    ic = read("monthly_ic").set_index("date")
-    ic.index = pd.to_datetime(ic.index)
-    fig, (a, b) = canvas(vertical=True)
-    chart(a, ic[names].rename(columns=NAMES), "Monthly cross-sectional Rank IC")
-    b.bar(ic.index, ic.delta, width=22, color=np.where(ic.delta > 0, TEAL, RED))
-    b.axhline(0, color=BLUE, lw=0.6)
-    b.set_title("Paired difference  /  M2 minus M0")
-    save(fig, path / "ic")
-    fig, (a, b) = canvas()
-    scores = read("comparison")
-    i = np.arange(len(scores))
-    a.errorbar(
-        scores.ic,
-        i,
-        xerr=[scores.ic - scores.low, scores.high - scores.ic],
-        fmt="o",
-        color=TEAL,
-        capsize=4,
+    states = pd.read_parquet(out / "regimes.parquet").query("family == 'gmm3'").set_index("date")
+    fig, (a, b) = panel()
+    a.plot(states.index, 100 * states.trend, lw=1.1)
+    a.axhline(0, lw=0.65, color=GREY)
+    a.set_ylabel("20-day return (%)")
+    b.stackplot(
+        states.index,
+        states.p0,
+        states.p1,
+        states.p2,
+        colors=[GOLD, "#bccbd6", BLUE],
+        labels=["Low", "Middle", "High"],
     )
-    a.axvline(0, ls="--", color=GREY)
-    a.set_yticks(i, scores.model)
-    a.set_title("Rank IC with 95% block intervals")
-    b.barh(scores.model, scores.precision5 * 100, color=BLUE)
-    b.set_title("Top-five precision  /  %")
-    save(fig, path / "ranking")
-    imp = read("attribution_all").query('model=="soft"').nlargest(8, "abs")
-    fig, (a, b) = canvas()
-    imp.set_index("feature")[["abs", "centered"]].rename(
-        columns={"abs": "Absolute", "centered": "Within date"}
-    ).mul(100).iloc[::-1].plot.barh(ax=a, color=COLORS[:2])
-    a.set_title("M2 mean |SHAP|  /  percentage points")
-    a.set_ylabel("")
-    q = (
-        read("attribution_state")
-        .query('model=="soft"')
-        .pivot(index="feature", columns="state", values="centered")
-        .loc[imp.feature]
-        * 100
-    )
-    q.columns = ["Low", "Middle", "High"]
-    heat(b, q, "Within-date importance by state")
-    save(fig, path / "shap")
-    fig, (a, b) = canvas()
-    local = read("local").query('model=="soft"').sort_values("date")
-    g = local[local.date.eq(local.date.min())].nlargest(8, "abs").iloc[::-1]
-    a.barh(g.feature, g.shap * 100, color=np.where(g.shap > 0, TEAL, RED))
-    a.set_title(f"{g.ticker.iloc[0]}  /  {g.date.iloc[0]}")
-    a.set_xlabel("Contribution to score  /  percentage points")
-    stability = (
-        read("importance_year")
-        .query('model=="soft"')
-        .pivot(index="feature", columns="year", values="psi")
-        .dropna()
-    )
-    heat(b, stability.loc[stability.max(axis=1).nlargest(7).index], "Distribution drift  /  PSI")
-    save(fig, path / "drift")
-    daily = pq("portfolio_returns")
-    d = daily[daily.bps.eq(20) & daily.strategy.isin(names + ["universe"])]
+    b.set(ylim=(0, 1), ylabel="Probability")
+    a.legend(*b.get_legend_handles_labels(), ncol=3, loc="lower right", fontsize=9)
+    save(fig, folder / "states")
 
-    def lines(ax, col, title, mult=1):
-        q = d.pivot(index="date", columns="strategy", values=col)[names + ["universe"]].rename(
-            columns=NAMES
-        )
-        chart(ax, q * mult, title)
+    pairs = pd.read_csv(tables / "paired.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.4), layout="constrained", sharey=True)
+    for ax, block, title in zip(axes, [3, 63], ["(a) Mean rank IC", "(b) Net Sharpe ratio"]):
+        p = pairs[pairs.block.eq(block)].iloc[::-1]
+        ax.axvline(0, color=GREY, lw=0.9, ls="--")
+        for i, r in enumerate(p.itertuples()):
+            ax.errorbar(
+                r.delta,
+                i,
+                xerr=[[r.delta - r.low], [r.high - r.delta]],
+                fmt="o",
+                ms=5,
+                capsize=3,
+                color=GOLD if r.left == "soft" and r.right == "global" else BLUE,
+            )
+        ax.set_yticks(range(len(p)), [f"{NAMES[a]} − {NAMES[b]}" for a, b in zip(p.left, p.right)])
+        ax.set_title(title, fontsize=10)
+        ax.set_ylim(-0.55, len(p) - 0.45)
+    save(fig, folder / "intervals")
 
-    fig, (a, b) = canvas(vertical=True)
-    lines(a, "nav", "Net NAV  /  initial capital = 1")
-    lines(b, "drawdown", "Drawdown  /  %", 100)
-    save(fig, path / "nav")
-    fig, (a, b) = canvas(vertical=True)
-    lines(a, "rolling_sharpe", "Trailing 63-session Sharpe")
-    q = (
-        d.pivot(index="date", columns="strategy", values="turnover")[names]
-        .resample("ME")
-        .sum()
-        .rename(columns=NAMES)
-    )
-    chart(b, q, "Monthly traded notional  /  pre-trade NAV")
-    save(fig, path / "turnover")
-    fig, (a, b) = canvas()
-    ann = read("calendar_returns").set_index("year")[names].rename(columns=NAMES)
-    (ann * 100).plot.bar(ax=a, rot=0, color=COLORS[: len(names)])
-    a.set_xlabel("")
-    a.set_title("Net calendar returns  /  %")
-    costs = (
-        read("performance")
-        .pivot(index="bps", columns="strategy", values="cagr")[names]
-        .rename(columns=NAMES)
-    )
-    chart(b, costs * 100, "Annualized growth  /  %")
-    b.set_xlabel("Cost per traded notional  /  bp")
-    save(fig, path / "cost")
-    fig, (a, b) = canvas()
-    per = read("performance").query("bps==20").set_index("strategy").sharpe
-    suffixes = [
-        "",
-        "_10",
-        "_20pct",
-        "_weekly",
-        "_inverse",
-        "_minvar",
-        "_exposure",
-        "_rolling",
-        "_h5",
-        "_depth2",
-        "_depth4",
-        "_seed7",
-    ]
-    variants = [s for s in suffixes if "soft" + s in per]
-    y = np.arange(len(variants))
-    for name in ("global", "soft"):
-        a.scatter([per[name + s] for s in variants], y, label=NAMES[name], s=38)
-    a.set_yticks(y, [s.lstrip("_") or "Primary" for s in variants])
-    a.invert_yaxis()
-    a.legend(loc="lower right")
-    a.set_title("Net Sharpe by design")
-    keys = [
-        k
-        for k in [
-            "price",
-            "liquid",
-            "risk",
-            "global",
-            "hard",
-            "soft",
-            "separate",
-            "kmeans3",
-            "hmm3",
-            "gmm2",
-            "gmm4",
-            "flow",
-            "external",
-        ]
-        if k in per
-    ]
-    scores = read("predictive").set_index("model").ic.loc[keys]
-    b.barh(keys, scores, color=TEAL)
-    b.set_title("Ablations  /  mean Rank IC")
-    save(fig, path / "robustness")
-    fig, (a, b) = canvas()
-    g = daily[daily.strategy.isin(["soft", "global"]) & daily.bps.isin([0, 20])]
-    gross = g.pivot(index="date", columns=["strategy", "bps"], values="nav")
-    gross.columns = [f"{NAMES[n]} {k} bp" for n, k in gross.columns]
-    chart(a, gross, "Gross and net NAV")
-    h = pq("holdings").query('strategy=="soft" and bps==20')
-    sectors = h.pivot_table(
-        index="date", columns="sector", values="weight", aggfunc="sum", fill_value=0
-    )
-    top = sectors.mean().nlargest(4).index
-    sectors = sectors[top].assign(Other=sectors.drop(columns=top).sum(axis=1))
-    b.stackplot(sectors.index, *sectors.T.values, labels=sectors.columns, colors=COLORS)
-    b.set_title("M2 sector weights  /  static mapping")
-    b.set_ylim(0, 1)
-    b.legend(fontsize=8, ncols=2, loc="upper center", bbox_to_anchor=(0.5, -0.09))
-    save(fig, path / "exposure")
+    paths = pd.read_parquet(out / "portfolio_returns.parquet").query("bps == 20").set_index("date")
+    costs = pd.read_csv(tables / "performance.csv")
+    fig, (a, b) = panel()
+    cost_fig, c = plt.subplots(figsize=(6.8, 2.45), layout="constrained")
+    for name, color, style in [("global", GREY, "--"), ("soft", BLUE, "-"), ("momentum", GOLD, "-.")]:
+        v = paths[paths.strategy.eq(name)]
+        z = costs[costs.strategy.eq(name)].sort_values("bps")
+        a.plot(v.index, v.nav, label=NAMES[name], color=color, ls=style, lw=1.2)
+        b.plot(v.index, 100 * v.drawdown, color=color, ls=style, lw=1.2)
+        c.plot(z.bps, z.sharpe, label=NAMES[name], color=color, ls=style, marker="o", ms=4)
+    a.set_ylabel("Wealth (initial 1)")
+    b.set_ylabel("Drawdown (%)")
+    a.legend(ncol=3, fontsize=9, loc="lower center", bbox_to_anchor=(0.5, 1))
+    c.set(xlabel="Cost per purchase or sale (basis points)", ylabel="Net Sharpe ratio", xticks=z.bps)
+    c.legend(ncol=3, fontsize=9, loc="lower left")
+    c.set_ylim(0, 0.95)
+    save(fig, folder / "wealth")
+    save(cost_fig, folder / "costs")
+
+    x = pd.read_csv(tables / "attribution_state.csv").query("model == 'soft'")
+    names = {
+        "amihud": "Illiquidity",
+        "dd60": "60-day drawdown",
+        "idio": "Residual risk",
+        "corr": "Correlation",
+        "gmm3_p0": "Low-state probability",
+        "beta": "Beta",
+    }
+    fig, axes = plt.subplots(1, 2, sharey=True, figsize=(7.1, 2.6), layout="constrained")
+    for ax, col, title in zip(axes, ["abs", "centered"], ["(a) Original", "(b) Within date"]):
+        for k, (label, color, marker) in enumerate(
+            zip(["Low", "Middle", "High"], [GOLD, TEAL, BLUE], ["o", "^", "s"])
+        ):
+            vals = x[x.state.eq(k)].set_index("feature").loc[list(names), col]
+            ax.scatter(
+                vals * 100,
+                np.arange(len(names)) + (k - 1) * 0.19,
+                label=label,
+                color=color,
+                marker=marker,
+                s=21,
+            )
+        ax.set_yticks(range(len(names)), names.values())
+        ax.set_title(title, fontsize=10)
+        ax.set_xlim(left=0)
+        ax.set_xlabel("Mean magnitude (pp)")
+    axes[0].legend(loc="lower right", fontsize=8)
+    save(fig, folder / "shap")

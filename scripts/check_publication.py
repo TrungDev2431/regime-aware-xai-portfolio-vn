@@ -10,7 +10,7 @@ import pandas as pd
 
 
 def verify(out):
-    root = Path("reports/full")
+    root = Path("report")
     record = json.loads((root / "publication.json").read_text())
     run = json.loads((out / "run.json").read_text())
     assert (
@@ -97,8 +97,112 @@ def verify(out):
         pd.testing.assert_frame_equal(stable(ref), stable(out), check_exact=True)
         print(name, "EXACT excluding runtimes")
 
+    # Verify the denominators independently of the displayed rows.
+    panel = pd.read_parquet("data/processed/stock_daily_core_clean.parquet")
+    members = panel[panel.index_member]
+    assert (len(panel), panel.date.nunique(), panel.ticker.nunique()) == (87400, 1748, 50)
+    assert (len(members), members.tradable.sum(), members.invalid_range.sum()) == (52440, 52430, 92)
+    assert (panel.eligible.sum(), panel[panel.eligible].ticker.nunique()) == (50076, 48)
+    design = load("design").merge(load("targets20"), on=["date", "ticker"], validate="1:1")
+    for year, n in zip(range(2021, 2025), [14326, 21504, 28974, 36444]):
+        training = design[design.label_end_date.lt(f"{year}-01-01") & design.target_return.notna()]
+        assert len(training) == n
+    assert training.ticker.nunique() == 47
+    signals = scores[scores.monthly & scores.model.eq("soft")]
+    assert (
+        len(signals),
+        signals.ticker.nunique(),
+        signals.date.nunique(),
+        signals.target_return.count(),
+    ) == (1431, 38, 48, 1401)
+    assert nav.index.min() == pd.Timestamp("2021-02-01") and nav.index.max() == pd.Timestamp(
+        "2024-12-31"
+    )
+    for name, label in zip(names, published.index, strict=True):
+        z = monthly[monthly.model.eq(name)]
+        realized = z.groupby("date").target_return
+        hit = realized.rank(ascending=False).le(np.ceil(0.3 * realized.transform("size")))
+        check(hit[z["rank"].le(5)].mean(), published.loc[label, "precision5"])
+        check(nav[name].iloc[-1], published.loc[label, "terminal"])
+        check(net[name].std() * np.sqrt(252), published.loc[label, "vol"])
+    # Check every strategy in the appendix and cost chart, including fee-free indices.
+    daily = load("portfolio_returns")
+    for r in table("performance").itertuples():
+        v = daily[daily.strategy.eq(r.strategy) & daily.bps.eq(r.bps)]
+        ret = v.nav / v.nav.shift(fill_value=1) - 1
+        check(
+            [
+                ret.mean() * np.sqrt(252) / ret.std(),
+                v.turnover.mean() * 252,
+                (v.nav / v.nav.cummax().clip(lower=1) - 1).min(),
+            ],
+            [r.sharpe, r.annual_turnover, r.drawdown],
+        )
+    state = load("regimes").query("family=='gmm3'").sort_values("date")
+    assert np.array_equal(state[["p0", "p1", "p2"]].to_numpy().argmax(axis=1), state.state)
+    prob = pd.crosstab(state.state, state.state.shift(-1), normalize="index")
+    check(prob, table("transitions").query("family=='gmm3'")[["0.0", "1.0", "2.0"]])
+    for r in table("states").itertuples():
+        d = state[state.state.eq(r.state)]
+        assert len(d) == r.days
+        check(
+            d[["market_ret", "mvol20", "drawdown", "positive", "corr20", "dispersion"]].mean(),
+            [r.daily, r.vol, r.dd, r.breadth, r.corr, r.disp],
+        )
+        check(d.liquidity.mean() / 1e9, r.value / 1e9)  # Table 2 uses billions of VND.
+    attr = load("shap")
+    centered = attr.shap - attr.groupby(["model", "date", "feature"]).shap.transform("mean")
+    for dim in ["all", "state", "year"]:
+        keys = ["model", "feature"] + ([] if dim == "all" else [dim])
+        x = (
+            attr.assign(centered=centered.abs(), raw=attr.shap.abs())
+            .groupby(keys)[["raw", "centered"]]
+            .mean()
+        )
+        expected = table("attribution_" + dim).set_index(keys).sort_index()
+        pd.testing.assert_index_equal(x.index, expected.index, exact=False)
+        np.testing.assert_allclose(x, expected[["abs", "centered"]], rtol=1e-6, atol=1e-9)
+    print(
+        "PASS denominators, training folds, selection, risk, turnover, regime and attribution exhibits"
+    )
+
+
+def extensions():
+    final = Path("docs/audit/final")
+    for name, count in [("MODEL_FEATURE_USAGE", 91), ("PORTFOLIO_EXPERIMENT_USAGE", 274)]:
+        register = pd.read_csv(final / (name + "_MATRIX.csv"))
+        assert len(register) == count and register.iloc[:, 0].is_unique
+    periods = pd.read_csv("qc/final_period_status.csv").query("roster")
+    assert (
+        len(periods) == 1650
+        and periods.matched_pdf.sum() == 284
+        and periods.dated_candidate.sum() == 179
+    )
+    assert (periods.matched_pdf & periods.dated_candidate).sum() == 174
+    assert periods[periods.balance].groupby("ticker").size().to_dict() == dict(
+        FPT=19, HPG=27, KDC=3, PNJ=11, REE=26
+    )
+    values = pd.read_csv("qc/valuation_points.csv")
+    assert len(values) == 4 and not values.strict.any()
+    for version, n in [("original", 0), ("expanded", 54)]:
+        usage = pd.read_csv(final / f"{version}_usage.csv")
+        assert usage.query("family=='soft' and control=='F1'").splits.sum() == n
+    expanded = pd.read_parquet("outputs/field-expanded/design.parquet")
+    subset = expanded[expanded.monthly & expanded.date.dt.year.ge(2021)]
+    assert len(subset) == 1431 and subset.pooled_log_assets.count() == 112
+    control = (
+        pd.read_csv(final / "expanded_controls.csv").query("family=='soft'").set_index("control")
+    )
+    diff = control.loc["F1", "sharpe"] - control.loc["F4", "sharpe"]
+    assert round(diff, 4) == 0.0022 and control.loc["F4", "replaced_positions"] == 44
+    print("PASS experiment counts, disclosure scope, feature splits and missingness comparison")
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("run", type=Path, nargs="?", default=Path("outputs/replay-full"))
-    verify(parser.parse_args().run)
+    parser.add_argument("--extensions", action="store_true")
+    args = parser.parse_args()
+    verify(args.run)
+    if args.extensions:
+        extensions()

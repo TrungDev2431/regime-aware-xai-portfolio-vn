@@ -8,7 +8,8 @@ import pandas as pd
 from scripts import vintages as v
 from scripts.field_sources import STORE, activate, candidates, d, members
 from scripts.financial_panel import BAL, build
-from scripts.vintages import KEY, PROC, QC, norm
+from scripts.vintages import PROC, QC, norm
+from src.vnresearch.audit import KEY
 
 K = ["ticker", "fiscal_period"]
 FLOW = {10: "net_revenue", 60: "net_income", 20: "cfo", 21: "capex"}

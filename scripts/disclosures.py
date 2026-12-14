@@ -2,7 +2,7 @@
 
 from pathlib import Path
 from datetime import datetime, timezone
-import hashlib, json, time, re, sys, html, subprocess
+import hashlib, json, time, re, sys, html
 from urllib.parse import urlparse
 import requests
 import pandas as pd

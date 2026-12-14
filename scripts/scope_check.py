@@ -8,7 +8,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 from xgboost import DMatrix
 
-from scripts.check_extended import bootstrap
+from scripts.check_extended import bootstrap, verify_code
 from scripts.sensitivity import BASE, DOC, EXT, FIN, KEY, LAGS, MACRO, OUT, STOCK, Q, sha
 from src.vnresearch.data import check_gate
 from src.vnresearch.verify import verify
@@ -28,7 +28,8 @@ def check():
         and r["extension"] == sha(EXT / "manifest.json")
         and sha(Q) == r["fiscal"]
     )
-    assert all(sha(k) == v for k, v in {**r["artifacts"], **r["code"]}.items())
+    verify_code(r["code"])
+    assert all(sha(k) == v for k, v in r["artifacts"].items())
     assert verify(OUT)["status"] == "PASS"
     q = pd.read_parquet(Q)
     a = pd.read_parquet(OUT / "design.parquet")

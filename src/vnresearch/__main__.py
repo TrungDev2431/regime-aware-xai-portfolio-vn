@@ -95,6 +95,15 @@ def run(task, cfg, out, refit=False):
         and not cache_ok(out, key, cfg, meta["packages"])
     ):
         raise ValueError("Stale fit. Use a new --output or --refit.")
+    # Archived runs can share identical files. Detach before any writer opens them.
+    for path in out.iterdir():
+        if path.is_file() and path.stat().st_nlink > 1:
+            from tempfile import NamedTemporaryFile
+            import shutil
+
+            with NamedTemporaryFile(dir=out, delete=False) as copy, path.open("rb") as original:
+                shutil.copyfileobj(original, copy)
+            Path(copy.name).replace(path)
     dump(out / "run.json", meta)
     with warnings.catch_warnings(record=True) as log:
         try:
@@ -199,7 +208,10 @@ def main():
             if data.GATE.exists() and data.PANEL.exists():
                 raise
             data.freeze()
-    name = args.output or (("replay-" if args.config == "full" else "clean-") + args.config)
+    name = (
+        args.output
+        or {"core": "final-core", "smoke": "clean-smoke", "full": "replay-full"}[args.config]
+    )
     if not name.replace("-", "").replace("_", "").isalnum() or name == "full":
         p.error("Choose a new output name. The original full run is archived.")
     run(args.task, cfg, Path("outputs") / name, args.refit)

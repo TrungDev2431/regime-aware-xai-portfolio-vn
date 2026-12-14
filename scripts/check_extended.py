@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import json
+import subprocess
 import hashlib
 import pandas as pd
 import numpy as np
@@ -10,9 +11,26 @@ ROOT = Path("outputs/extended-v11")
 DOC = Path("docs/audit")
 
 
+def verify_code(code):
+    """Check archived publishing sources at their original commit after consolidation."""
+    checkpoint = "101cba6aac3c7e04f0ef97c5ab828fd360e953d4"
+    publishing = {
+        f"src/vnresearch/{name}.py" for name in ["__main__", "report", "figures", "manuscript"]
+    }
+    for name, expected in code.items():
+        path = Path(name)
+        if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == expected:
+            continue
+        if name not in publishing:
+            raise ValueError(f"Experiment code mismatch: {name}")
+        original = subprocess.check_output(["git", "show", f"{checkpoint}:{name}"])
+        if hashlib.sha256(original).hexdigest() != expected:
+            raise ValueError(f"Historical source mismatch: {name}")
+
+
 def verify_features():
     meta = json.loads((ROOT / "manifest.json").read_text())
-    assert all(hashlib.sha256(Path(f).read_bytes()).hexdigest() == h for f, h in meta["code"].items())
+    verify_code(meta["code"])
     x = pd.read_parquet(ROOT / "panel.parquet").drop_duplicates("date").set_index("date")
     for series, file, col, lag in [
         ("vxx", "03_index_global/vxx", "close", 1),

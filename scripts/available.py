@@ -1,6 +1,6 @@
 """Available Alpha universe, fixed historical market controls, no membership gate."""
 
-from src.vnresearch.utilization import BASE, P, STOCK, STATE, PRICE, LIQ, RISK
+from src.vnresearch.utilization import BASE, P, STOCK as STOCK, PRICE, LIQ, RISK
 from src.vnresearch import data, models, features, portfolio, evaluation, verify
 from src.vnresearch.audit import ALPHA, TRUNG, PROC, KEY, sha, dump
 from pathlib import Path

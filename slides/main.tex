@@ -1,0 +1,126 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+% Omit path-dependent file identifiers and embedded PDF metadata.
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,microtype}
+\definecolor{ink}{HTML}{193952}
+\definecolor{accent}{HTML}{00766F}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hspace{.055\paperwidth}\color{accent}\scriptsize VN30 historical study\hfill 2021--2024 evaluation\qquad\insertframenumber\hspace{.055\paperwidth}\vspace{3mm}}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\newcommand{\chart}[2]{\begin{center}\includegraphics[width=#1\linewidth]{../report/figures/#2.pdf}\end{center}}
+\newcommand{\topic}[1]{\par\medskip{\color{accent}\bfseries #1}\par\smallskip}
+\begin{document}
+\begin{frame}[plain]
+{\color{accent} DATA MINING AND ANALYSIS \quad / \quad VIETNAM}\par\bigskip
+{\LARGE\bfseries Regime-Aware Explainable Machine Learning for Stock Selection and Portfolio Construction in the Vietnamese Stock Market\par}
+\bigskip
+Can a description of the market improve the ranking of individual stocks?\par
+\bigskip\small Historical VN30 membership, 2018--2024\par
+\medskip [Authors and institution to be confirmed]
+\end{frame}
+\begin{frame}{What information does the learner receive?}
+\begin{columns}[T]
+\column{.48\textwidth}
+\topic{Stock inputs}
+Each stock has 27 measures of price, risk, liquidity and technical conditions.
+\topic{Market inputs}
+Ten daily indicators describe trend, volatility, breadth and co-movement. A Gaussian mixture maps them into three probabilities.
+\column{.48\textwidth}
+\topic{Four matched specifications}
+\begin{tabular}{@{}ll@{}}\toprule
+M0 & Stocks only\\
+M1 & Stocks and market indicators\\
+M2 & Stocks and probabilities\\
+M3 & All three sets\\\bottomrule
+\end{tabular}
+\topic{Two comparisons}
+M2 minus M0 adds market context. M3 minus M1 tests its incremental representation.
+\end{columns}
+\end{frame}
+\begin{frame}{Each forecast uses only prior fitted parameters}
+\topic{2018 \quad Price history and initial market estimates}
+Dated rosters contain 50 distinct names over seven years. Eligibility requires current membership, continuous trading and a price screen.
+\topic{2019--2020 \quad First supervised training sample}
+Refit the market model annually. Remove labels ending on or after each training cutoff. Fix tree depth at three and use 60 boosting rounds.
+\topic{2021--2024 \quad Four annual test folds}
+Rank the next 20-session return each month. Buy five equal positions at the following close. Charge 20 basis points on each purchase or sale.
+\medskip\par\small 48 month ends $\cdot$ 47 labeled dates $\cdot$ 1,401 labeled stock observations $\cdot$ 978 portfolio sessions
+\end{frame}
+\begin{frame}{Regimes differ in both trend and co-movement}
+\begin{columns}
+\column{.68\textwidth}\chart{1}{states}
+\column{.30\textwidth}
+\topic{Low trend}
+530 sessions with mean pairwise correlation of 0.48.
+\topic{High trend}
+751 sessions with correlation of 0.26.
+\medskip\par\small Labels follow training trend and can change across annual fits.
+\end{columns}
+\end{frame}
+\begin{frame}{The paired estimates leave substantial uncertainty}
+\chart{.83}{intervals}
+\small M2 raises mean rank IC by 0.0341. The paired 95\% interval spans $-0.0111$ to $0.0783$. With raw market inputs already available, the estimated gain is 0.0022.\par
+\medskip\footnotesize Paired circular blocks of three months for IC and 63 trading days for Sharpe, 2,000 draws.
+\end{frame}
+\begin{frame}{Better average ranks need not improve top-five selection}
+\begin{center}\small
+\input{../report/tables/scores.tex}
+\end{center}
+\footnotesize IC is mean rank correlation. P@5 measures top-five hits in the realized upper 30\%. Growth, volatility and drawdown are percentages. Turnover counts both sides in multiples per year.
+\topic{\normalsize Where the strategies differ}
+\normalsize M3 leads the four tree specifications in IC. Momentum selects more winners and replaces fewer positions.
+\end{frame}
+\begin{frame}{Momentum finishes ahead after costs}
+\begin{columns}
+\column{.7\textwidth}\chart{1}{wealth}
+\column{.28\textwidth}
+\topic{Terminal wealth}
+Momentum \hfill 1.893\par M2 \hfill 1.403\par M0 \hfill 1.314
+\topic{Stress exposure}
+M2 still loses 43.7\% from its peak. Omitting 2022 reverses its Sharpe advantage over M0.
+\end{columns}
+\end{frame}
+\begin{frame}{Which contributions vary across stocks?}
+\chart{.79}{shap}
+\small The low-state probability shifts many scores together. Subtracting the within-date mean reveals a larger relative role for illiquidity. These attributions describe fitted forecasts. They cannot establish causality.
+\end{frame}
+\begin{frame}{Trading more often erodes the result}
+\chart{.75}{costs}
+\small M2 earns a Sharpe ratio of 0.573 at zero cost and 0.295 at 50 bp. At 20 bp, weekly trading raises annual turnover from 14.71 to 37.81 times wealth and reduces Sharpe from 0.462 to 0.146.
+\end{frame}
+\begin{frame}{Do the trees actually use financial values?}
+\begin{columns}[T]
+\column{.46\textwidth}
+\topic{FPT alone}
+Across 240 M2 trees, neither financial input appears in a split. Two constant columns reproduce all 6,882 scores.
+\topic{Four issuers}
+The model now makes 54 financial splits. Only 112 of 1,431 monthly scores have observed balances.
+\column{.5\textwidth}
+\topic{M2 with matched controls}
+\begin{tabular}{@{}lrr@{}}\toprule
+Addition & IC & Sharpe\\\midrule
+Balance values & 0.0678 & 0.614\\
+Constants & 0.0579 & 0.485\\
+Shuffled pairs & 0.0527 & 0.546\\
+Missing flags & 0.0493 & 0.612\\\bottomrule
+\end{tabular}
+\medskip\par Values minus flags yield a Sharpe difference of 0.0022 with a 95\% interval of $[-0.2395,0.2051]$.
+\end{columns}
+\end{frame}
+\begin{frame}{What can this sample establish?}
+\topic{Market context}
+Probabilities improve the ranking point estimate against stocks alone. Little incremental gain remains after adding the underlying market indicators.
+\topic{Limits of the evidence}
+The alternative 49-name universe consists entirely of historical constituents. At the lower liquidity floor M2 trails M0 on net Sharpe. Four isolated valuation dates cannot support a daily valuation strategy.
+\topic{Next test}
+Preserve the comparisons on new dates with historical listing records, versioned disclosures and independently checked execution costs.
+\medskip\par\footnotesize Historical simulations using adjusted-price proxies. No live signals or investment recommendations.
+\end{frame}
+\end{document}

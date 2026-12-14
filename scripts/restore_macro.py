@@ -2,12 +2,12 @@
 
 import pandas as pd
 import numpy as np
-from scripts.available import ALPHA, PROC, QC, data, Path, sha
+from scripts.available import ALPHA, PROC, QC, data, sha
 from scripts.disclosures import ROOT
 
 
-def run():
-    out = ROOT / "macro"
+def run(root=ROOT, qc=QC):
+    out = root / "macro"
     out.mkdir(exist_ok=True)
     ref = pd.read_csv("data/snapshots/hien/qc/macro_external_qc.csv")
     ext = pd.read_parquet(PROC / "market_features.parquet")[
@@ -80,7 +80,7 @@ def run():
             sha(path),
             "reconstructed" if r.folder == "external" else "partial observed fields",
         ]
-    ref.rename(columns={"status": "historical_status"}).to_csv(QC / "macro_recovery.csv", index=False)
+    ref.rename(columns={"status": "historical_status"}).to_csv(qc / "macro_recovery.csv", index=False)
 
 
 if __name__ == "__main__":

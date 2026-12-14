@@ -1,0 +1,91 @@
+# Reproduction from the study root
+
+Use the [installation commands](../README.md) and the exact Python 3.12 lock. Start a new process for each command. Before importing numerical libraries set
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1
+```
+
+A 16-thread diagnostic added six minimum-variance ledger rows despite return differences below 6 × 10⁻¹¹. One thread reproduced 27,666 rows exactly. The Python lock includes the previous environment for manifest compatibility. The CLI compares pip freeze with that record. System dependencies include Git, Poppler, Tesseract with Vietnamese and English trained data, and the TeX tools listed in the README.
+
+## Existing verified workspace
+
+```bash
+python scripts/check_freeze.py
+python scripts/check_documents.py
+python scripts/replay_check.py
+python scripts/check_publication.py --extensions
+python -m scripts.field_replay
+python -m scripts.replay_scope
+python -m pytest -p no:cacheprovider -q tests data/snapshots/Trung/tests
+```
+
+The first command rebuilds on temporary copies. The second checks both document stores. The replay comparator checks 24 decoded products per run, projecting Core onto common columns. It ignores elapsed time and the original separate-state validation-loss diagnostic mistakenly calculated with the global fallback. Stock scores and ledgers are compared exactly. The original interrupted archive had incomplete downstream manifest coverage. For an independent full refit use the README review command. Use only trusted local model files.
+
+## Fresh private reproduction
+
+Work in an isolated checkout. Restore the pinned Git objects in config/sources.json, all 104 authorized files in quant_research_data including _transition_fixes.csv, and 367 cached responses under data/raw_external/cafef. Restore data/recovery/v2 and data/recovery/field with the original objects, request indexes and OCR text. Preserve the initial checksums. Live downloads can change versions. The original outputs/full is optional except for historical replay comparison. Fit destinations must be new.
+
+```bash
+python scripts/snapshot.py
+python scripts/check_freeze.py
+python -m src.vnresearch audit-data
+python -m src.vnresearch freeze-data
+echo 'f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16  qc/DATA_v1.0.json' | sha256sum -c -
+python -m src.vnresearch run-robustness --config smoke --output clean-smoke --refit
+python -m src.vnresearch run-robustness --config core --output final-core --refit
+python -m src.vnresearch run-robustness --config full --output replay-full --refit
+python scripts/publish.py --refresh
+python scripts/check_publication.py
+python scripts/trace.py
+```
+
+## Extensions in dependency order
+
+These commands write audit tables. Retain accepted versions separately before replay. The first group reconstructs the expanded feature set, assumed delays, filtered HMM stress and corresponding matrices.
+
+```bash
+python -m src.vnresearch.utilization extended-v11
+python -m scripts.usage_check
+python -m scripts.dataset_usage
+python scripts/check_extended.py
+python -m scripts.sensitivity
+python scripts/recovery.py
+python -m scripts.scope_check
+python -m scripts.trace_scope
+```
+
+With historical caches restored, reconstruct the original version decisions, roster union and disclosure fits. The content digests and original response metadata are necessary for the same versions. Optical extraction can vary by system. Where text is absent, the archived extraction commands are `python -m scripts.ocr_reports 1 12`, `python -m scripts.field_ocr columns` and `python -m scripts.field_ocr vendor`. Recheck pages if OCR changes.
+
+```bash
+python scripts/check_documents.py
+python -m scripts.vintages
+python -m scripts.financial_panel
+python -m scripts.bank_review
+python -m scripts.trailing_audit
+python -m scripts.restore_macro
+python -m scripts.available
+python -m scripts.recovered_models
+python -m scripts.placebo
+python -m scripts.check_recovery
+python -m scripts.trace_recovery
+python -m scripts.actual_inventory
+python -m scripts.extra_catalog scan
+python -m scripts.field_values
+python -m scripts.extra_catalog closeout
+python -m scripts.remaining_inputs
+python -m scripts.adversarial
+python -m scripts.pooled_controls
+python -m scripts.field_checks
+python -m scripts.field_coverage
+python -m scripts.field_matrices
+python scripts/publish.py --refresh
+python scripts/check_publication.py
+```
+
+The initial discovery scripts supplement, disclosures, field_sources and extra_catalog also have network modes. They are unnecessary for a cache replay. Original inventory counts describe the acquisition workspace. Later file counts depend on the retained outputs.
+
+## Publishing
+
+Run `python scripts/publish.py` for an offline build from public exhibits. The refresh flag first verifies replay-full and regenerates the numerical tables and five PDF/PNG pairs. Each TeX root is built by latexmk with pdfLaTeX, BibTeX where applicable, a temporary output directory and fixed source epoch. Inspect both PDFs before accepting a changed build. The publication JSON covers the products and dashboard inputs. The final artifact CSV records this accepted snapshot. Differences in TeX packages and fonts may change bytes on other hosts.

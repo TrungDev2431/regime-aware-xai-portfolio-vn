@@ -1,14 +1,13 @@
-"""Generate versioned report inputs, manuscript and talk from verified artifacts."""
+"""Compute publication tables from verified artifacts."""
 
 from pathlib import Path
 import json
 import shutil
-import subprocess
 import numpy as np
 import pandas as pd
-from .audit import sha, dump, require, PROC, QC
+from .audit import require, PROC, QC
 from .comparison import comparisons, NAMES
-from .figures import draw, eda as market_plots
+from .figures import eda as market_plots
 
 
 def eda(out, m, f):
@@ -18,8 +17,7 @@ def eda(out, m, f):
 
 
 def prepare(out, cfg):
-    mode = "full" if cfg["full"] else "core" if len(cfg["years"]) > 1 else "smoke"
-    folder = Path("reports") / mode
+    folder = Path("report") if cfg["full"] else out / "diagnostics"
     t = folder / "tables"
     t.mkdir(exist_ok=True, parents=True)
     for name in [
@@ -85,60 +83,10 @@ def prepare(out, cfg):
     return folder, t, table, pairs
 
 
-def compile_pdf(folder, stem, slides=False):
-    args = [
-        "pandoc",
-        stem + ".md",
-        "--pdf-engine=xelatex",
-        "-V",
-        "mainfont=Lato",
-        "-V",
-        "sansfont=Lato",
-        "-V",
-        "colorlinks=true",
-        "-o",
-        stem + ".pdf",
-    ]
-    if slides:
-        args += ["-t", "beamer", "--slide-level=2", "-V", "aspectratio=169", "-V", "fontsize=10pt"]
-    else:
-        args += [
-            "-V",
-            "geometry:margin=21mm",
-            "-V",
-            "papersize=a4",
-            "-V",
-            "fontsize=11pt",
-            "-V",
-            "linestretch=1.08",
-        ]
-    subprocess.run(args, cwd=folder, check=True)
-
-
 def report(out, cfg):
-    folder, t, table, pairs = prepare(out, cfg)
-    draw(out, folder / "figures", t)
+    folder, tables, _, _ = prepare(out, cfg)
     if cfg["full"]:
-        from .manuscript import publish
+        from .figures import publication
 
-        publish(folder, t, table, pairs, out)
-        compile_pdf(folder, "report")
-        compile_pdf(Path("slides/full"), "presentation", True)
-    else:
-        (folder / "summary.md").write_text(
-            "# Historical validation subset\n\n"
-            + table[["ic", "sharpe", "cagr", "drawdown"]].to_markdown(floatfmt=".4f")
-            + "\n"
-        )
-    products = [p for p in folder.rglob("*") if p.is_file() and p.name != "publication.json"]
-    if cfg["full"]:
-        products += list(Path("slides/full").glob("presentation.*"))
-    dump(
-        folder / "publication.json",
-        dict(
-            source=str(out),
-            data=sha(QC / "DATA_v1.0.json"),
-            verification=sha(out / "verification.json"),
-            files={str(p): sha(p) for p in products},
-        ),
-    )
+        publication(out, folder / "figures", tables)
+    print("Tables written to", tables)

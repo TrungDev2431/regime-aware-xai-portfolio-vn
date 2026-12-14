@@ -75,7 +75,7 @@ def test_scope_conflict():
 
 
 def test_publication():
-    for k, h in json.loads(Path("reports/recovered/publication.json").read_text()).items():
+    for k, h in json.loads(Path("report/publication.json").read_text())["files"].items():
         assert sha(k) == h
     for name, count in [
         ("MODEL_FEATURE_USAGE_MATRIX", 81),
