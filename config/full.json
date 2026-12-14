@@ -1,0 +1,1 @@
+{"seed":42,"years":[2021,2022,2023,2024],"rounds":60,"depth":3,"rate":0.05,"families":["gmm","kmeans","hmm"],"counts":[2,3,4],"full":true,"costs":[0,5,10,20,30,50],"horizon":20,"top_k":5,"bps":20}

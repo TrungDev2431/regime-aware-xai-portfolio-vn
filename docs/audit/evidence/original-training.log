@@ -1,0 +1,32 @@
+WARNING: The directory '/home/khoaphung/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Model is not converging.  Current: -1593.708477313485 is not greater than -1593.7084154432116. Delta is -6.187027338455664e-05
+trained global
+trained soft
+trained price
+trained liquid
+trained risk
+trained raw
+trained raw_soft
+trained external
+trained flow
+trained hard
+trained separate
+trained ols
+trained logit
+trained forest
+trained lightgbm
+trained momentum
+trained gmm2
+trained gmm4
+trained hmm3
+trained kmeans3
+trained global_depth2
+trained soft_depth2
+trained global_depth4
+trained soft_depth4
+trained global_seed7
+trained soft_seed7
+trained global_rolling
+trained soft_rolling
+trained global_h5
+trained soft_h5

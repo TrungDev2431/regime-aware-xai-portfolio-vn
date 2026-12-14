@@ -1,0 +1,5 @@
+# Recovery from interruption
+
+At recovery the branch pointed to 33eac64. The data manifest verified and 167 recorded fitted-run artifacts matched. The uncommitted source and configuration files were present. The previous run.json covered training only. Downstream outputs had been computed separately. Rebuilding the ledger independently reproduced 80 paths from 37,521 order lines. The folds file has 30 distinct scores including the factor baseline, with 120 fold entries. M0 through M3 already existed. No pre-existing postprocessing step was treated as acceptance evidence without replay.
+
+Outstanding work at recovery included isolated model filenames, provenance for downstream stages, dependence-aware Sharpe comparisons, influence and momentum diagnostics, leakage and financial regression tests, fresh full and Core runs, published tables and figures, dashboard, manuscript, presentation and final traceability. Full official actions, full weights, statement vintages, listing events, broad security archive and macro publication records were unavailable. Preserve outputs/full and the original freeze. All delivery runs use separate directories.
