@@ -1,0 +1,8 @@
+conflict,decision,reason
+Alpha copies,workspace plus digest verification,identical overlapping files and only workspace has fix CSV
+stock daily,CafeF comparison and independent reconstruction,Alpha adjusted folder partial and transition rows missing
+membership,dated notices checked against Alpha sample,single stock per date insufficient
+fundamental,quarantine,regulatory lag and no revision history
+macro,observed series only,synthetic flow and estimated releases
+qc,recompute,original sync modifies source folder
+requirements,isolated locked runtime,avoid inherited crawler and notebook dependencies

@@ -24,3 +24,12 @@ logs/
 # IDE & hệ thống
 .vscode/
 .idea/
+# Licensed workspace inputs and generated experiment products
+/quant_research_data/
+/.mpl/
+/.astro/
+.pytest_cache/
+.ruff_cache/
+!qc/*.csv
+!docs/audit/*.csv
+!config/*.csv
