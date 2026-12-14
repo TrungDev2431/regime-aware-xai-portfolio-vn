@@ -6,6 +6,10 @@ Does adding estimated market states improve cross-sectional rankings and net por
 
 [Paper](reports/full/report.pdf) · [Editable manuscript](reports/full/report.md) · [Slides](slides/full/presentation.pdf) · [Editable deck](slides/full/presentation.md) · [Figures](reports/full/figures) · [Tables](reports/full/tables) · [Project status](docs/PROJECT_STATUS.md) · [Final audit](docs/audit/FINAL_PROJECT_AUDIT.md)
 
+## Contributor audit and exploratory extension
+
+The [updated scope report](docs/audit/FULL_SCOPE_COMPLETION_REPORT.md) documents actual contributor usage, new DATA v1.1 controls, matched comparisons and exact replay commands. The paper, talk and dashboard above cover the preserved DATA v1.0 experiments. The full configuration names the original executable matrix. Fundamental, valuation and broad-universe experiments remain blocked. See [dataset usage](docs/audit/DATASET_UTILIZATION_MATRIX.csv), [model features](docs/audit/MODEL_FEATURE_USAGE_MATRIX.csv) and [portfolio usage](docs/audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv).
+
 ## Layout
 
 |Path|Purpose|

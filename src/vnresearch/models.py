@@ -92,10 +92,10 @@ def assemble(f, m, t):
     return a
 
 
-def train(a, labels, cfg, out):
+def train(a, labels, cfg, out, specifications=None):
     rows = []
     folds = []
-    for name, features in variants(cfg).items():
+    for name, features in (variants(cfg) if specifications is None else specifications).items():
         if name == "flow" and not set(features).issubset(a.columns):
             continue
         h = 5 if name.endswith("_h5") else cfg["horizon"]

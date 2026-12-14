@@ -1,0 +1,26 @@
+* integration/full-research-pipeline c50d9d1 Deliver audited VN30 research, comparison evidence, paper, slides and reproducibility records
+  main                               5493220 [origin/main] Initial commit: Setup project structure, config, and data loader
+  remotes/origin/HEAD                -> origin/main
+  remotes/origin/Trung               1f430d1 feat(fundamental): Upgrade pipeline to v2.0 with true unadjusted prices, 54 VN30 tickers, YTD CashFlow TTM, clean HOSE calendar, and 42/42 tests
+  remotes/origin/hien                63315c7 Nguoi 3: Hoan tat pipeline lam sach External Data, Macro PIT, Foreign Flow, Rates va tong hop 39 External Market Features
+  remotes/origin/main                5493220 Initial commit: Setup project structure, config, and data loader
+  remotes/origin/qc                  374b590 Complete QC readiness and freeze gate
+main 549322023a3f9d3ef3bada0bf2807c22c2994f84 8 files verified. Merged ancestry True
+Trung 1f430d1a72f0ac1e26b3bc6bcf1260ce39a895c5 508 files verified. Merged ancestry False
+Patch equivalence ['+ 44953074480cd1aac5efacffe183618ac9837dfd', '+ 239643d2858bf666b2504de6e8c9a37e4d1a2f19', '+ 3e121529b069a28eed83bb044649cb42c3e17421', '+ 25a998e89b0a6606f376316441dda11112060823', '+ a9b63994eb83df04c725a5f159f3ee3685a45bb2', '+ 8d735797932d19594303143240270eec6d137a21', '+ 818b39a18d69f6b1851d8e91b9ee421fdc12d96b', '+ 2a92c291a4a50cae9a865ef0543b309db59f2b6f', '+ 2501b83cb30c1f28b05b47f287200b84957fcccb', '+ 1f430d1a72f0ac1e26b3bc6bcf1260ce39a895c5']
+hien 63315c7ba66b90032ef26162a19b3fddf1ac1860 28 files verified. Merged ancestry False
+Patch equivalence ['+ 4489833c6ed324c9c4072c5d390c6c1f27732a06', '+ 63315c7ba66b90032ef26162a19b3fddf1ac1860']
+qc 374b590c2d4e29d2730cff2964623f9eaf6b0fe3 23 files verified. Merged ancestry False
+Patch equivalence ['+ 1e0c2aaaaf525275f675f8f094c9cc62b39bcb16', '+ 374b590c2d4e29d2730cff2964623f9eaf6b0fe3']
+QC factors matching local Alpha 102 of 103
+Accounting dates {'regulatory_lag': 1781}
+gmm3 1500 state vectors checked
+hmm3 1500 state vectors checked
+gmm3 adjusted Rand vs original 0.2519986810125132
+hmm3 adjusted Rand vs original 0.1385476314043873
+global_minvar maximum objective gap in squared percentage points 4.681458500854774e-07
+soft_minvar maximum objective gap in squared percentage points 3.133796888654672e-07
+outputs/replay-full 120 folds verified 30 scores checked including controls
+All extension windows, budgets and sample counts matched stock-only XGBoost
+outputs/extended-v11 52 folds verified 15 scores checked including controls
+PASS 43 93 23

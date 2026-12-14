@@ -1,4 +1,12 @@
-# Project status · 14 December 2026
+# Project status · 15 December 2026
+
+**Core verified with limitations. Full research partially blocked.** The [contributor audit](audit/BRANCH_INTEGRATION_VERIFICATION.md) confirmed selective local integration and no contributor merges. [DATA v1.1](../qc/DATA_v1.1.json) adds exploratory market features while preserving DATA v1.0. The [scope report](audit/FULL_SCOPE_COMPLETION_REPORT.md) records 43 scores, 93 distinct portfolio paths, 23 supplemental contrasts and 85 passing tests. The original report, presentation and dashboard remain scoped to v1.0.
+
+[Dataset utilization](audit/DATASET_UTILIZATION_MATRIX.csv) · [Model inputs](audit/MODEL_FEATURE_USAGE_MATRIX.csv) · [Portfolio mapping](audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv) · [Unused data](audit/UNUSED_DATA_REPORT.md)
+
+Original publication timing, effective shares, comprehensive lifecycle and action records and the expanded archive remain unavailable. No validated fundamental, valuation or broader-universe experiment ran. The earlier full configuration name describes the executable v1.0 matrix only.
+
+## Earlier delivery · 14 December 2026
 
 **Ready for academic review with limitations.** The integration branch contains an executed historical study of VN30 stock selection. The research does not establish a reliable incremental benefit of regime encoding over raw market information.
 

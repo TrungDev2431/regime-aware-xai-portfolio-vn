@@ -27,7 +27,7 @@ def filtered(model, x):
     return np.asarray(result)
 
 
-def regime(m, cfg, out):
+def regime(m, cfg, out, state_columns=STATE):
     m = m[m.date.dt.year <= max(cfg["years"])].iloc[80:].reset_index(drop=True)
     parts = []
     diag = []
@@ -40,9 +40,9 @@ def regime(m, cfg, out):
                 train = m.date.dt.year < year
                 hist = m[m.date.dt.year <= year]
                 n = int(train.sum())
-                im = SimpleImputer(strategy="median").fit(m.loc[train, STATE])
-                sc = StandardScaler().fit(im.transform(m.loc[train, STATE]))
-                X = sc.transform(im.transform(hist[STATE]))
+                im = SimpleImputer(strategy="median").fit(m.loc[train, state_columns])
+                sc = StandardScaler().fit(im.transform(m.loc[train, state_columns]))
+                X = sc.transform(im.transform(hist[state_columns]))
                 model = {
                     "gmm": GaussianMixture(
                         k, covariance_type="diag", reg_covar=0.01, n_init=4, random_state=cfg["seed"]
@@ -101,7 +101,7 @@ def regime(m, cfg, out):
                 )
                 last = label[:n].copy()
                 character.append(
-                    m.loc[train, STATE]
+                    m.loc[train, state_columns]
                     .assign(state=label[:n])
                     .groupby("state")
                     .mean()
@@ -109,7 +109,7 @@ def regime(m, cfg, out):
                     .assign(year=year, family=name)
                 )
                 joblib.dump((im, sc, model, order, cutoff), out / f"regime_{name}_{year}.joblib")
-                a = hist.iloc[n:][["date"] + STATE + ["liquidity"]].copy()
+                a = hist.iloc[n:][["date"] + state_columns + ["liquidity"]].copy()
                 a["state"] = label[n:]
                 a["family"] = name
                 a["cutoff"] = cutoff
@@ -127,7 +127,7 @@ def regime(m, cfg, out):
     pd.crosstab([t.family, t.state], t.groupby("family").state.shift(-1), normalize="index").to_csv(
         out / "transitions.csv"
     )
-    t.groupby(["family", "state"])[STATE + ["liquidity"]].agg(["mean", "size"]).to_csv(
+    t.groupby(["family", "state"])[state_columns + ["liquidity"]].agg(["mean", "size"]).to_csv(
         out / "state_summary.csv"
     )
     return t
