@@ -23,7 +23,7 @@
 \bigskip
 Can a description of the market improve the ranking of individual stocks?\par
 \bigskip\small Historical VN30 membership, 2018--2024\par
-\medskip [Authors and institution to be confirmed]
+\medskip [Authors, student identifiers and affiliation to be confirmed]
 \end{frame}
 \begin{frame}{What information does the learner receive?}
 \begin{columns}[T]
@@ -66,7 +66,7 @@ Rank the next 20-session return each month. Buy five equal positions at the foll
 \end{frame}
 \begin{frame}{The paired estimates leave substantial uncertainty}
 \chart{.83}{intervals}
-\small M2 raises mean rank IC by 0.0341. The paired 95\% interval spans $-0.0111$ to $0.0783$. With raw market inputs already available, the estimated gain is 0.0022.\par
+\small M2 versus M0 raises mean rank IC by 0.0341. The paired 95\% interval spans $-0.0111$ to $0.0783$. With market indicators already available, the estimated gain is 0.0022.\par
 \medskip\footnotesize Paired circular blocks of three months for IC and 63 trading days for Sharpe, 2,000 draws.
 \end{frame}
 \begin{frame}{Better average ranks need not improve top-five selection}
@@ -84,14 +84,14 @@ Rank the next 20-session return each month. Buy five equal positions at the foll
 \topic{Terminal wealth}
 Momentum \hfill 1.893\par M2 \hfill 1.403\par M0 \hfill 1.314
 \topic{Stress exposure}
-M2 still loses 43.7\% from its peak. Omitting 2022 reverses its Sharpe advantage over M0.
+M2 loses 43.7\% from its peak. Omitting 2022 reverses its Sharpe advantage over M0.
 \end{columns}
 \end{frame}
 \begin{frame}{Which contributions vary across stocks?}
 \chart{.79}{shap}
 \small The low-state probability shifts many scores together. Subtracting the within-date mean reveals a larger relative role for illiquidity. These attributions describe fitted forecasts. They cannot establish causality.
 \end{frame}
-\begin{frame}{Trading more often erodes the result}
+\begin{frame}{Weekly trading raises turnover and lowers M2 Sharpe}
 \chart{.75}{costs}
 \small M2 earns a Sharpe ratio of 0.573 at zero cost and 0.295 at 50 bp. At 20 bp, weekly trading raises annual turnover from 14.71 to 37.81 times wealth and reduces Sharpe from 0.462 to 0.146.
 \end{frame}
@@ -101,7 +101,7 @@ M2 still loses 43.7\% from its peak. Omitting 2022 reverses its Sharpe advantage
 \topic{FPT alone}
 Across 240 M2 trees, neither financial input appears in a split. Two constant columns reproduce all 6,882 scores.
 \topic{Four issuers}
-The model now makes 54 financial splits. Only 112 of 1,431 monthly scores have observed balances.
+M2 makes 54 financial splits. KDC has no test rows. Only 112 of 1,431 monthly scores have observed balances.
 \column{.5\textwidth}
 \topic{M2 with matched controls}
 \begin{tabular}{@{}lrr@{}}\toprule
@@ -118,7 +118,7 @@ Missing flags & 0.0493 & 0.612\\\bottomrule
 \topic{Market context}
 Probabilities improve the ranking point estimate against stocks alone. Little incremental gain remains after adding the underlying market indicators.
 \topic{Limits of the evidence}
-The alternative 49-name universe consists entirely of historical constituents. At the lower liquidity floor M2 trails M0 on net Sharpe. Four isolated valuation dates cannot support a daily valuation strategy.
+The 49-name sample was selected retrospectively. It includes 84 monthly scores before first membership. At the lower liquidity floor M2 trails M0 on net Sharpe. Four isolated valuation dates cannot support a daily valuation strategy.
 \topic{Next test}
 Preserve the comparisons on new dates with historical listing records, versioned disclosures and independently checked execution costs.
 \medskip\par\footnotesize Historical simulations using adjusted-price proxies. No live signals or investment recommendations.

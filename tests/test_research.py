@@ -360,3 +360,12 @@ def test_canonical_publication():
         assert f"report/tables/{name}.tex" in files
     for name in ("report/report.pdf", "slides/presentation.pdf"):
         assert Path(name).read_bytes().startswith(b"%PDF-")
+
+
+def test_archived_run_is_protected(tmp_path):
+
+    for name in ("final-core", "replay-full", "field-expanded", "clean-smoke"):
+        out = tmp_path / name
+        out.mkdir()
+        with pytest.raises(FileExistsError):
+            run("run-robustness", {}, out, refit=True)

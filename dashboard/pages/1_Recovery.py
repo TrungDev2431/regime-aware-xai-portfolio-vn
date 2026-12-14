@@ -52,7 +52,7 @@ if page == "Universe":
     )
 elif page == "Disclosure dates":
     st.write(
-        "The initial pair used FPT posting dates and conservative HPG dates. The expanded test adds REE and PNJ. Four valuation snapshots cannot support a daily series."
+        "The initial pair used FPT posting dates and conservative HPG dates. The expanded test adds REE and PNJ. KDC has no eligible test rows. Four valuation snapshots cannot support a daily series."
     )
     d = table("qc/final_period_status.csv")
     t = st.selectbox(
@@ -75,6 +75,6 @@ elif page == "Model comparisons":
     st.dataframe(table(root / "MODEL_FEATURE_USAGE_MATRIX.csv"), hide_index=True)
 else:
     st.write(
-        "Original product status is historical. Recovered coverage and exclusions appear in the last four columns."
+        "All 16 original deliveries are deferred. Historical QC describes earlier files. Local reconstructions are separate and cannot certify release vintages."
     )
     st.dataframe(table("qc/macro_recovery.csv"), hide_index=True)

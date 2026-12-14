@@ -60,7 +60,7 @@ def verified_run(out, cfg):
         raise ValueError("stale or altered results")
     from .verify import verify
 
-    return verify(out)
+    return verify(out, persist=False)
 
 
 def run(task, cfg, out, refit=False):
@@ -71,6 +71,25 @@ def run(task, cfg, out, refit=False):
 
             report(out, cfg)
         return
+    # The default destinations are also names of retained research evidence.
+    if out.is_symlink() or (
+        out.exists()
+        and out.name
+        in {
+            "adversarial",
+            "available",
+            "clean-smoke",
+            "disclosure",
+            "extended-v11",
+            "field-expanded",
+            "final-core",
+            "full",
+            "placebo",
+            "replay-full",
+            "sensitivity",
+        }
+    ):
+        raise FileExistsError("Protected study run. Choose a new --output name.")
     key = data.check_gate()
     start = time.monotonic()
     out.mkdir(parents=True, exist_ok=True)

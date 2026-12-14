@@ -7,7 +7,21 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_TH
 export PYTHONDONTWRITEBYTECODE=1
 ```
 
-A 16-thread diagnostic added six minimum-variance ledger rows despite return differences below 6 × 10⁻¹¹. One thread reproduced 27,666 rows exactly. The Python lock includes the previous environment for manifest compatibility. The CLI compares pip freeze with that record. System dependencies include Git, Poppler, Tesseract with Vietnamese and English trained data, and the TeX tools listed in the README.
+A 16-thread diagnostic added six minimum-variance ledger rows despite return differences below 6 × 10⁻¹¹. One thread reproduced 27,666 rows in the pooled control replay. The full comparison has 37,521 trade records. The Python lock includes the previous environment for manifest compatibility. The CLI compares pip freeze with that record. System dependencies include Git, Poppler, Tesseract with Vietnamese and English trained data, and the TeX tools listed in the README.
+
+## Transfer and independent verification
+
+Use a private, non-shallow Git checkout of this revision. The source pins in config/sources.json include three commits outside integration ancestry. An integration-only clone or a ZIP alone can lack those objects. The custodian can transfer the pinned Git histories separately using a private bundle made from the verified contributor refs, main, the integration branch and the recovery tag. On receipt check each pin with git cat-file and run scripts/snapshot.py. Mutable remote names are unnecessary. Keep the bundle, recovery archive and any workspace ZIP private. Restore only the private groups listed in the cleanup register over the current source checkout. Never overwrite the audited sources with an old workspace archive.
+
+For an exact copy of the retained archive run the following before any refit or cache creation. The first check covers 22 private groups, including the single event CSV hashed as a group. The optional --detach flag separates old shared inodes after digest validation. The audit assumes trusted checkpoints because joblib can execute code.
+
+```bash
+python scripts/archive_integrity.py
+python scripts/independent_audit.py
+python scripts/dashboard_check.py
+```
+
+The archive check targets the accepted historical bytes. New runs have different metadata and belong in separate directories. The original full archive and 101cba6 history are required for historical comparisons. A fresh computational replay can omit the original archive. Use an isolated copy for commands that regenerate study tables. Neither the new archive check nor the fitted-model checks are needed for an offline publication build.
 
 ## Existing verified workspace
 

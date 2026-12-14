@@ -90,9 +90,11 @@ st.sidebar.caption(
     f"{run['version']} • {run['status']}  \nCorporate-action proxies and partial index weights."
 )
 st.header(page)
+st.caption("M0 = global · M1 = raw · M2 = soft · M3 = raw_soft. State numbers follow training trend. External and flow scores are exploratory.")
+if source == "clean-smoke":
+    st.warning("Short diagnostic run. Use replay-full for manuscript comparisons.")
 
 
-@st.cache_data(show_spinner=False)
 def load(path, digest):
     if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError("stale")
@@ -151,7 +153,7 @@ elif page == pages[1]:
         a = a[a.monthly]
     day = choose("Signal date", a.date.dt.strftime("%Y-%m-%d"))
     st.caption(
-        "Forecasts use data available by the signal close. Returns use delayed entry. Blank outcomes are censored."
+        "Signals assume availability at 17:00 Vietnam time. Entry uses the next close. Blank outcomes are censored. Vendor revisions and external release times remain uncertain."
     )
     st.dataframe(
         a[a.date.eq(day)].sort_values("rank")[
@@ -198,6 +200,7 @@ else:
     ic = table("ic.csv")
     model = choose("Diagnostics for", ic.model, "soft")
     z = regime_filter(ic[ic.model.eq(model)])
+    st.caption("Monthly rank IC by signal date. State summary and daily turnover below cover all states.")
     st.line_chart(z.set_index("date").ic)
     st.dataframe(table("ic_state.csv").query("model == @model"), hide_index=True)
     d = table("portfolio_returns.parquet")

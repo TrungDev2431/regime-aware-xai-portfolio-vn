@@ -6,7 +6,7 @@ from scipy.stats import spearmanr
 from .audit import require, dump, KEY, PROC
 
 
-def verify(out):
+def verify(out, *, persist=True):
     def load(name):
         return pd.read_parquet(out / (name + ".parquet"))
 
@@ -91,5 +91,6 @@ def verify(out):
         "trade_rows": len(trading),
         "max_absolute_error": errors,
     }
-    dump(out / "verification.json", result)
+    if persist and not (out / "verification.json").exists():
+        dump(out / "verification.json", result)
     return result

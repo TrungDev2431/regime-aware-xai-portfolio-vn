@@ -40,8 +40,10 @@ def branches():
 
     print(git("branch", "-avv"))
     for b, rev in pins.items():
-        assert rev == git("rev-parse", "origin/" + b)
+        # A clean authorized clone can have the pinned objects without remote refs.
+        assert rev == git("rev-parse", "--verify", rev + "^{commit}")
         z = inv[inv.branch.eq("origin/" + b)]
+        assert len(z) and z.sha.eq(rev).all()
         assert set(z.path) == set(git("ls-tree", "-r", "--name-only", rev).splitlines())
         for r in z.itertuples():
             assert sha(Path("data/snapshots") / b / r.path) == r.sha256

@@ -12,16 +12,17 @@ DOC = Path("docs/audit")
 
 
 def verify_code(code):
-    """Check archived publishing sources at their original commit after consolidation."""
+    """Check archived publishing and verification sources at their original commit after consolidation."""
     checkpoint = "101cba6aac3c7e04f0ef97c5ab828fd360e953d4"
-    publishing = {
-        f"src/vnresearch/{name}.py" for name in ["__main__", "report", "figures", "manuscript"]
+    historical = {
+        f"src/vnresearch/{name}.py"
+        for name in ["__main__", "report", "figures", "manuscript", "verify"]
     }
     for name, expected in code.items():
         path = Path(name)
         if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == expected:
             continue
-        if name not in publishing:
+        if name not in historical:
             raise ValueError(f"Experiment code mismatch: {name}")
         original = subprocess.check_output(["git", "show", f"{checkpoint}:{name}"])
         if hashlib.sha256(original).hexdigest() != expected:

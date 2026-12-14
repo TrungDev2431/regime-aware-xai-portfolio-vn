@@ -1,0 +1,17 @@
+original_dataset,delivery_status,local_evidence,local_rows,required_for_core
+dji_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1761.0,False
+dxy_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1761.0,False
+fx_usdvnd_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1732.0,False
+gold_xauusd_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1812.0,False
+hsi_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,"Yahoo HTTP 429, local Alpha differs",,False
+kospi_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,"Yahoo HTTP 429, local Alpha differs",,False
+nasdaq_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1793.0,False
+nikkei_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,"Yahoo HTTP 429, local Alpha differs",,False
+oxy_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1761.0,False
+rate_lsqd_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1688.0,False
+sp500_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1761.0,False
+vxx_clean.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,reconstructed,1745.0,False
+external_market_features.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,partial observed fields,1748.0,False
+macro_pit.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,"excluded, generated series",,False
+foreign_flow.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,partial observed fields,1748.0,False
+rates.parquet,DEFERRED_PENDING_CONTRIBUTOR_DELIVERY,partial observed fields,1688.0,False

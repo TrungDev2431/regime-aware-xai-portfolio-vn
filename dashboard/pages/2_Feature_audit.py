@@ -56,7 +56,7 @@ st.dataframe(control)
 st.subheader("F1 minus control, paired 95% intervals")
 st.dataframe(table("effects").set_index("control"))
 st.write(
-    "The FPT-only regime model never splits on either field. In the four-issuer test, Sharpe remains close to the flags-only result. Neither comparison establishes a reliable investment advantage."
+    "The FPT-only regime model never splits on either field. In the four-issuer test, Sharpe remains close to the flags-only result. The paired interval permits both gains and losses. It cannot establish equivalence or a reliable investment advantage."
 )
 with st.expander("Inspect splits, gain and mean absolute SHAP"):
     st.dataframe(usage, hide_index=True)

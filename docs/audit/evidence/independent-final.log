@@ -1,0 +1,214 @@
+15 December 2026 | independent verification | baseline bebaf5f | single-thread Python 3.12.3
+Selected command output. Original run evidence is retained separately.
+Isolated environment, snapshot and replay
+No broken requirements found.
+inputs 936 differences []
+processing 6 differences []
+products 14 differences []
+PASS identical manifest
+v2 273 273
+Unique PDFs through v2 200
+field 383 383
+Unique PDFs through field 426
+review-core features.parquet 50076 EXACT 0feec9c0d59671a34b4976a80373b570d18d6beda58205312ea319f6208de46c
+review-core targets5.parquet 50076 EXACT 6a922bc06948eb297cc5a9c24da7f4e36155ca296daaf42e7542abf78f7a6ad2
+review-core targets20.parquet 50076 EXACT 7b89f87bbd672b78c94d06e4fd7d57d514810adfab60979fc53c44df5a7e0cde
+review-core regimes.parquet 1500 EXACT 1ad5afd34556a75232090f96c16df3aec46ae8b198abd53a408176cb06c1a1a2
+review-core predictions.parquet 13764 EXACT 4719167859db0b683d01a93766ba4cd24c81f4586e298e735afbb987c5266078
+review-core rankings.parquet 13764 EXACT cc3cc56e89322c91ea0abe48c1caafd5b24ca853c6c140d2bc5e103730c92a82
+review-core trades.parquet 25503 EXACT ecc0298edefe9e9e424bdba021d4e1ef00b70c4b0669beef7466316c48bb4586
+review-core holdings.parquet 377122 EXACT 8b6397ee73d3b9a864f2eb7b1a58d65bd7d26ec7132385ef241685add99b9856
+review-core target_weights.parquet 25503 EXACT 1068d43165ff6d549ab3a3a1fedc9f58bb186ab2129167cc226feb9ed02d7b58
+review-core executed_weights.parquet 25503 EXACT 3bd106f8b03a029d2a68312e95ecdc0d0505442d6fd1749ed6df8224a7069467
+review-core benchmark_returns.parquet 1956 EXACT ca85331f517164cf0f80ce39e3234a4e83481627a07e2709781e4e82224579c1
+review-core transaction_costs.parquet 45966 EXACT 4766ce66f5dd39a5afa4fee3b8b81735b393d193ce3ac0ae720776054d1e8f65
+review-core portfolio_returns.parquet 45966 EXACT f81aba8fef06d7c12fcc2dac71f807c29d9de1376dd2f6beafe945126efed6b0
+review-core portfolio_nav.parquet 45966 EXACT ee2ca1906447b06af3feb7b0438be902c45e070ae1efeba0af5212b61d9b743d
+review-core shap.parquet 81567 EXACT 4c3e6a183d10e09edc68baffa60f4493f67cfcea45dfec2ed5d35745cb95a3e0
+review-core folds.csv 8 EXACT 0d7aa03708ca06ef69b5c4218a6becbb9392cb21461a1ece61a26e0291772b1e
+review-core performance.csv 47 EXACT fcb1e7cd7e1f3ef8c6a94f4e7389e81eb8d6b2105c697cd8adac238d3feedfbe
+review-core performance_year.csv 188 EXACT b37397c4dce38a4db140fe4c2dfab84eb9f8c06209fb359209e639801b889bc9
+review-core performance_state.csv 141 EXACT ee25633ec4c987dc258497c0c5f5ad8d9f943fa0171f4975dc8a91693436d5f0
+review-core predictive.csv 2 EXACT f6cb126aa2e212ceef456ec506df244aae5cbfe1ff8c31f66c7b9dcdff4e9dd0
+review-core ic.csv 96 EXACT 33e46048b2b10bd794cb78e11eb79785fe9b1f6a1a05657b632a493b7c14743b
+review-core importance.csv 57 EXACT 27245777a1452cd2c8050d94f2e44614415992180c338d4e54866103a19b9534
+review-core importance_state.csv 171 EXACT 2e454d2ed6c6a12d4f990b50012938beba64a4cf0d1a7ed0dce2a80d323c6336
+review-core importance_year.csv 228 EXACT 112f57a4a7f0fa6b4f51bc84b23dcdc6e5b51c20e06d917879adab9321a9d587
+replay-full features.parquet 50076 EXACT 0feec9c0d59671a34b4976a80373b570d18d6beda58205312ea319f6208de46c
+replay-full targets5.parquet 50076 EXACT 6a922bc06948eb297cc5a9c24da7f4e36155ca296daaf42e7542abf78f7a6ad2
+replay-full targets20.parquet 50076 EXACT 7b89f87bbd672b78c94d06e4fd7d57d514810adfab60979fc53c44df5a7e0cde
+replay-full regimes.parquet 13500 EXACT 574c886d975801b239413378f31e920c3134ef95d42c3c2e42494bba5129ff0a
+replay-full predictions.parquet 206460 EXACT ced5aa7fc3fe136f99833ab054fbfd98a3ff6307b5b40ba7819a6ca6ac137ec2
+replay-full rankings.parquet 206460 EXACT 648475dfda35d058fb5a27b70aeb49f02f745ce6d6a9a6aae9c7019368bcd547
+replay-full trades.parquet 37521 EXACT 9445a31cf865dbefb25fa1972145716edc00c4d242c9464f5a79165eb26047c6
+replay-full holdings.parquet 538492 EXACT b6f809154fc0b508667630a87e22ae2c7a5ecd3abd08a4c1b4367c11bbcabb1b
+replay-full target_weights.parquet 37521 EXACT 76c3c8de59024d01a8f32dbcf29bcf35b377a03061e3d09145410206f1529850
+replay-full executed_weights.parquet 37521 EXACT 7b87fc1539a8bd51ec79edf9d8ee3f3519032616668eaf934ab478177c37b77c
+replay-full benchmark_returns.parquet 1956 EXACT ca85331f517164cf0f80ce39e3234a4e83481627a07e2709781e4e82224579c1
+replay-full transaction_costs.parquet 78240 EXACT abd784c91c09680aaa5e44a5f7758c93033e052eda5ab5becb20a2b81c94538d
+replay-full portfolio_returns.parquet 78240 EXACT f184327514be51c3e68a644a46ecacb7b11f1d67b6713283bf21ee27f30f86bd
+replay-full portfolio_nav.parquet 78240 EXACT 076d92938ac053a0eb2fff83f12d798d84dd877b77f8d5aab951ac3266f760c8
+replay-full shap.parquet 81567 EXACT 88c774861cd95b3590ed12bf5a297d998ff7531af4a7e13a687d36de5e324ae9
+replay-full folds.csv 120 EXACT 8b13c00c59cc3edbcb2c09ae55d8d54853895f759fc4117187054cd9835d0ea4
+replay-full performance.csv 80 EXACT a71e975983c3f499bbc7b0c72a3aef3ab3800880e27f806e3862aecabcaeb95f
+replay-full performance_year.csv 320 EXACT ac9d86d362eb263038eb58932b75f7c49cb01b27a15d6b2ab8ab0ed1d31d7975
+replay-full performance_state.csv 240 EXACT e242abf577304ade742b489813a49f0e06084ebef9d44a6bab9f644189a50022
+replay-full predictive.csv 30 EXACT 9e1ba5e04ba10ccc23ac97305415de2fa7c476521a90698d964f0e17b703a66e
+replay-full ic.csv 1440 EXACT 42428b0c9c54095502934e498e302902a66451e68fb2e8f6b69184b6bbf12368
+replay-full importance.csv 57 EXACT 27245777a1452cd2c8050d94f2e44614415992180c338d4e54866103a19b9534
+replay-full importance_state.csv 171 EXACT 2e454d2ed6c6a12d4f990b50012938beba64a4cf0d1a7ed0dce2a80d323c6336
+replay-full importance_year.csv 228 EXACT 112f57a4a7f0fa6b4f51bc84b23dcdc6e5b51c20e06d917879adab9321a9d587
+design 44586 EXACT
+predictions 55056 EXACT
+rankings 41292 EXACT
+target_weights 27666 EXACT
+executed_weights 27666 EXACT
+trades 27666 EXACT
+holdings 406462 EXACT
+portfolio_returns 51834 EXACT
+predictive 8 EXACT
+performance 53 EXACT
+ic 384 EXACT
+Exact decoded matches csv 11
+Exact decoded matches parquet 14
+PASS repeated paths 47
+Pin and extension checks
+main 549322023a3f9d3ef3bada0bf2807c22c2994f84 8 files verified. Merged ancestry True
+Trung 1f430d1a72f0ac1e26b3bc6bcf1260ce39a895c5 508 files verified. Merged ancestry False
+hien 63315c7ba66b90032ef26162a19b3fddf1ac1860 28 files verified. Merged ancestry False
+qc 374b590c2d4e29d2730cff2964623f9eaf6b0fe3 23 files verified. Merged ancestry False
+QC factors matching local Alpha 102 of 103
+Accounting dates {'regulatory_lag': 1781}
+gmm3 1500 state vectors checked
+hmm3 1500 state vectors checked
+gmm3 adjusted Rand vs original 0.2519986810125132
+hmm3 adjusted Rand vs original 0.1385476314043873
+global_minvar maximum objective gap in squared percentage points 4.681458500854774e-07
+soft_minvar maximum objective gap in squared percentage points 3.133796888654672e-07
+outputs/replay-full 120 folds verified 30 scores checked including controls
+All extension windows, budgets and sample counts matched stock-only XGBoost
+outputs/extended-v11 52 folds verified 15 scores checked including controls
+PASS 43 93 23
++ python scripts/check_extended.py
+vxx_change 1731 non-null values matched
+dji_change 1746 non-null values matched
+gold_change 1745 non-null values matched
+futures_volume_z 1588 non-null values matched
+net_volume_ratio 1174 non-null values matched
+All expanded controls and probabilities match design
+23 paired comparisons independently reproduced from monthly ranks and daily NAV
++ python -m scripts.scope_check
+Independent fiscal joins and ratios 178344
+Verified all supplemental fold keys, features, predictions and allocations
+Checked all Rank IC means and fold-specific contribution additivity
++ python -m scripts.check_recovery
+eligible    49
+training    49
+test        49
+selected    47
+dtype: int64
+unverified holdings 57
+documents and as-of balances verified
+MODEL_FEATURE_USAGE_MATRIX 81
+PORTFOLIO_EXPERIMENT_USAGE_MATRIX 264
+stock flows 850 833 [6, 11, 12, 13, 23]
+dji_clean.parquet 1761 exact
+dxy_clean.parquet 1761 exact
+fx_usdvnd_clean.parquet 1732 exact
+gold_xauusd_clean.parquet 1812 exact
+nasdaq_clean.parquet 1793 exact
+oxy_clean.parquet 1761 exact
+rate_lsqd_clean.parquet 1688 exact
+sp500_clean.parquet 1761 exact
+vxx_clean.parquet 1745 exact
+external_market_features.parquet 1748 exact
+foreign_flow.parquet 1748 exact
+rates.parquet 1688 exact
+Independent scientific checks
+Rolling eligibility, both targets, timestamps, 12 annual state filters verified
+Overlap, retrospective selection, KDC and four valuation dates checked
+original annual M2 splits [0, 0, 0, 0]
+expanded annual M2 splits [8, 5, 20, 21]
+Values and flags SR [0.61370165 0.61155061] delta 0.0021510478781164855 interval [-0.23951669  0.2050756 ]
+Rank, IC, labels, precision 91
+Independent share and cash ledgers or benchmark rebases 274
+Post-cost targets 37521 trade rows, selection and weighting checks 533
+Verified 112 products against publication hashes
+M0 Rank IC 0.0111651749992096 Sharpe 0.3973983100933951
+M1 Rank IC 0.0561292112730495 Sharpe 0.3489808450494148
+M2 Rank IC 0.0453014713897856 Sharpe 0.4622556624620061
+M3 Rank IC 0.0583317796730641 Sharpe 0.2609714120377898
+Momentum Rank IC 0.0428008941602547 Sharpe 0.7765893550954257
+PASS 25 paired contrasts including both interval endpoints
+folds.csv EXACT excluding runtimes
+regime_diagnostics.csv EXACT excluding runtimes
+performance_year.csv EXACT excluding runtimes
+performance_state.csv EXACT excluding runtimes
+importance_year.csv EXACT excluding runtimes
+importance_state.csv EXACT excluding runtimes
+PASS denominators, training folds, selection, risk, turnover, regime and attribution exhibits
+PASS experiment counts, disclosure scope, feature splits and missingness comparison
+Dashboard AppTest
+clean-smoke Regime Monitor PASS
+clean-smoke Stock Ranking PASS
+clean-smoke Explainability PASS
+clean-smoke Portfolio PASS
+clean-smoke Diagnostics PASS
+final-core Regime Monitor PASS
+final-core Stock Ranking PASS
+final-core Explainability PASS
+final-core Portfolio PASS
+final-core Diagnostics PASS
+replay-full Regime Monitor PASS
+replay-full Stock Ranking PASS
+replay-full Explainability PASS
+replay-full Portfolio PASS
+replay-full Diagnostics PASS
+Regime inputs PASS
+Accounting delay PASS
+HMM initialization PASS
+Universe PASS
+Disclosure dates PASS
+Model comparisons PASS
+External inputs PASS
+Four issuers, including conservative dates Regime-aware PASS
+Four issuers, including conservative dates Global PASS
+FPT only Regime-aware PASS
+FPT only Global PASS
+Final isolated test suite
+........................................................................ [ 63%]
+..........................................                               [100%]
+114 passed in 20.91s
+Working tree suite
+........................................................................ [ 63%]
+..........................................                               [100%]
+114 passed in 20.38s
+Final archive integrity
+7113 private paths verified, 225 pairs verified, 0 detached, 0 shared output paths remaining
+Private ZIP groups checked by SHA-256 of decompressed members and paths
+data/processed/ 16 True
+data/raw_external/ 367 True
+data/recovery/field/ 2611 True
+data/recovery/v2/ 2431 True
+data/research/ 1 True
+data/snapshots/Trung/ 508 True
+data/snapshots/hien/ 28 True
+data/snapshots/main/ 8 True
+data/snapshots/qc/ 23 True
+outputs/adversarial/ 50 True
+outputs/available/ 117 True
+outputs/clean-smoke/ 48 True
+outputs/disclosure/ 74 True
+outputs/extended-v11/ 97 True
+outputs/field-expanded/ 50 True
+outputs/final-core/ 54 True
+outputs/full/ 193 True
+outputs/placebo/ 41 True
+outputs/replay-full/ 222 True
+outputs/sensitivity/ 68 True
+qc/transition_reconciliation.csv 1 True
+quant_research_data/ 105 True
+Hashes reproduced by isolated offline build
+257621f5358a59daf464c6546c52980bfdc98fc03bbfbdae75782680cbf2f89a  report/report.pdf
+55359be33bf27665c542cf30afcfbb0b2f1121e33a927738a7ede936bf5d95e4  slides/presentation.pdf
+6732a82477483015deb6aa56a2404646a298875b6bf3a1f9aa9349e6690a108a  report/publication.json

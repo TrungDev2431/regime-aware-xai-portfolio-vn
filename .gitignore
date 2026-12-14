@@ -53,3 +53,7 @@ qc/transition_reconciliation.csv
 *.snm
 *.toc
 *.synctex.gz
+
+# Private transfer archives
+/*.zip
+/*.tar.zst
