@@ -1,0 +1,35 @@
+WARNING: The directory '/home/khoaphung/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+trained global
+trained soft
+Traceback (most recent call last):
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/.venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'raw'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/src/vnresearch/__main__.py", line 209, in <module>
+    main()
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/src/vnresearch/__main__.py", line 205, in main
+    run(args.task, cfg, Path("outputs") / name, args.refit)
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/src/vnresearch/__main__.py", line 157, in run
+    analyze(task, x, m, a, p, cfg, out)
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/src/vnresearch/__main__.py", line 24, in analyze
+    evaluate(p, out, cfg)
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/src/vnresearch/evaluation.py", line 97, in evaluate
+    d = (pairs[left] - pairs[right]).dropna()
+                       ~~~~~^^^^^^^
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/khoaphung/DATA13/Github/regime-aware-xai-portfolio-vn/.venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'raw'

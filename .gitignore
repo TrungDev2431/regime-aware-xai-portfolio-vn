@@ -35,3 +35,8 @@ logs/
 !config/*.csv
 # Event audit carries original bar values. Keep locally.
 qc/transition_reconciliation.csv
+reports/core/
+reports/smoke/
+slides/core/
+slides/smoke/
+!reports/full/tables/*.csv

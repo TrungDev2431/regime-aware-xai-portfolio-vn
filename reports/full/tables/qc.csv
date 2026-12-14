@@ -1,0 +1,14 @@
+,passed
+active_coverage,True
+benchmarks,True
+finite_prices,True
+lags,True
+market_state,True
+membership,True
+ranges,True
+raw_unchanged,True
+returns,True
+shared_snapshot,True
+time_range,True
+unique,True
+universe_calendar,True

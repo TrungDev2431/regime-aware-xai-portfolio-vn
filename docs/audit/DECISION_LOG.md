@@ -1,0 +1,13 @@
+# Decisions and timing
+
+|When|Decision and basis|Consequence|
+|---|---|---|
+|Before fitting, 5501dda|Use the two named specifications, pinned contributor commits and selective integration. Preserve incompatible provider layouts separately.|Source blobs remain attributable. No contributor history was rewritten.|
+|Before fitting, 5501dda|Freeze the comparison in [PROTOCOL.md](PROTOCOL.md). Hold the learner, search budget, timing, target and costs constant. Use soft GMM3 versus stock-only XGBoost as primary.|M1 and M3 test the information explanation. All other variants are secondary. This is an internal protocol, without external preregistration.|
+|Before fitting, 33eac64|Accept DATA v1.0 only for price-proxy research. Reconstruct membership and benchmarks, repair the documented MWG event and leave uncertain fields missing.|No direct Alpha/CafeF factor stacking, valuation, reported dividend income, static sector predictors or cross-provider gap substitution.|
+|Recovery from interruption|Original training record and downstream files had different coverage. Archive outputs/full, use fresh directories, inspect actual folds and ledgers.|The earlier count of 28 is superseded by 30 distinct scoring specifications including momentum. The count does not measure independent model families.|
+|398839e|Prefix unsupervised checkpoints to prevent four name collisions per annual supervised fold. Evaluate separate-state validation using its state-specific fits.|Original combined files could overwrite clustering fits. The corrected validation diagnostic does not select models. Score and ledger equality tested separately.|
+|Isolated Core and smoke attempts|The paired evaluation requested an absent raw-market control. Check both comparison columns. Retain failed logs and rerun from empty directories.|Both subsets completed. Full already included both columns.|
+|After seeing outcomes|Add paired Sharpe draws, block-length sensitivities, omitted-year checks, top-five outcomes, within-date SHAP centering and a single-price fill stress.|These diagnostics are exploratory. The original primary run, period, features, learner, weights and costs remain fixed.|
+|Final audit|Rebuild the original freeze on isolated copies. Keep v1.0 after identical hashes and no further supportable correction. Repeat the pipeline from implementation commit 8205026.|A future change to inputs requires a separately preserved snapshot, fresh validation and new fits. No reuse of the original test period as unseen evidence.|
+|Delivery|Publish generated scientific outputs in the local branch. Keep licensed sources, event-level vendor reconciliation, fitted models and stock ledgers local.|Review access depends on authorization. No remote publication or merge.|

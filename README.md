@@ -1,29 +1,108 @@
-# Regime-Aware Quant Research
+# Market regimes and stock selection in Vietnam
 
-Dự án nghiên cứu định lượng (Quantitative Research) ứng dụng Machine Learning trên thị trường chứng khoán Việt Nam. Dự án tập trung vào việc xây dựng mô hình học máy thích nghi theo trạng thái thị trường (Market Regimes) để lựa chọn cổ phiếu và xây dựng danh mục đầu tư.
+Does adding estimated market states improve cross-sectional rankings and net portfolio performance for historical VN30 members? The study uses 2018–2024 data and four annual tests over 2021–2024. It is historical research. The dashboard provides no live recommendations.
 
-## 🚀 Tính năng chính (Dự kiến)
-- **Point-in-Time Data Pipeline**: Thu thập và xử lý dữ liệu chống Look-ahead bias.
-- **Regime Detection**: Nhận diện trạng thái thị trường (Bull, Bear, Neutral) bằng Gaussian Mixture Model (GMM).
-- **Regime-Aware ML**: Tối ưu hóa mô hình ML dự báo cổ phiếu dựa trên trạng thái thị trường.
-- **Explainable AI**: Sử dụng SHAP để giải thích quyết định của mô hình.
-- **Backtesting & Portfolio Construction**: Walk-forward backtest, có tính toán chi phí giao dịch (Transaction Costs).
+**Result.** Adding GMM probabilities to stock-only XGBoost increased mean monthly Rank IC by 0.0341 and net Sharpe by 0.0649 in this sample. Both paired 95% intervals include zero. Adding probabilities to raw market controls changed IC by just 0.0022. Momentum earned the highest net Sharpe among those five comparisons.
 
-## 📁 Cấu trúc thư mục
-- `data/`: Chứa dữ liệu raw và processed (Được bỏ qua trên Git).
-- `src/`: Mã nguồn pipeline dữ liệu và tính toán features.
-- `notebooks/`: Các file Jupyter Notebook cho EDA và thử nghiệm mô hình.
-- `config/`: File cấu hình dự án.
-- `outputs/`: Chứa kết quả chạy mô hình, plots.
+[Paper](reports/full/report.pdf) · [Editable manuscript](reports/full/report.md) · [Slides](slides/full/presentation.pdf) · [Editable deck](slides/full/presentation.md) · [Figures](reports/full/figures) · [Tables](reports/full/tables) · [Project status](docs/PROJECT_STATUS.md) · [Final audit](docs/audit/FINAL_PROJECT_AUDIT.md)
 
-## 🛠 Hướng dẫn chạy bước đầu
-Cài đặt môi trường:
+## Layout
+
+|Path|Purpose|
+|---|---|
+|config/|Pinned contributor commits, dated membership evidence, core, full and smoke JSON configurations|
+|scripts/|Snapshot materialization, supplementary acquisition, isolated data rebuild, replay comparisons and traceability|
+|src/vnresearch/|Production CLI, input checks, features, states, fits, evaluation, portfolio accounting, verification and publication|
+|qc/|DATA v1.0 hash manifest, coverage, issues, inventories and acceptance gate|
+|docs/audit/|Protocol, provenance, scientific review, execution logs and completion matrices|
+|tests/ and dashboard/|Acceptance suite and read-only Streamlit viewer|
+|data/ and quant_research_data/|Private inputs, snapshot trees, processed tables and research panel|
+|outputs/|Local annual models, designs, predictions, SHAP values, trade ledgers, metrics and manifests|
+|reports/full/ and slides/full/|Generated paper, presentation, tables, figures and publication hashes|
+
+The root planning documents retain the original scope. The legacy files src/data_loader.py, src/features.py and config/config.yaml belong to the initial demonstration. The research CLI never imports their mock data.
+
+## Environment
+
+Run in the repository root on the integration branch. The verified environment used Ubuntu 24.04 and Python 3.12.3. An existing environment matching the lock can be reused. For a fresh installation use the following commands.
+
 ```bash
-pip install -r requirements.txt
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.lock
+python -m pip check
 ```
 
-Sinh dữ liệu Mock và tạo Features:
+Full publication requires Pandoc, XeLaTeX with Beamer, Latin Modern, Lato and DejaVu fonts. The Ubuntu packages include pandoc, texlive-xetex, texlive-latex-extra, texlive-fonts-recommended, fonts-lato and fonts-dejavu-core. Numerical experiments can run independently of PDF compilation. The CLI limits numerical thread pools for deterministic runs. Load model files only from a trusted local run.
+
+## Authorized inputs and QC
+
+Obtain access to the original Git remote and pinned trees through the project maintainers. Obtain permission for the Alpha export through its licensed provider and the team data custodian. The local copy requires the exact 104 files under quant_research_data/ including _transition_fixes.csv. The contributor snapshot alone lacks that fix file. Restore 367 cached responses under data/raw_external/cafef/ from the authorized study archive. No credentials, raw payloads or fitted models are distributed here. The 936 expected input paths and checksums are in [the manifest](qc/DATA_v1.0.json).
+
+On a fresh checkout fetch the pinned objects if absent, then materialize the verified trees.
+
 ```bash
-python src/data_loader.py
-python src/features.py
+git fetch --all --tags
+python scripts/snapshot.py
+python scripts/check_freeze.py
 ```
+
+The last command rebuilds on temporary copies and compares the complete manifest. With exact inputs **only in a fresh working copy** populate the missing local processed files and event audit. These commands write derived data and QC. The final digest must equal the pinned one.
+
+```bash
+python -m src.vnresearch audit-data
+python -m src.vnresearch freeze-data
+echo 'f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16  qc/DATA_v1.0.json' | sha256sum -c -
+```
+
+In the existing verified workspace use the read-only gate check below. No refreeze is needed.
+
+```bash
+python -c 'from src.vnresearch.data import check_gate; print(check_gate())'
+```
+
+DATA v1.0 is **PASS_WITH_LIMITATIONS**. See [dictionary](docs/DATA_DICTIONARY.md), [lineage](docs/DATA_LINEAGE.md) and [remaining risks](docs/audit/REMAINING_LIMITATIONS.md). Public re-downloads may change vintages and timestamps. For a future dataset use an isolated workspace and separate version before running `python scripts/supplement.py index probe repair market vn30`. Preserve the original archive. Different inputs cannot reproduce this freeze.
+
+## Run the study
+
+To rebuild in a fresh checkout, after the gate passes use these commands in order. Each refit bypasses model caches. The smoke subset is a short 2024 software check. Core compares M0 and M2. Full adds controls, momentum, secondary learners, alternative states and robustness experiments.
+
+```bash
+python -m src.vnresearch run-robustness --config smoke --refit
+python -m src.vnresearch run-robustness --config core --refit
+python -m src.vnresearch run-robustness --config full --refit
+python -m src.vnresearch verify-results --config core
+python -m src.vnresearch verify-results --config full
+python -m src.vnresearch generate-report --config full
+python scripts/check_publication.py
+python -m pytest -v tests data/snapshots/Trung/tests
+python scripts/trace.py
+```
+
+The defaults populate outputs/clean-smoke, outputs/clean-core and outputs/replay-full. The dashboard and integration tests use these names. Publication runs numerical verification first and rebuilds the table inputs, exploratory fill stress, 320 dpi PNG and vector PDF figures, Markdown sources and both PDFs. Edit src/vnresearch/manuscript.py for persistent text changes. Publication paths are shared per configuration. Regenerating replaces derived publication products.
+
+To preserve existing experiment directories on this workstation, use fresh names. The following example also checks the archived original runs when outputs/full is available.
+
+```bash
+python -m src.vnresearch run-robustness --config core --output review-core --refit
+python -m src.vnresearch run-robustness --config full --output review-full --refit
+python -m src.vnresearch verify-results --config full --output review-full
+python scripts/replay_check.py --core outputs/review-core --full outputs/review-full
+python scripts/check_publication.py outputs/review-full
+```
+
+For the combined snapshot check, fit, verification and publication command use `python -m src.vnresearch run-all --config full --output review-all --refit`. To create just EDA use `python -m src.vnresearch run-eda --config full --output review-eda`. Always give partial stages their own output directory, since each stage writes its own run.json. See `python -m src.vnresearch --help` for stage names. The original interrupted outputs/full is reserved. Comparison to that historical run is optional for a new checkout.
+
+## Explore the results
+
+```bash
+python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.headless true
+```
+
+Open the local URL printed by Streamlit. Choose a verified experiment and one of Regime Monitor, Stock Ranking, Explainability, Portfolio or Diagnostics. Date, strategy, state, model and cost filters depend on the page. Missing runs produce a warning.
+
+## Interpretation and review
+
+The adjusted return proxy cannot establish investor total returns. The universe, missing bars, historical actions and executable prices remain imperfect. The apparent Sharpe advantage over M0 changes sign if 2022 is omitted. Fundamentals, valuation, broad-universe validation and strict macro vintages require additional original evidence. Only lagged market-level flow and selected external series were tested as exploratory extensions.
+
+[Reproduction evidence](docs/audit/REPRODUCIBILITY_REPORT.md) · [Validity review](docs/audit/SCIENTIFIC_VALIDITY_REPORT.md) · [Requirements](docs/audit/REQUIREMENTS_TRACEABILITY.csv) · [Experiment register](docs/audit/EXPERIMENT_COMPLETION_MATRIX.csv) · [Decisions](docs/audit/DECISION_LOG.md)

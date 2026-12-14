@@ -1,0 +1,10 @@
+model,group,mean_abs_group_sum
+global,Liquidity,0.0063001104
+global,Price,0.0026611888
+global,Risk,0.0066164886
+global,Technical,0.0019108966
+soft,Liquidity,0.004239215
+soft,Price,0.0019493973
+soft,Regime,0.019562282
+soft,Risk,0.0050802226
+soft,Technical,0.0013990792
