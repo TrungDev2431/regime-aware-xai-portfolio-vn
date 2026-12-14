@@ -4,11 +4,21 @@ Does adding estimated market states improve cross-sectional rankings and net por
 
 **Result.** Adding GMM probabilities to stock-only XGBoost increased mean monthly Rank IC by 0.0341 and net Sharpe by 0.0649 in this sample. Both paired 95% intervals include zero. Adding probabilities to raw market controls changed IC by just 0.0022. Momentum earned the highest net Sharpe among those five comparisons.
 
+## Integrated edition · 15 December 2026
+
+[Paper](reports/scope/report.pdf) · [Manuscript](reports/scope/report.md) · [Slides](slides/scope/presentation.pdf) · [Editable deck](slides/scope/presentation.md) · [Figures](reports/scope/figures) · [Paired results](docs/audit/scope/contrasts.csv) · [Acceptance audit](docs/audit/scope/FINAL_PROJECT_AUDIT.md)
+
+The study now covers **53 scoring configurations, 103 portfolio paths and 94 passing tests**. With all 23 market controls, adding regime probabilities reduced mean Rank IC. The 2023 HMM initialization changed the ordering of net Sharpe. Only one of four assumed reporting delays favored regime-aware Sharpe over matched global. Revisions remain unresolved. See the [scientific assessment](docs/audit/scope/SCIENTIFIC_VALIDITY_REPORT.md) and [missing-file request](docs/audit/scope/MISSING_FILE_REQUEST.csv).
+
+Select **Extended comparisons** in Streamlit for the combined results. The five original pages use the selected baseline run. Follow the [extension replay instructions](docs/audit/scope/REPRODUCIBILITY_REPORT.md) after the original run instructions below. The full configuration describes the original executable matrix. Full Research remains partially blocked.
+
+## Original DATA v1.0 edition
+
 [Paper](reports/full/report.pdf) · [Editable manuscript](reports/full/report.md) · [Slides](slides/full/presentation.pdf) · [Editable deck](slides/full/presentation.md) · [Figures](reports/full/figures) · [Tables](reports/full/tables) · [Project status](docs/PROJECT_STATUS.md) · [Final audit](docs/audit/FINAL_PROJECT_AUDIT.md)
 
 ## Contributor audit and exploratory extension
 
-The [updated scope report](docs/audit/FULL_SCOPE_COMPLETION_REPORT.md) documents actual contributor usage, new DATA v1.1 controls, matched comparisons and exact replay commands. The paper, talk and dashboard above cover the preserved DATA v1.0 experiments. The full configuration names the original executable matrix. Fundamental, valuation and broad-universe experiments remain blocked. See [dataset usage](docs/audit/DATASET_UTILIZATION_MATRIX.csv), [model features](docs/audit/MODEL_FEATURE_USAGE_MATRIX.csv) and [portfolio usage](docs/audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv).
+The [updated scope report](docs/audit/FULL_SCOPE_COMPLETION_REPORT.md) documents actual contributor usage, new DATA v1.1 controls, matched comparisons and exact replay commands. This earlier checkpoint predates the assumed-delay tests. Strict fundamental, valuation and broad-universe experiments remain blocked. See [dataset usage](docs/audit/DATASET_UTILIZATION_MATRIX.csv), [model features](docs/audit/MODEL_FEATURE_USAGE_MATRIX.csv) and [portfolio usage](docs/audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv).
 
 ## Layout
 

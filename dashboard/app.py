@@ -1,8 +1,9 @@
 """Read-only local research viewer."""
 
-from pathlib import Path
-import json
 import hashlib
+import json
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 
@@ -11,8 +12,64 @@ st.title("VN30  /  Historical research")
 st.caption(
     "2018–2024 • End-of-day data • Simulated portfolios • No live signals or investment recommendations"
 )
-pages = ["Regime Monitor", "Stock Ranking", "Explainability", "Portfolio", "Diagnostics"]
+pages = [
+    "Regime Monitor",
+    "Stock Ranking",
+    "Explainability",
+    "Portfolio",
+    "Diagnostics",
+    "Extended comparisons",
+]
 page = st.sidebar.radio("Analysis", pages)
+if page == "Extended comparisons":
+    st.header(page)
+    st.caption("Fixed audited runs • 2021–2024 • Top five at 20 bp for paired comparisons")
+    root = Path("docs/audit/scope")
+    publication = Path("reports/scope/publication.json")
+    if not publication.exists():
+        st.warning("Missing comparison publication. See the README.")
+        st.stop()
+    hashes = json.loads(publication.read_text())
+
+    def audited(name):
+        path = root / (name + ".csv")
+        if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != hashes.get(
+            str(path)
+        ):
+            st.warning("Missing or changed comparison table. Verify and regenerate the publication.")
+            st.stop()
+        return pd.read_csv(path)
+
+    st.warning(
+        "Accounting delays are assumptions. Revisions may bias every lag. The expanded HMM has a 2023 convergence warning."
+    )
+    contrast = audited("contrasts")
+    label = st.selectbox("Comparison", ["Regime inputs", "Accounting delay", "HMM initialization"])
+    lag = contrast.model.str.startswith("lag")
+    alt = contrast.model.str.startswith("alt")
+    selected = contrast[
+        {"Regime inputs": ~(lag | alt), "Accounting delay": lag, "HMM initialization": alt}[label]
+    ]
+    st.caption(
+        "Changes equal model minus reference. Intervals are paired 95% block estimates without multiple-testing correction. Omit23 excludes 2023 without refitting."
+    )
+    st.dataframe(selected, hide_index=True)
+    if label == "Accounting delay":
+        st.dataframe(audited("coverage"), hide_index=True)
+    if label == "HMM initialization":
+        st.dataframe(audited("hmm"), hide_index=True)
+    with st.expander("Annual attribution and state occupancy"):
+        st.caption(
+            "Centered contributions remove each date’s cross-sectional mean. Occupancy counts sessions by most probable state."
+        )
+        st.dataframe(audited("tree_diagnostics"), hide_index=True)
+        st.dataframe(audited("overlap"), hide_index=True)
+        st.dataframe(audited("stability"), hide_index=True)
+    with st.expander("All scoring configurations and portfolio paths"):
+        st.dataframe(audited("MODEL_FEATURE_USAGE_MATRIX"), hide_index=True)
+        st.dataframe(audited("PORTFOLIO_EXPERIMENT_USAGE_MATRIX"), hide_index=True)
+    st.stop()
+
 source = st.sidebar.selectbox("Experiment", ["replay-full", "clean-core", "clean-smoke"])
 out = Path("outputs") / source
 

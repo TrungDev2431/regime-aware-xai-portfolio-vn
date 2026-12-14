@@ -40,3 +40,4 @@ reports/smoke/
 slides/core/
 slides/smoke/
 !reports/full/tables/*.csv
+!docs/audit/scope/*.csv

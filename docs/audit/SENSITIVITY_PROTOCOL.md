@@ -1,0 +1,8 @@
+# Supplemental analysis rules · 15 December 2026
+
+All comparisons are exploratory, conditional on outcomes already observed in v1.0 and v1.1. Freeze these choices before the supplemental fits.
+
+* Retain the 20-session primary comparison, learner settings, purges, calendar, universe and trading rules. Use dated historical stock features with and without the original GMM3 probabilities. Append quarterly profit/assets, liabilities/assets, log assets and four-quarter asset growth. Require positive assets and an accounting residual within 0.1% of assets, with consistent periods. Use prior same-quarter assets for growth. Skip equity-price multiples and cross-template cash-flow ratios. Keep missing observations and apply fold medians.
+* Use each quarter strictly after period end plus 60, 90, 120 or 180 calendar days. Expire after 120 days from assumed availability. Never select a preferred delay. These are revised-data sensitivity assumptions, without original publication evidence.
+* Examine the 2023 expanded HMM by continuing EM with the same prior, then independently try seed 7 with the original training window. Use the fixed alternative seed for a fold replacement stress regardless of its likelihood. Replace only 2023 filtered probabilities, including their use in 2024 training. Retain the original result. Report training likelihood, parameter movement and filtering validity.
+* Diagnose stock-only and all-input XGBoost with fold-specific native contributions, group interactions, split counts, state occupancy, cross-fitted overlap and year sensitivity. No hyperparameter search. Use aligned block intervals only as descriptive uncertainty.

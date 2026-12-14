@@ -1,0 +1,28 @@
+* integration/full-research-pipeline 8ed1df4 Trace contributor data through fitted models and verify matched DATA v1.1 market extensions
+  main                               5493220 [origin/main] Initial commit: Setup project structure, config, and data loader
+  remotes/origin/HEAD                -> origin/main
+  remotes/origin/Trung               1f430d1 feat(fundamental): Upgrade pipeline to v2.0 with true unadjusted prices, 54 VN30 tickers, YTD CashFlow TTM, clean HOSE calendar, and 42/42 tests
+  remotes/origin/hien                63315c7 Nguoi 3: Hoan tat pipeline lam sach External Data, Macro PIT, Foreign Flow, Rates va tong hop 39 External Market Features
+  remotes/origin/main                5493220 Initial commit: Setup project structure, config, and data loader
+  remotes/origin/qc                  374b590 Complete QC readiness and freeze gate
+History objects 961 archives []
+LFS pointers [] objects 0
+Unreachable 17
+8d31807876e9e0e6bc042892f37beb348ef4c9f6 15001 candidate archive False
+7d420e22eebda83cc1fc030ab672dce0d7db22c8 7071 candidate archive False
+be4b2aa83453a41cd805c95c0c6a7e8ffdda6c8e 5761 candidate archive False
+e7434653f00f26183e2375f3ae8704c17101e065 2143 candidate archive False
+22e5376aa676b519716c3061cf7e55a528af8d86 14192 candidate archive False
+40f5ed761cc39bb6590e380d525a76371127c461 7307 candidate archive False
+d16dc3b0989d84da706088427b9c3609bd5da031 41514 candidate archive False
+3286e02d18db2ab0e5abcc3cf2a8acd7b64a9991 1134058 candidate archive False
+661f6222665167d42223cee5c8fd2bd519eb4e1c 2327 candidate archive False
+Project archives []
+Parquet outside known inputs or derived folders []
+Parquet count 744
+available_date 8 ['data/snapshots/Trung/data/features/fundamental_features.parquet', 'data/snapshots/Trung/data/processed/BalanceSheet_standardized.parquet', 'data/snapshots/Trung/data/processed/CashFlow_standardized.parquet']
+effective_from 5 ['data/processed/stock_daily_core_clean.parquet', 'data/processed/universe_vn30_daily.parquet', 'data/research/research_panel_core.parquet']
+effective_to 1 ['data/snapshots/Trung/data/raw/universe/historical_membership.parquet']
+shares_outstanding 5 ['data/snapshots/Trung/data/features/fundamental_features.parquet', 'data/snapshots/Trung/data/processed/fundamental_features.parquet', 'data/snapshots/Trung/data/processed/fundamental_features_quarterly.parquet']
+Daily {'regulatory_lag': 87698} 86188 86188
+Market cap identity 0.0

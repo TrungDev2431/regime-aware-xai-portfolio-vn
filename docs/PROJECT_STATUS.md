@@ -1,5 +1,11 @@
 # Project status · 15 December 2026
 
+[Integrated acceptance audit](audit/scope/FINAL_PROJECT_AUDIT.md) · [Paper](../reports/scope/report.pdf) · [Slides](../slides/scope/presentation.pdf) · [Reproduction](audit/scope/REPRODUCIBILITY_REPORT.md)
+
+**Core verified with limitations. Full Research remains partially blocked.** The integrated edition covers 53 scores, 103 portfolio paths, ten new stress specifications and 94 passing tests. Both existing snapshots remain intact. The accounting tests assume release delays and retain vintage risk. The [recovery request](audit/scope/MISSING_FILE_REQUEST.csv) identifies the remaining inputs by owner.
+
+## Prior contributor checkpoint
+
 **Core verified with limitations. Full research partially blocked.** The [contributor audit](audit/BRANCH_INTEGRATION_VERIFICATION.md) confirmed selective local integration and no contributor merges. [DATA v1.1](../qc/DATA_v1.1.json) adds exploratory market features while preserving DATA v1.0. The [scope report](audit/FULL_SCOPE_COMPLETION_REPORT.md) records 43 scores, 93 distinct portfolio paths, 23 supplemental contrasts and 85 passing tests. The original report, presentation and dashboard remain scoped to v1.0.
 
 [Dataset utilization](audit/DATASET_UTILIZATION_MATRIX.csv) · [Model inputs](audit/MODEL_FEATURE_USAGE_MATRIX.csv) · [Portfolio mapping](audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv) · [Unused data](audit/UNUSED_DATA_REPORT.md)
