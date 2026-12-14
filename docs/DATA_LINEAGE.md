@@ -1,0 +1,9 @@
+# Lineage
+
+Use scripts/snapshot.py with the commits in config/sources.json. Alpha workspace files are identical to Trung/data/quant_research_data plus the local fixes CSV. Raw inputs remain in place. qc/DATA_v1.0.json records input, processing and product hashes. scripts/supplement.py caches the exact request URL, retrieval time and response payload from [CafeF](https://cafef.vn/du-lieu/lich-su-giao-dich-vnindex-1.chn). Branch files take priority over overlapping supplemental records after close agreement. Conflicting supplementary GVR volume is withheld.
+
+config/membership.csv links each semiannual interval to dated notices. The initial stub reverses the January 2018 exchange change. The roster includes ROS, absent from Alpha, with prices supplied by Trung. All sampled weights are checked against their effective rosters. No full weight reconstruction is asserted.
+
+VN30 dates define sessions. Use CafeF index closes with the index adjusted field for VN30 (the 1 February 2021 close field contradicts its own adjusted field and next reference). Ten missing pre-2021 VN30 marks use Alpha. Alpha VNINDEX has 115 flat zero-volume exchange sessions at the end. CafeF replaces this series. The missing 17 May 2024 observation uses the [FHSC daily bulletin](https://fhsc.com.vn/ban-tin-chung-khoan-ngay-17-05-2024) close and rounded matched value, with Alpha volume.
+
+MWG on 30 August 2021 has an uncorrected raw and adjusted break. The [issuer](https://mwg.vn/en), [dated warrant notice](https://www.vietcap.com.vn/quan-he-co-dong/cong-bo-thong-tin-dieu-chinh-chung-quyen-mwg) and [event history](https://inv-m.com/co-phieu/MWG) support a 2-for-1 entitlement of one new share per two held and 500 VND cash. Multiply the series from that day by 1.5 × prior close / (prior close − 500). This is a reference price convention. See factor_changes.csv for other observed vendor factor changes. Alpha fixes are checked independently, never stacked with CafeF.

@@ -1,0 +1,10 @@
+[project]
+name = "vnresearch"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.3,<3","numpy>=2,<2.3","pyarrow","scipy","scikit-learn","xgboost-cpu","lightgbm","hmmlearn","matplotlib","streamlit","tabulate","requests","pyyaml"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.ruff]
+line-length = 102

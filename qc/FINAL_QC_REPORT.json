@@ -1,0 +1,45 @@
+{
+  "accounting": {
+    "cap_disagreements": 0,
+    "date_source": {
+      "regulatory_lag": 1781
+    },
+    "fiscal_rows": 1781,
+    "valuation_early": 0,
+    "valuation_rows": 87698
+  },
+  "checks": {
+    "active_coverage": true,
+    "benchmarks": true,
+    "finite_prices": true,
+    "lags": true,
+    "market_state": true,
+    "membership": true,
+    "ranges": true,
+    "raw_unchanged": true,
+    "returns": true,
+    "shared_snapshot": true,
+    "time_range": true,
+    "unique": true,
+    "universe_calendar": true
+  },
+  "core": "PASS_WITH_LIMITATIONS",
+  "dates": 1748,
+  "eligible_rows": 50076,
+  "invalid_ranges": 153,
+  "members": 50,
+  "missing_member_quotes": 10,
+  "proxy_max_abs_member_return": 0.07277289836888334,
+  "sparse_weights": 1748,
+  "statuses": {
+    "expanded": "MISSING",
+    "foreign_market": "VERIFIED_WITH_LIMITATIONS",
+    "foreign_stock": "MISSING",
+    "full_weights": "INSUFFICIENT_COVERAGE",
+    "fundamental": "BLOCKED",
+    "macro_vintages": "MISSING",
+    "official_actions": "BLOCKED",
+    "sector_pit": "BLOCKED",
+    "valuation": "BLOCKED"
+  }
+}

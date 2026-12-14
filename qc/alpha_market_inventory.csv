@@ -1,0 +1,50 @@
+ticker,rows,available_start,available_end,missing_days,missing_pct,off_calendar,zero_volume,zero_value,negative,min_price,max_price,invalid,extreme,adjusted_rows,price_status,source
+ACB,1827,2018-01-01,2024-12-31,0,0.0,79,82,82,0,3.71,22.01,0,8,1819,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/acb.parquet
+BCM,1790,2018-02-21,2024-12-31,0,0.0,71,114,114,0,15.91,110.81,0,24,1766,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/bcm.parquet
+BID,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,11.79,46.96,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/bid.parquet
+BMP,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,30.06,163.52,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/bmp.parquet
+BVH,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,31.39,97.67,0,2,1824,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/bvh.parquet
+CII,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,8.32,47.9,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/cii.parquet
+CTD,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,25.18,207.21,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/ctd.parquet
+CTG,1826,2018-01-02,2024-12-31,0,0.0,78,79,79,0,7.53,26.15,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/ctg.parquet
+DHG,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,53.32,124.58,0,2,1824,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/dhg.parquet
+DPM,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,4.52,39.9,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/dpm.parquet
+EIB,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,11.97,29.33,0,2,1824,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/eib.parquet
+FPT,1826,2018-01-02,2024-12-31,0,0.0,78,80,80,0,12.18,137.17,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/fpt.parquet
+GAS,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,36.19,104.28,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/gas.parquet
+GMD,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,9.45,68.75,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/gmd.parquet
+GVR,1770,2018-03-21,2024-12-31,0,0.0,71,78,78,0,6.81,44.39,0,15,1755,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/gvr.parquet
+HDB,1823,2018-01-05,2024-12-31,0,0.0,78,78,78,0,3.99,20.95,0,1,1822,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/hdb.parquet
+HPG,1826,2018-01-02,2024-12-31,0,0.0,78,81,81,0,5.52,35.18,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/hpg.parquet
+HSG,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,2.31,31.39,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/hsg.parquet
+KBC,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,6.72,42.27,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/kbc.parquet
+KDC,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,10.6,71.7,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/kdc.parquet
+KDH,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,10.67,41.34,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/kdh.parquet
+MBB,1826,2018-01-02,2024-12-31,0,0.0,78,79,79,0,4.2,17.87,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/mbb.parquet
+MSN,1826,2018-01-02,2024-12-31,0,0.0,78,80,80,0,37.55,144.77,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/msn.parquet
+MWG,1826,2018-01-02,2024-12-31,0,0.0,78,80,80,0,21.71,95.8,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/mwg.parquet
+NT2,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,13.09,34.0,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/nt2.parquet
+NVL,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,7.8,73.26,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/nvl.parquet
+PDR,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,9.06,72.97,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/pdr.parquet
+PLX,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,22.95,78.86,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/plx.parquet
+PNJ,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,35.96,104.0,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/pnj.parquet
+POW,1781,2018-03-06,2024-12-31,0,0.0,71,80,80,0,5.32,16.9,0,2,1779,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/pow.parquet
+PVD,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,4.34,29.3,0,2,1824,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/pvd.parquet
+REE,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,15.04,67.0,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/ree.parquet
+SAB,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,49.41,125.01,0,2,1824,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/sab.parquet
+SBT,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,9.14,26.05,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/sbt.parquet
+SHB,1826,2018-01-02,2024-12-31,0,0.0,78,79,79,0,0.97,20.43,0,16,1810,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/shb.parquet
+SSB,985,2021-03-24,2024-12-31,0,0.0,39,39,39,0,10.34,26.73,0,1,984,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/ssb.parquet
+SSI,1826,2018-01-02,2024-12-31,0,0.0,78,81,81,0,3.99,38.1,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/ssi.parquet
+STB,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,7.12,37.55,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/stb.parquet
+TCB,1717,2018-06-04,2024-12-31,0,0.0,68,69,69,0,6.08,25.7,0,0,1717,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/tcb.parquet
+TCH,1826,2018-01-02,2024-12-31,0,0.0,78,193,193,0,4.39,33.09,0,3,1823,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/tch.parquet
+TPB,1749,2018-04-19,2024-12-31,0,0.0,71,71,71,0,4.88,22.18,0,1,1748,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/tpb.parquet
+VCB,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,20.79,68.73,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/vcb.parquet
+VHM,1729,2018-05-17,2024-12-31,0,0.0,68,71,71,0,34.0,89.83,0,2,1727,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vhm.parquet
+VIB,1826,2018-01-02,2024-12-31,0,0.0,78,83,83,0,4.4,28.04,0,6,1820,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vib.parquet
+VIC,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,17.04,65.53,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vic.parquet
+VJC,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,92.9,172.22,0,0,1826,vendor basis unknown,quant_research_data/01_stock_vn30_orig_unadjusted/vjc.parquet
+VNM,1826,2018-01-02,2024-12-31,0,0.0,78,79,79,0,62.27,201.11,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vnm.parquet
+VPB,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,5.93,27.36,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vpb.parquet
+VRE,1826,2018-01-02,2024-12-31,0,0.0,78,78,78,0,16.7,48.87,0,1,1825,empirical_adjusted,quant_research_data/01_stock_vn30_orig_unadjusted/vre.parquet

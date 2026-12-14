@@ -1,0 +1,5 @@
+statement_type,date_source,rows,tickers,duplicate,mismatch,invalid_dates,identities,bad,median_abs_cash_residual,shares
+bank,regulatory_lag,462,14,0,0,0,457,0,,458
+corporate,regulatory_lag,1253,38,0,0,0,1198,5,0.0,1214
+insurance,regulatory_lag,33,1,0,0,0,32,29,,13
+securities,regulatory_lag,33,1,0,0,0,33,1,,33

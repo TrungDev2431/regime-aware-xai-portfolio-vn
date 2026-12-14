@@ -1,3 +1,3 @@
 # Project status
 
-Integration checkpoint. Contributor trees pinned and inspected. Membership reconstructed from semiannual notices. No experiment authorized until independent price, calendar, adjustment and join checks pass.
+DATA v1.0 passed with limitations for a proxy-return study. Protocol fixed at 5501dda. Optional extensions remain gated separately.
