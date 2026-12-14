@@ -1,0 +1,8 @@
+{
+  "artifacts": {
+    "outputs/available/stress/design.parquet": "4b1f21195cebd8a5df3d3396050d412d4784521ddc456b514338bca7fe8e76bc",
+    "outputs/available/stress/panel.parquet": "c948b12df7c0bf2b0e0b755e29fb70c13b8027037e926e1e06264fa24c2f067f"
+  },
+  "parent": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+  "scope": "liquid20"
+}

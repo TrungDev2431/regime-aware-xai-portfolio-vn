@@ -1,0 +1,8 @@
+{
+  "artifacts": {
+    "outputs/available/design.parquet": "1bfd1538c228bb74c30bcfded06e05e68b05390626ed26edab1b1c9a60b0cd91",
+    "outputs/available/panel.parquet": "e3fe077ce7e90ad1c874e533f005743f459c59855917f5d9936461c0ac6b8eef"
+  },
+  "parent": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+  "scope": "available"
+}

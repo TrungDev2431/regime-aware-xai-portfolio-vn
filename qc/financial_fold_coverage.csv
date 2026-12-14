@@ -1,0 +1,327 @@
+ticker,year,split,rows,A_assets,A_leverage,B_assets,B_leverage
+ACB,2021,monthly score,5,0,0,0,0
+ACB,2021,other,103,0,0,0,0
+ACB,2022,monthly score,12,0,0,0,0
+ACB,2022,other,237,0,0,0,0
+ACB,2023,monthly score,12,0,0,0,0
+ACB,2023,other,237,0,0,0,0
+ACB,2024,monthly score,12,0,0,0,0
+ACB,2024,other,238,0,0,0,0
+BCM,2023,monthly score,11,0,0,0,0
+BCM,2023,other,219,0,0,0,0
+BCM,2024,monthly score,12,0,0,0,0
+BCM,2024,other,238,0,0,0,0
+BID,2019,initial train,106,0,0,0,0
+BID,2020,initial train,252,0,0,0,0
+BID,2021,monthly score,12,0,0,0,0
+BID,2021,other,238,0,0,0,0
+BID,2022,monthly score,12,0,0,0,0
+BID,2022,other,237,0,0,0,0
+BID,2023,monthly score,12,0,0,0,0
+BID,2023,other,237,0,0,0,0
+BID,2024,monthly score,12,0,0,0,0
+BID,2024,other,238,0,0,0,0
+BMP,2019,initial train,23,0,0,0,0
+BVH,2019,initial train,106,0,0,0,0
+BVH,2020,initial train,144,0,0,0,0
+BVH,2021,monthly score,11,0,0,0,0
+BVH,2021,other,219,0,0,0,0
+BVH,2022,monthly score,12,0,0,0,0
+BVH,2022,other,237,0,0,0,0
+BVH,2023,monthly score,12,0,0,0,0
+BVH,2023,other,237,0,0,0,0
+BVH,2024,monthly score,12,0,0,0,0
+BVH,2024,other,238,0,0,0,0
+CII,2019,initial train,144,0,0,0,0
+CTD,2019,initial train,250,0,0,0,0
+CTD,2020,initial train,144,0,0,0,0
+CTG,2019,initial train,250,0,0,0,0
+CTG,2020,initial train,252,0,0,0,0
+CTG,2021,monthly score,12,0,0,0,0
+CTG,2021,other,238,0,0,0,0
+CTG,2022,monthly score,12,0,0,0,0
+CTG,2022,other,237,0,0,0,0
+CTG,2023,monthly score,12,0,0,0,0
+CTG,2023,other,237,0,0,0,0
+CTG,2024,monthly score,12,0,0,0,0
+CTG,2024,other,238,0,0,0,0
+DHG,2019,initial train,144,0,0,0,0
+DPM,2019,initial train,250,0,0,0,0
+DPM,2020,initial train,17,0,0,0,0
+EIB,2019,initial train,227,0,0,0,0
+EIB,2020,initial train,224,0,0,0,0
+FPT,2019,initial train,250,0,0,0,0
+FPT,2020,initial train,224,81,81,0,0
+FPT,2021,monthly score,11,11,11,0,0
+FPT,2021,other,207,207,207,0,0
+FPT,2022,monthly score,12,12,12,0,0
+FPT,2022,other,237,237,237,0,0
+FPT,2023,monthly score,12,12,12,0,0
+FPT,2023,other,237,237,237,0,0
+FPT,2024,monthly score,12,12,12,0,0
+FPT,2024,other,238,223,223,0,0
+GAS,2019,initial train,250,0,0,0,0
+GAS,2020,initial train,252,0,0,0,0
+GAS,2021,monthly score,12,0,0,0,0
+GAS,2021,other,238,0,0,0,0
+GAS,2022,monthly score,12,0,0,0,0
+GAS,2022,other,237,0,0,0,0
+GAS,2023,monthly score,12,0,0,0,0
+GAS,2023,other,237,0,0,0,0
+GAS,2024,monthly score,12,0,0,0,0
+GAS,2024,other,238,0,0,0,0
+GMD,2019,initial train,250,0,0,0,0
+GMD,2020,initial train,17,0,0,0,0
+GVR,2021,monthly score,5,0,0,0,0
+GVR,2021,other,103,0,0,0,0
+GVR,2022,monthly score,12,0,0,0,0
+GVR,2022,other,237,0,0,0,0
+GVR,2023,monthly score,12,0,0,0,0
+GVR,2023,other,237,0,0,0,0
+GVR,2024,monthly score,12,0,0,0,0
+GVR,2024,other,238,0,0,0,0
+HDB,2019,initial train,227,0,0,0,0
+HDB,2020,initial train,224,0,0,0,0
+HDB,2021,monthly score,11,0,0,0,0
+HDB,2021,other,207,0,0,0,0
+HDB,2022,monthly score,12,0,0,0,0
+HDB,2022,other,237,0,0,0,0
+HDB,2023,monthly score,12,0,0,0,0
+HDB,2023,other,237,0,0,0,0
+HDB,2024,monthly score,12,0,0,0,0
+HDB,2024,other,238,0,0,0,0
+HPG,2019,initial train,250,0,0,250,250
+HPG,2020,initial train,192,0,0,192,192
+HPG,2021,monthly score,12,0,0,12,12
+HPG,2021,other,238,0,0,238,238
+HPG,2022,monthly score,12,0,0,9,9
+HPG,2022,other,237,0,0,167,167
+HPG,2023,monthly score,12,0,0,12,12
+HPG,2023,other,237,0,0,237,237
+HPG,2024,monthly score,12,0,0,12,12
+HPG,2024,other,238,0,0,238,238
+HSG,2019,initial train,23,0,0,0,0
+KDC,2019,initial train,23,0,0,0,0
+KDH,2020,initial train,108,0,0,0,0
+KDH,2021,monthly score,12,0,0,0,0
+KDH,2021,other,238,0,0,0,0
+KDH,2022,monthly score,12,0,0,0,0
+KDH,2022,other,237,0,0,0,0
+KDH,2023,monthly score,1,0,0,0,0
+KDH,2023,other,18,0,0,0,0
+MBB,2019,initial train,250,0,0,0,0
+MBB,2020,initial train,252,0,0,0,0
+MBB,2021,monthly score,12,0,0,0,0
+MBB,2021,other,238,0,0,0,0
+MBB,2022,monthly score,12,0,0,0,0
+MBB,2022,other,237,0,0,0,0
+MBB,2023,monthly score,12,0,0,0,0
+MBB,2023,other,237,0,0,0,0
+MBB,2024,monthly score,12,0,0,0,0
+MBB,2024,other,238,0,0,0,0
+MSN,2019,initial train,250,0,0,0,0
+MSN,2020,initial train,252,0,0,0,0
+MSN,2021,monthly score,12,0,0,0,0
+MSN,2021,other,238,0,0,0,0
+MSN,2022,monthly score,12,0,0,0,0
+MSN,2022,other,237,0,0,0,0
+MSN,2023,monthly score,12,0,0,0,0
+MSN,2023,other,237,0,0,0,0
+MSN,2024,monthly score,12,0,0,0,0
+MSN,2024,other,238,0,0,0,0
+MWG,2019,initial train,250,0,0,0,0
+MWG,2020,initial train,252,0,0,0,0
+MWG,2021,monthly score,12,0,0,0,0
+MWG,2021,other,238,0,0,0,0
+MWG,2022,monthly score,12,0,0,0,0
+MWG,2022,other,237,0,0,0,0
+MWG,2023,monthly score,12,0,0,0,0
+MWG,2023,other,237,0,0,0,0
+MWG,2024,monthly score,12,0,0,0,0
+MWG,2024,other,238,0,0,0,0
+NVL,2019,initial train,250,0,0,0,0
+NVL,2020,initial train,224,0,0,0,0
+NVL,2021,monthly score,8,0,0,0,0
+NVL,2021,other,156,0,0,0,0
+NVL,2022,monthly score,12,0,0,0,0
+NVL,2022,other,237,0,0,0,0
+NVL,2023,monthly score,7,0,0,0,0
+NVL,2023,other,139,0,0,0,0
+PDR,2021,monthly score,11,0,0,0,0
+PDR,2021,other,219,0,0,0,0
+PDR,2022,monthly score,12,0,0,0,0
+PDR,2022,other,237,0,0,0,0
+PDR,2023,monthly score,7,0,0,0,0
+PDR,2023,other,139,0,0,0,0
+PLX,2019,initial train,23,0,0,0,0
+PLX,2020,initial train,235,0,0,0,0
+PLX,2021,monthly score,12,0,0,0,0
+PLX,2021,other,238,0,0,0,0
+PLX,2022,monthly score,12,0,0,0,0
+PLX,2022,other,237,0,0,0,0
+PLX,2023,monthly score,12,0,0,0,0
+PLX,2023,other,237,0,0,0,0
+PLX,2024,monthly score,12,0,0,0,0
+PLX,2024,other,238,0,0,0,0
+PNJ,2019,initial train,250,0,0,0,0
+PNJ,2020,initial train,252,0,0,0,0
+PNJ,2021,monthly score,12,0,0,0,0
+PNJ,2021,other,238,0,0,0,0
+PNJ,2022,monthly score,7,0,0,0,0
+PNJ,2022,other,134,0,0,0,0
+POW,2020,initial train,235,0,0,0,0
+POW,2021,monthly score,12,0,0,0,0
+POW,2021,other,238,0,0,0,0
+POW,2022,monthly score,12,0,0,0,0
+POW,2022,other,237,0,0,0,0
+POW,2023,monthly score,12,0,0,0,0
+POW,2023,other,237,0,0,0,0
+POW,2024,monthly score,12,0,0,0,0
+POW,2024,other,238,0,0,0,0
+REE,2019,initial train,250,0,0,0,0
+REE,2020,initial train,252,0,0,0,0
+REE,2021,monthly score,7,0,0,0,0
+REE,2021,other,135,0,0,0,0
+ROS,2019,initial train,250,0,0,0,0
+ROS,2020,initial train,252,0,0,0,0
+ROS,2021,monthly score,1,0,0,0,0
+ROS,2021,other,19,0,0,0,0
+SAB,2019,initial train,250,0,0,0,0
+SAB,2020,initial train,252,0,0,0,0
+SAB,2021,monthly score,6,0,0,0,0
+SAB,2021,other,122,0,0,0,0
+SAB,2022,monthly score,12,0,0,0,0
+SAB,2022,other,237,0,0,0,0
+SAB,2023,monthly score,12,0,0,0,0
+SAB,2023,other,237,0,0,0,0
+SAB,2024,monthly score,12,0,0,0,0
+SAB,2024,other,238,0,0,0,0
+SBT,2019,initial train,250,0,0,0,0
+SBT,2020,initial train,252,0,0,0,0
+SBT,2021,monthly score,7,0,0,0,0
+SBT,2021,other,135,0,0,0,0
+SHB,2023,monthly score,5,0,0,0,0
+SHB,2023,other,98,0,0,0,0
+SHB,2024,monthly score,12,0,0,0,0
+SHB,2024,other,238,0,0,0,0
+SSB,2023,monthly score,5,0,0,0,0
+SSB,2023,other,98,0,0,0,0
+SSB,2024,monthly score,12,0,0,0,0
+SSB,2024,other,238,0,0,0,0
+SSI,2019,initial train,250,0,0,0,0
+SSI,2020,initial train,252,0,0,0,0
+SSI,2021,monthly score,12,0,0,0,0
+SSI,2021,other,238,0,0,0,0
+SSI,2022,monthly score,12,0,0,0,0
+SSI,2022,other,237,0,0,0,0
+SSI,2023,monthly score,12,0,0,0,0
+SSI,2023,other,237,0,0,0,0
+SSI,2024,monthly score,12,0,0,0,0
+SSI,2024,other,238,0,0,0,0
+STB,2019,initial train,250,0,0,0,0
+STB,2020,initial train,252,0,0,0,0
+STB,2021,monthly score,12,0,0,0,0
+STB,2021,other,238,0,0,0,0
+STB,2022,monthly score,12,0,0,0,0
+STB,2022,other,237,0,0,0,0
+STB,2023,monthly score,12,0,0,0,0
+STB,2023,other,237,0,0,0,0
+STB,2024,monthly score,12,0,0,0,0
+STB,2024,other,238,0,0,0,0
+TCB,2019,initial train,227,0,0,0,0
+TCB,2020,initial train,252,0,0,0,0
+TCB,2021,monthly score,12,0,0,0,0
+TCB,2021,other,238,0,0,0,0
+TCB,2022,monthly score,12,0,0,0,0
+TCB,2022,other,237,0,0,0,0
+TCB,2023,monthly score,12,0,0,0,0
+TCB,2023,other,237,0,0,0,0
+TCB,2024,monthly score,12,0,0,0,0
+TCB,2024,other,238,0,0,0,0
+TCH,2020,initial train,83,0,0,0,0
+TCH,2021,monthly score,5,0,0,0,0
+TCH,2021,other,102,0,0,0,0
+TPB,2021,monthly score,11,0,0,0,0
+TPB,2021,other,207,0,0,0,0
+TPB,2022,monthly score,12,0,0,0,0
+TPB,2022,other,237,0,0,0,0
+TPB,2023,monthly score,12,0,0,0,0
+TPB,2023,other,237,0,0,0,0
+TPB,2024,monthly score,12,0,0,0,0
+TPB,2024,other,238,0,0,0,0
+VCB,2019,initial train,250,0,0,0,0
+VCB,2020,initial train,252,0,0,0,0
+VCB,2021,monthly score,12,0,0,0,0
+VCB,2021,other,238,0,0,0,0
+VCB,2022,monthly score,12,0,0,0,0
+VCB,2022,other,237,0,0,0,0
+VCB,2023,monthly score,12,0,0,0,0
+VCB,2023,other,237,0,0,0,0
+VCB,2024,monthly score,12,0,0,0,0
+VCB,2024,other,238,0,0,0,0
+VHM,2019,initial train,227,0,0,0,0
+VHM,2020,initial train,252,0,0,0,0
+VHM,2021,monthly score,12,0,0,0,0
+VHM,2021,other,238,0,0,0,0
+VHM,2022,monthly score,12,0,0,0,0
+VHM,2022,other,237,0,0,0,0
+VHM,2023,monthly score,12,0,0,0,0
+VHM,2023,other,237,0,0,0,0
+VHM,2024,monthly score,12,0,0,0,0
+VHM,2024,other,238,0,0,0,0
+VIB,2022,monthly score,5,0,0,0,0
+VIB,2022,other,103,0,0,0,0
+VIB,2023,monthly score,12,0,0,0,0
+VIB,2023,other,237,0,0,0,0
+VIB,2024,monthly score,12,0,0,0,0
+VIB,2024,other,238,0,0,0,0
+VIC,2019,initial train,250,0,0,0,0
+VIC,2020,initial train,252,0,0,0,0
+VIC,2021,monthly score,12,0,0,0,0
+VIC,2021,other,238,0,0,0,0
+VIC,2022,monthly score,12,0,0,0,0
+VIC,2022,other,237,0,0,0,0
+VIC,2023,monthly score,12,0,0,0,0
+VIC,2023,other,237,0,0,0,0
+VIC,2024,monthly score,12,0,0,0,0
+VIC,2024,other,238,0,0,0,0
+VJC,2019,initial train,250,0,0,0,0
+VJC,2020,initial train,252,0,0,0,0
+VJC,2021,monthly score,12,0,0,0,0
+VJC,2021,other,238,0,0,0,0
+VJC,2022,monthly score,12,0,0,0,0
+VJC,2022,other,237,0,0,0,0
+VJC,2023,monthly score,12,0,0,0,0
+VJC,2023,other,237,0,0,0,0
+VJC,2024,monthly score,12,0,0,0,0
+VJC,2024,other,238,0,0,0,0
+VNM,2019,initial train,250,0,0,0,0
+VNM,2020,initial train,252,0,0,0,0
+VNM,2021,monthly score,12,0,0,0,0
+VNM,2021,other,238,0,0,0,0
+VNM,2022,monthly score,12,0,0,0,0
+VNM,2022,other,237,0,0,0,0
+VNM,2023,monthly score,12,0,0,0,0
+VNM,2023,other,237,0,0,0,0
+VNM,2024,monthly score,12,0,0,0,0
+VNM,2024,other,238,0,0,0,0
+VPB,2019,initial train,250,0,0,0,0
+VPB,2020,initial train,252,0,0,0,0
+VPB,2021,monthly score,12,0,0,0,0
+VPB,2021,other,238,0,0,0,0
+VPB,2022,monthly score,12,0,0,0,0
+VPB,2022,other,237,0,0,0,0
+VPB,2023,monthly score,12,0,0,0,0
+VPB,2023,other,237,0,0,0,0
+VPB,2024,monthly score,12,0,0,0,0
+VPB,2024,other,238,0,0,0,0
+VRE,2019,initial train,250,0,0,0,0
+VRE,2020,initial train,252,0,0,0,0
+VRE,2021,monthly score,12,0,0,0,0
+VRE,2021,other,238,0,0,0,0
+VRE,2022,monthly score,12,0,0,0,0
+VRE,2022,other,237,0,0,0,0
+VRE,2023,monthly score,12,0,0,0,0
+VRE,2023,other,237,0,0,0,0
+VRE,2024,monthly score,12,0,0,0,0
+VRE,2024,other,238,0,0,0,0

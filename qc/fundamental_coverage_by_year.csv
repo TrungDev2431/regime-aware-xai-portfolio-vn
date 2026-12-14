@@ -1,0 +1,11 @@
+year,split,rows,A_assets,A_leverage,B_assets,B_leverage
+2019,initial train,7500,0,0,250,250
+2020,initial train,7363,81,81,192,192
+2021,monthly score,351,11,11,12,12
+2021,other,6932,207,207,238,238
+2022,monthly score,360,12,12,9,9
+2022,other,7110,237,237,167,167
+2023,monthly score,360,12,12,12,12
+2023,other,7110,237,237,237,237
+2024,monthly score,360,12,12,12,12
+2024,other,7140,223,223,238,238

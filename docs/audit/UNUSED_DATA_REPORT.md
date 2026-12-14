@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Unused and restricted inputs
 
 The [per-file matrix](DATASET_UTILIZATION_MATRIX.csv) is the disposition register. The treatments below explain the scientific scope. Exclusions remain in the archive.

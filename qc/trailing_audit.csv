@@ -1,0 +1,1782 @@
+ticker,period,cfo_q,cfo_ttm,net_income_ttm,net_revenue_ttm
+ACB,2016Q4,both missing,both missing,both missing,both missing
+ACB,2017Q1,both missing,both missing,both missing,both missing
+ACB,2017Q2,both missing,both missing,both missing,both missing
+ACB,2017Q3,both missing,both missing,match,both missing
+ACB,2017Q4,both missing,both missing,match,both missing
+ACB,2018Q1,both missing,both missing,match,both missing
+ACB,2018Q2,both missing,both missing,match,both missing
+ACB,2018Q3,both missing,both missing,match,both missing
+ACB,2018Q4,both missing,both missing,match,both missing
+ACB,2019Q1,both missing,both missing,match,both missing
+ACB,2019Q2,both missing,both missing,match,both missing
+ACB,2019Q3,both missing,both missing,match,both missing
+ACB,2019Q4,both missing,both missing,match,both missing
+ACB,2020Q1,both missing,both missing,match,both missing
+ACB,2020Q2,both missing,both missing,match,both missing
+ACB,2020Q3,both missing,both missing,match,both missing
+ACB,2020Q4,both missing,both missing,match,both missing
+ACB,2021Q1,both missing,both missing,match,both missing
+ACB,2021Q2,both missing,both missing,match,both missing
+ACB,2021Q3,both missing,both missing,match,both missing
+ACB,2021Q4,both missing,both missing,match,both missing
+ACB,2022Q1,both missing,both missing,match,both missing
+ACB,2022Q2,both missing,both missing,match,both missing
+ACB,2022Q3,both missing,both missing,match,both missing
+ACB,2022Q4,both missing,both missing,match,both missing
+ACB,2023Q1,both missing,both missing,match,both missing
+ACB,2023Q2,both missing,both missing,match,both missing
+ACB,2023Q3,both missing,both missing,match,both missing
+ACB,2023Q4,both missing,both missing,match,both missing
+ACB,2024Q1,both missing,both missing,match,both missing
+ACB,2024Q2,both missing,both missing,match,both missing
+ACB,2024Q3,both missing,both missing,match,both missing
+ACB,2024Q4,both missing,both missing,match,both missing
+BCM,2016Q4,both missing,both missing,both missing,both missing
+BCM,2017Q1,both missing,both missing,both missing,both missing
+BCM,2017Q2,both missing,both missing,both missing,both missing
+BCM,2017Q3,both missing,both missing,both missing,both missing
+BCM,2017Q4,both missing,both missing,both missing,both missing
+BCM,2018Q1,match,both missing,both missing,both missing
+BCM,2018Q2,match,both missing,both missing,both missing
+BCM,2018Q3,match,both missing,both missing,both missing
+BCM,2018Q4,match,match,match,match
+BCM,2019Q1,match,match,match,match
+BCM,2019Q2,match,match,match,match
+BCM,2019Q3,match,match,match,match
+BCM,2019Q4,match,match,match,match
+BCM,2020Q1,match,match,match,match
+BCM,2020Q2,match,match,match,match
+BCM,2020Q3,match,match,match,match
+BCM,2020Q4,match,match,match,match
+BCM,2021Q1,match,match,match,match
+BCM,2021Q2,match,match,match,match
+BCM,2021Q3,match,match,match,match
+BCM,2021Q4,match,match,match,match
+BCM,2022Q1,match,match,match,match
+BCM,2022Q2,match,match,match,match
+BCM,2022Q3,match,match,match,match
+BCM,2022Q4,match,match,match,match
+BCM,2023Q1,match,match,match,match
+BCM,2023Q2,both missing,both missing,match,match
+BCM,2023Q3,both missing,both missing,match,match
+BCM,2023Q4,both missing,incomplete inputs,match,match
+BCM,2024Q1,match,incomplete inputs,match,match
+BCM,2024Q2,match,both missing,match,match
+BCM,2024Q3,match,both missing,match,match
+BCM,2024Q4,match,match,match,match
+BID,2016Q4,both missing,both missing,both missing,both missing
+BID,2017Q1,both missing,both missing,both missing,both missing
+BID,2017Q2,both missing,both missing,both missing,both missing
+BID,2017Q3,both missing,both missing,match,both missing
+BID,2017Q4,both missing,both missing,match,both missing
+BID,2018Q1,both missing,both missing,match,both missing
+BID,2018Q2,both missing,both missing,match,both missing
+BID,2018Q3,both missing,both missing,match,both missing
+BID,2018Q4,both missing,both missing,match,both missing
+BID,2019Q1,both missing,both missing,match,both missing
+BID,2019Q2,both missing,both missing,match,both missing
+BID,2019Q3,both missing,both missing,match,both missing
+BID,2019Q4,both missing,both missing,match,both missing
+BID,2020Q1,both missing,both missing,match,both missing
+BID,2020Q2,both missing,both missing,match,both missing
+BID,2020Q3,both missing,both missing,match,both missing
+BID,2020Q4,both missing,both missing,match,both missing
+BID,2021Q1,both missing,both missing,match,both missing
+BID,2021Q2,both missing,both missing,match,both missing
+BID,2021Q3,both missing,both missing,match,both missing
+BID,2021Q4,both missing,both missing,match,both missing
+BID,2022Q1,both missing,both missing,match,both missing
+BID,2022Q2,both missing,both missing,match,both missing
+BID,2022Q3,both missing,both missing,match,both missing
+BID,2022Q4,both missing,both missing,match,both missing
+BID,2023Q1,both missing,both missing,match,both missing
+BID,2023Q2,both missing,both missing,match,both missing
+BID,2023Q3,both missing,both missing,match,both missing
+BID,2023Q4,both missing,both missing,match,both missing
+BID,2024Q1,both missing,both missing,match,both missing
+BID,2024Q2,both missing,both missing,match,both missing
+BID,2024Q3,both missing,both missing,match,both missing
+BID,2024Q4,both missing,both missing,match,both missing
+BMP,2016Q4,both missing,incomplete inputs,both missing,both missing
+BMP,2017Q1,match,both missing,both missing,both missing
+BMP,2017Q2,match,both missing,both missing,both missing
+BMP,2017Q3,match,both missing,match,match
+BMP,2017Q4,match,match,match,match
+BMP,2018Q1,match,match,match,match
+BMP,2018Q2,match,match,match,match
+BMP,2018Q3,match,match,match,match
+BMP,2018Q4,match,match,match,match
+BMP,2019Q1,match,match,match,match
+BMP,2019Q2,match,match,match,match
+BMP,2019Q3,match,match,match,match
+BMP,2019Q4,match,match,match,match
+BMP,2020Q1,match,match,match,match
+BMP,2020Q2,match,match,match,match
+BMP,2020Q3,match,match,match,match
+BMP,2020Q4,match,match,match,match
+BMP,2021Q1,match,match,match,match
+BMP,2021Q2,match,match,match,match
+BMP,2021Q3,match,match,match,match
+BMP,2021Q4,match,match,match,match
+BMP,2022Q1,match,match,match,match
+BMP,2022Q2,match,match,match,match
+BMP,2022Q3,match,match,match,match
+BMP,2022Q4,match,match,match,match
+BMP,2023Q1,match,match,match,match
+BMP,2023Q2,match,match,match,match
+BMP,2023Q3,both missing,both missing,match,match
+BMP,2023Q4,both missing,incomplete inputs,match,match
+BMP,2024Q1,match,incomplete inputs,match,match
+BMP,2024Q2,match,incomplete inputs,match,match
+BMP,2024Q3,both missing,both missing,match,match
+BMP,2024Q4,both missing,both missing,match,match
+BVH,2016Q4,both missing,both missing,both missing,both missing
+BVH,2017Q1,both missing,both missing,both missing,both missing
+BVH,2017Q2,both missing,both missing,both missing,both missing
+BVH,2017Q3,both missing,both missing,match,both missing
+BVH,2017Q4,both missing,both missing,match,both missing
+BVH,2018Q1,both missing,both missing,match,both missing
+BVH,2018Q2,both missing,both missing,match,both missing
+BVH,2018Q3,both missing,both missing,match,both missing
+BVH,2018Q4,both missing,both missing,match,both missing
+BVH,2019Q1,both missing,both missing,match,both missing
+BVH,2019Q2,both missing,both missing,match,both missing
+BVH,2019Q3,both missing,both missing,match,both missing
+BVH,2019Q4,both missing,both missing,match,both missing
+BVH,2020Q1,both missing,both missing,match,both missing
+BVH,2020Q2,both missing,both missing,match,both missing
+BVH,2020Q3,both missing,both missing,match,both missing
+BVH,2020Q4,both missing,both missing,match,both missing
+BVH,2021Q1,both missing,both missing,match,both missing
+BVH,2021Q2,both missing,both missing,match,both missing
+BVH,2021Q3,both missing,both missing,match,both missing
+BVH,2021Q4,both missing,both missing,match,both missing
+BVH,2022Q1,both missing,both missing,match,both missing
+BVH,2022Q2,both missing,both missing,match,both missing
+BVH,2022Q3,both missing,both missing,match,both missing
+BVH,2022Q4,both missing,both missing,match,both missing
+BVH,2023Q1,both missing,both missing,match,both missing
+BVH,2023Q2,both missing,both missing,match,both missing
+BVH,2023Q3,both missing,both missing,match,both missing
+BVH,2023Q4,both missing,both missing,match,both missing
+BVH,2024Q1,both missing,both missing,match,both missing
+BVH,2024Q2,both missing,both missing,match,both missing
+BVH,2024Q3,both missing,both missing,match,both missing
+BVH,2024Q4,both missing,both missing,both missing,both missing
+CII,2016Q4,both missing,incomplete inputs,both missing,both missing
+CII,2017Q1,match,both missing,both missing,both missing
+CII,2017Q2,match,both missing,both missing,both missing
+CII,2017Q3,match,both missing,match,match
+CII,2017Q4,match,match,match,match
+CII,2018Q1,match,match,match,match
+CII,2018Q2,match,match,match,match
+CII,2018Q3,match,match,match,match
+CII,2018Q4,match,match,match,match
+CII,2019Q1,match,match,match,match
+CII,2019Q2,match,match,match,match
+CII,2019Q3,match,match,match,match
+CII,2019Q4,match,match,match,match
+CII,2020Q1,match,match,match,match
+CII,2020Q2,match,match,match,match
+CII,2020Q3,match,match,match,match
+CII,2020Q4,match,match,match,match
+CII,2021Q1,match,match,match,match
+CII,2021Q2,both missing,both missing,match,match
+CII,2021Q3,both missing,incomplete inputs,match,match
+CII,2021Q4,match,incomplete inputs,match,match
+CII,2022Q1,match,incomplete inputs,match,match
+CII,2022Q2,match,both missing,match,match
+CII,2022Q3,match,match,match,match
+CII,2022Q4,match,match,match,match
+CII,2023Q1,match,match,match,match
+CII,2023Q2,match,match,match,match
+CII,2023Q3,both missing,both missing,match,match
+CII,2023Q4,both missing,incomplete inputs,match,match
+CII,2024Q1,match,incomplete inputs,match,match
+CII,2024Q2,both missing,both missing,match,match
+CII,2024Q3,both missing,both missing,match,match
+CII,2024Q4,match,incomplete inputs,match,match
+CTD,2016Q4,both missing,incomplete inputs,both missing,both missing
+CTD,2017Q1,match,both missing,both missing,both missing
+CTD,2017Q2,match,both missing,both missing,both missing
+CTD,2017Q3,match,both missing,match,match
+CTD,2017Q4,match,match,match,match
+CTD,2018Q1,match,match,match,match
+CTD,2018Q2,match,match,match,match
+CTD,2018Q3,match,match,match,match
+CTD,2018Q4,match,match,match,match
+CTD,2019Q1,match,match,match,match
+CTD,2019Q2,match,match,match,match
+CTD,2019Q3,match,match,match,match
+CTD,2019Q4,match,match,match,match
+CTD,2020Q1,match,match,match,match
+CTD,2020Q2,match,match,match,match
+CTD,2020Q3,match,match,match,match
+CTD,2020Q4,match,match,match,match
+CTD,2021Q1,match,match,match,match
+CTD,2021Q2,match,match,match,match
+CTD,2021Q3,match,match,match,match
+CTD,2021Q4,match,match,match,match
+CTD,2022Q1,match,match,match,match
+CTD,2022Q2,match,match,match,match
+CTD,2022Q3,match,match,match,match
+CTD,2022Q4,match,match,match,match
+CTD,2023Q1,match,match,match,match
+CTD,2023Q2,match,match,match,match
+CTD,2023Q3,both missing,both missing,both missing,both missing
+CTD,2023Q4,both missing,both missing,both missing,both missing
+CTD,2024Q1,both missing,both missing,both missing,both missing
+CTD,2024Q2,both missing,both missing,both missing,both missing
+CTD,2024Q3,match,both missing,both missing,both missing
+CTD,2024Q4,match,incomplete inputs,match,match
+CTG,2016Q4,both missing,both missing,both missing,both missing
+CTG,2017Q1,both missing,both missing,both missing,both missing
+CTG,2017Q2,both missing,both missing,both missing,both missing
+CTG,2017Q3,both missing,both missing,match,both missing
+CTG,2017Q4,both missing,both missing,match,both missing
+CTG,2018Q1,both missing,both missing,match,both missing
+CTG,2018Q2,both missing,both missing,match,both missing
+CTG,2018Q3,both missing,both missing,match,both missing
+CTG,2018Q4,both missing,both missing,match,both missing
+CTG,2019Q1,both missing,both missing,match,both missing
+CTG,2019Q2,both missing,both missing,match,both missing
+CTG,2019Q3,both missing,both missing,match,both missing
+CTG,2019Q4,both missing,both missing,match,both missing
+CTG,2020Q1,both missing,both missing,match,both missing
+CTG,2020Q2,both missing,both missing,match,both missing
+CTG,2020Q3,both missing,both missing,match,both missing
+CTG,2020Q4,both missing,both missing,match,both missing
+CTG,2021Q1,both missing,both missing,match,both missing
+CTG,2021Q2,both missing,both missing,match,both missing
+CTG,2021Q3,both missing,both missing,match,both missing
+CTG,2021Q4,both missing,both missing,match,both missing
+CTG,2022Q1,both missing,both missing,match,both missing
+CTG,2022Q2,both missing,both missing,match,both missing
+CTG,2022Q3,both missing,both missing,match,both missing
+CTG,2022Q4,both missing,both missing,match,both missing
+CTG,2023Q1,both missing,both missing,match,both missing
+CTG,2023Q2,both missing,both missing,match,both missing
+CTG,2023Q3,both missing,both missing,match,both missing
+CTG,2023Q4,both missing,both missing,match,both missing
+CTG,2024Q1,both missing,both missing,match,both missing
+CTG,2024Q2,both missing,both missing,match,both missing
+CTG,2024Q3,both missing,both missing,match,both missing
+CTG,2024Q4,both missing,both missing,match,both missing
+DHG,2016Q4,both missing,incomplete inputs,both missing,both missing
+DHG,2017Q1,match,both missing,both missing,both missing
+DHG,2017Q2,match,both missing,both missing,both missing
+DHG,2017Q3,match,both missing,match,match
+DHG,2018Q1,match,both missing,both missing,both missing
+DHG,2018Q2,match,both missing,both missing,both missing
+DHG,2018Q3,match,both missing,both missing,both missing
+DHG,2018Q4,match,match,match,match
+DHG,2019Q1,match,match,match,match
+DHG,2019Q2,match,match,match,match
+DHG,2019Q3,match,match,match,match
+DHG,2019Q4,match,match,match,match
+DHG,2020Q1,match,match,match,match
+DHG,2020Q2,match,match,match,match
+DHG,2020Q3,match,match,match,match
+DHG,2020Q4,match,match,match,match
+DHG,2021Q1,match,match,match,match
+DHG,2021Q2,match,match,match,match
+DHG,2021Q3,match,match,match,match
+DHG,2021Q4,match,match,match,match
+DHG,2022Q1,match,match,match,match
+DHG,2022Q2,match,match,match,match
+DHG,2022Q3,match,match,match,match
+DHG,2022Q4,match,match,match,match
+DHG,2023Q1,match,match,match,match
+DHG,2023Q2,match,match,match,match
+DHG,2023Q3,both missing,both missing,match,match
+DHG,2023Q4,both missing,incomplete inputs,match,match
+DHG,2024Q1,match,incomplete inputs,match,match
+DHG,2024Q2,match,incomplete inputs,match,match
+DHG,2024Q3,both missing,both missing,match,match
+DHG,2024Q4,both missing,incomplete inputs,match,match
+DPM,2016Q4,both missing,incomplete inputs,both missing,both missing
+DPM,2017Q1,match,both missing,both missing,both missing
+DPM,2017Q2,match,both missing,both missing,both missing
+DPM,2017Q3,match,both missing,match,match
+DPM,2017Q4,match,match,match,match
+DPM,2018Q1,match,match,match,match
+DPM,2018Q2,match,match,match,match
+DPM,2018Q3,match,match,match,match
+DPM,2018Q4,match,match,match,match
+DPM,2019Q1,match,match,match,match
+DPM,2019Q2,match,match,match,match
+DPM,2019Q3,match,match,match,match
+DPM,2019Q4,match,match,match,match
+DPM,2020Q1,match,match,match,match
+DPM,2020Q2,match,match,match,match
+DPM,2020Q3,match,match,match,match
+DPM,2020Q4,match,match,match,match
+DPM,2021Q1,match,match,match,match
+DPM,2021Q2,match,match,match,match
+DPM,2021Q3,match,match,match,match
+DPM,2021Q4,match,match,match,match
+DPM,2022Q1,match,match,match,match
+DPM,2022Q2,match,match,match,match
+DPM,2022Q3,match,match,match,match
+DPM,2022Q4,both missing,both missing,match,match
+DPM,2023Q1,match,both missing,match,match
+DPM,2023Q2,match,both missing,match,match
+DPM,2023Q3,both missing,both missing,match,match
+DPM,2023Q4,both missing,both missing,match,match
+DPM,2024Q1,match,both missing,match,match
+DPM,2024Q2,both missing,both missing,match,match
+DPM,2024Q3,both missing,both missing,match,match
+DPM,2024Q4,match,incomplete inputs,match,match
+EIB,2016Q4,both missing,both missing,both missing,both missing
+EIB,2017Q1,both missing,both missing,both missing,both missing
+EIB,2017Q2,both missing,both missing,both missing,both missing
+EIB,2017Q3,both missing,both missing,match,both missing
+EIB,2017Q4,both missing,both missing,match,both missing
+EIB,2018Q1,both missing,both missing,match,both missing
+EIB,2018Q2,both missing,both missing,match,both missing
+EIB,2018Q3,both missing,both missing,match,both missing
+EIB,2018Q4,both missing,both missing,match,both missing
+EIB,2019Q1,both missing,both missing,match,both missing
+EIB,2019Q2,both missing,both missing,match,both missing
+EIB,2019Q3,both missing,both missing,match,both missing
+EIB,2019Q4,both missing,both missing,match,both missing
+EIB,2020Q1,both missing,both missing,match,both missing
+EIB,2020Q2,both missing,both missing,match,both missing
+EIB,2020Q3,both missing,both missing,match,both missing
+EIB,2020Q4,both missing,both missing,match,both missing
+EIB,2021Q1,both missing,both missing,match,both missing
+EIB,2021Q2,both missing,both missing,match,both missing
+EIB,2021Q3,both missing,both missing,match,both missing
+EIB,2021Q4,both missing,both missing,match,both missing
+EIB,2022Q1,both missing,both missing,match,both missing
+EIB,2022Q2,both missing,both missing,match,both missing
+EIB,2022Q3,both missing,both missing,match,both missing
+EIB,2022Q4,both missing,both missing,match,both missing
+EIB,2023Q1,both missing,both missing,match,both missing
+EIB,2023Q2,both missing,both missing,match,both missing
+EIB,2023Q3,both missing,both missing,match,both missing
+EIB,2023Q4,both missing,both missing,match,both missing
+EIB,2024Q1,both missing,both missing,match,both missing
+EIB,2024Q2,both missing,both missing,match,both missing
+EIB,2024Q3,both missing,both missing,match,both missing
+EIB,2024Q4,both missing,both missing,match,both missing
+FLC,2016Q4,both missing,incomplete inputs,both missing,both missing
+FLC,2017Q1,match,both missing,both missing,both missing
+FLC,2017Q2,match,both missing,both missing,both missing
+FLC,2017Q3,match,both missing,match,match
+FLC,2017Q4,match,match,match,match
+FLC,2018Q1,match,match,match,match
+FLC,2018Q2,match,match,match,match
+FLC,2018Q3,match,match,match,match
+FLC,2018Q4,match,match,match,match
+FLC,2019Q1,match,match,match,match
+FLC,2019Q2,match,match,match,match
+FLC,2019Q3,match,match,match,match
+FLC,2019Q4,match,match,match,match
+FLC,2020Q1,match,match,match,match
+FLC,2020Q2,match,match,match,match
+FLC,2020Q3,match,match,match,match
+FLC,2020Q4,match,match,match,match
+FLC,2021Q1,match,match,match,match
+FLC,2021Q2,match,match,match,match
+FLC,2021Q3,match,match,match,match
+FLC,2021Q4,match,match,match,match
+FLC,2022Q1,match,match,match,match
+FLC,2022Q2,match,match,match,match
+FLC,2022Q3,match,match,match,match
+FLC,2022Q4,both missing,both missing,both missing,both missing
+FLC,2023Q1,both missing,both missing,both missing,both missing
+FLC,2023Q2,both missing,both missing,both missing,both missing
+FLC,2023Q3,both missing,both missing,both missing,both missing
+FLC,2023Q4,both missing,both missing,both missing,both missing
+FLC,2024Q1,both missing,both missing,both missing,both missing
+FLC,2024Q2,both missing,both missing,both missing,both missing
+FLC,2024Q3,both missing,both missing,both missing,both missing
+FLC,2024Q4,both missing,both missing,both missing,both missing
+FPT,2016Q4,both missing,incomplete inputs,both missing,both missing
+FPT,2017Q1,match,both missing,both missing,both missing
+FPT,2017Q2,both missing,both missing,both missing,both missing
+FPT,2017Q3,both missing,both missing,match,match
+FPT,2017Q4,match,incomplete inputs,match,match
+FPT,2018Q1,match,incomplete inputs,match,match
+FPT,2018Q2,match,both missing,match,match
+FPT,2018Q3,match,match,match,match
+FPT,2018Q4,match,match,match,match
+FPT,2019Q1,match,match,match,match
+FPT,2019Q2,match,match,match,match
+FPT,2019Q3,match,match,match,match
+FPT,2019Q4,match,match,match,match
+FPT,2020Q1,match,match,match,match
+FPT,2020Q2,match,match,match,match
+FPT,2020Q3,match,match,match,match
+FPT,2020Q4,match,match,match,match
+FPT,2021Q1,match,match,match,match
+FPT,2021Q2,match,match,match,match
+FPT,2021Q3,match,match,match,match
+FPT,2021Q4,match,match,match,match
+FPT,2022Q1,match,match,match,match
+FPT,2022Q2,match,match,match,match
+FPT,2022Q3,match,match,match,match
+FPT,2022Q4,match,match,match,match
+FPT,2023Q1,match,match,match,match
+FPT,2023Q2,match,match,match,match
+FPT,2023Q3,match,match,match,match
+FPT,2023Q4,match,match,match,match
+FPT,2024Q1,match,match,match,match
+FPT,2024Q2,both missing,both missing,match,match
+FPT,2024Q3,both missing,incomplete inputs,match,match
+FPT,2024Q4,match,incomplete inputs,match,match
+GAS,2016Q4,both missing,incomplete inputs,both missing,both missing
+GAS,2017Q1,match,both missing,both missing,both missing
+GAS,2017Q2,match,both missing,both missing,both missing
+GAS,2017Q3,match,both missing,match,match
+GAS,2017Q4,match,match,match,match
+GAS,2018Q1,match,match,match,match
+GAS,2018Q2,match,match,match,match
+GAS,2018Q3,match,match,match,match
+GAS,2018Q4,match,match,match,match
+GAS,2019Q1,match,match,match,match
+GAS,2019Q2,match,match,match,match
+GAS,2019Q3,match,match,match,match
+GAS,2019Q4,match,match,match,match
+GAS,2020Q1,match,match,match,match
+GAS,2020Q2,match,match,match,match
+GAS,2020Q3,match,match,match,match
+GAS,2020Q4,match,match,match,match
+GAS,2021Q1,match,match,match,match
+GAS,2021Q2,match,match,match,match
+GAS,2021Q3,match,match,match,match
+GAS,2021Q4,both missing,both missing,both missing,both missing
+GAS,2022Q1,match,both missing,both missing,both missing
+GAS,2022Q2,match,both missing,both missing,both missing
+GAS,2022Q3,match,both missing,both missing,both missing
+GAS,2022Q4,match,match,match,match
+GAS,2023Q1,match,match,match,match
+GAS,2023Q2,match,match,match,match
+GAS,2023Q3,match,match,match,match
+GAS,2023Q4,both missing,both missing,match,match
+GAS,2024Q1,match,both missing,match,match
+GAS,2024Q2,both missing,both missing,match,match
+GAS,2024Q3,both missing,both missing,match,match
+GAS,2024Q4,both missing,both missing,match,match
+GMD,2016Q4,both missing,incomplete inputs,both missing,both missing
+GMD,2017Q1,match,both missing,both missing,both missing
+GMD,2017Q2,match,both missing,both missing,both missing
+GMD,2017Q3,match,both missing,match,match
+GMD,2017Q4,match,match,match,match
+GMD,2018Q1,match,match,match,match
+GMD,2018Q2,match,match,match,match
+GMD,2018Q3,match,match,match,match
+GMD,2018Q4,match,match,match,match
+GMD,2019Q1,match,match,match,match
+GMD,2019Q2,match,match,match,match
+GMD,2019Q3,match,match,match,match
+GMD,2019Q4,match,match,match,match
+GMD,2020Q1,match,match,match,match
+GMD,2020Q2,match,match,match,match
+GMD,2020Q3,match,match,match,match
+GMD,2020Q4,match,match,match,match
+GMD,2021Q1,match,match,match,match
+GMD,2021Q2,match,match,match,match
+GMD,2021Q3,match,match,match,match
+GMD,2021Q4,match,match,match,match
+GMD,2022Q1,match,match,match,match
+GMD,2022Q2,match,match,match,match
+GMD,2022Q3,match,match,match,match
+GMD,2022Q4,match,match,match,match
+GMD,2023Q1,match,match,match,match
+GMD,2023Q2,match,match,match,match
+GMD,2023Q3,both missing,both missing,match,match
+GMD,2023Q4,both missing,incomplete inputs,match,match
+GMD,2024Q1,match,incomplete inputs,match,match
+GMD,2024Q2,match,incomplete inputs,match,match
+GMD,2024Q3,match,both missing,match,match
+GMD,2024Q4,match,match,match,match
+GVR,2016Q4,both missing,both missing,both missing,both missing
+GVR,2017Q1,both missing,both missing,both missing,both missing
+GVR,2017Q2,both missing,both missing,both missing,both missing
+GVR,2017Q3,both missing,both missing,both missing,both missing
+GVR,2017Q4,both missing,both missing,both missing,both missing
+GVR,2018Q1,both missing,both missing,both missing,both missing
+GVR,2018Q2,both missing,both missing,both missing,both missing
+GVR,2018Q3,both missing,both missing,both missing,both missing
+GVR,2018Q4,match,incomplete inputs,both missing,both missing
+GVR,2019Q1,match,both missing,both missing,both missing
+GVR,2019Q2,match,both missing,match,match
+GVR,2019Q3,match,match,match,match
+GVR,2019Q4,match,match,match,match
+GVR,2020Q1,match,match,match,match
+GVR,2020Q2,match,match,match,match
+GVR,2020Q3,match,match,match,match
+GVR,2020Q4,match,match,match,match
+GVR,2021Q1,match,match,match,match
+GVR,2021Q2,match,match,match,match
+GVR,2021Q3,match,match,match,match
+GVR,2021Q4,match,match,match,match
+GVR,2022Q1,match,match,match,match
+GVR,2022Q2,match,match,match,match
+GVR,2022Q3,match,match,match,match
+GVR,2022Q4,match,match,match,match
+GVR,2023Q1,match,match,match,match
+GVR,2023Q2,match,match,match,match
+GVR,2023Q3,both missing,both missing,match,match
+GVR,2023Q4,both missing,incomplete inputs,match,match
+GVR,2024Q1,match,incomplete inputs,match,match
+GVR,2024Q2,match,incomplete inputs,match,match
+GVR,2024Q3,match,both missing,match,match
+GVR,2024Q4,match,match,match,match
+HAG,2016Q4,both missing,incomplete inputs,both missing,both missing
+HAG,2017Q1,match,both missing,both missing,both missing
+HAG,2017Q2,match,both missing,both missing,both missing
+HAG,2017Q3,match,both missing,match,match
+HAG,2017Q4,match,match,match,match
+HAG,2018Q1,match,match,match,match
+HAG,2018Q2,match,match,match,match
+HAG,2018Q3,match,match,match,match
+HAG,2018Q4,match,match,match,match
+HAG,2019Q1,match,match,match,match
+HAG,2019Q2,match,match,match,match
+HAG,2019Q3,match,match,match,match
+HAG,2019Q4,match,match,match,match
+HAG,2020Q1,match,match,match,match
+HAG,2020Q2,match,match,match,match
+HAG,2020Q3,match,match,match,match
+HAG,2020Q4,match,match,match,match
+HAG,2021Q1,match,match,match,match
+HAG,2021Q2,match,match,match,match
+HAG,2021Q3,match,match,match,match
+HAG,2021Q4,match,match,match,match
+HAG,2022Q1,match,match,match,match
+HAG,2022Q2,match,match,match,match
+HAG,2022Q3,match,match,match,match
+HAG,2022Q4,match,match,match,match
+HAG,2023Q1,match,match,match,match
+HAG,2023Q2,match,match,match,match
+HAG,2023Q3,both missing,both missing,match,match
+HAG,2023Q4,both missing,incomplete inputs,match,match
+HAG,2024Q1,match,incomplete inputs,match,match
+HAG,2024Q2,match,incomplete inputs,match,match
+HAG,2024Q3,both missing,both missing,match,match
+HAG,2024Q4,both missing,incomplete inputs,match,match
+HDB,2016Q4,both missing,both missing,both missing,both missing
+HDB,2017Q1,both missing,both missing,both missing,both missing
+HDB,2017Q2,both missing,both missing,both missing,both missing
+HDB,2017Q3,both missing,both missing,both missing,both missing
+HDB,2017Q4,both missing,both missing,match,both missing
+HDB,2018Q1,both missing,both missing,match,both missing
+HDB,2018Q2,both missing,both missing,match,both missing
+HDB,2018Q3,both missing,both missing,match,both missing
+HDB,2018Q4,both missing,both missing,match,both missing
+HDB,2019Q1,both missing,both missing,match,both missing
+HDB,2019Q2,both missing,both missing,match,both missing
+HDB,2019Q3,both missing,both missing,match,both missing
+HDB,2019Q4,both missing,both missing,match,both missing
+HDB,2020Q1,both missing,both missing,match,both missing
+HDB,2020Q2,both missing,both missing,match,both missing
+HDB,2020Q3,both missing,both missing,match,both missing
+HDB,2020Q4,both missing,both missing,match,both missing
+HDB,2021Q1,both missing,both missing,match,both missing
+HDB,2021Q2,both missing,both missing,match,both missing
+HDB,2021Q3,both missing,both missing,match,both missing
+HDB,2021Q4,both missing,both missing,match,both missing
+HDB,2022Q1,both missing,both missing,match,both missing
+HDB,2022Q2,both missing,both missing,match,both missing
+HDB,2022Q3,both missing,both missing,match,both missing
+HDB,2022Q4,both missing,both missing,match,both missing
+HDB,2023Q1,both missing,both missing,match,both missing
+HDB,2023Q2,both missing,both missing,match,both missing
+HDB,2023Q3,both missing,both missing,match,both missing
+HDB,2023Q4,both missing,both missing,match,both missing
+HDB,2024Q1,both missing,both missing,match,both missing
+HDB,2024Q2,both missing,both missing,match,both missing
+HDB,2024Q3,both missing,both missing,match,both missing
+HDB,2024Q4,both missing,both missing,match,both missing
+HNG,2016Q4,both missing,incomplete inputs,both missing,both missing
+HNG,2017Q1,match,both missing,both missing,both missing
+HNG,2017Q2,match,both missing,both missing,both missing
+HNG,2017Q3,match,both missing,match,match
+HNG,2017Q4,match,match,match,match
+HNG,2018Q1,match,match,match,match
+HNG,2018Q2,match,match,match,match
+HNG,2018Q3,match,match,match,match
+HNG,2018Q4,match,match,match,match
+HNG,2019Q1,match,match,match,match
+HNG,2019Q2,match,match,match,match
+HNG,2019Q3,match,match,match,match
+HNG,2019Q4,both missing,both missing,match,match
+HNG,2020Q1,match,both missing,match,match
+HNG,2020Q2,match,both missing,match,match
+HNG,2020Q3,match,both missing,match,match
+HNG,2020Q4,match,match,match,match
+HNG,2021Q1,match,match,match,match
+HNG,2021Q2,match,match,match,match
+HNG,2021Q3,match,match,match,match
+HNG,2021Q4,match,match,match,match
+HNG,2022Q1,match,match,match,match
+HNG,2022Q2,match,match,match,match
+HNG,2022Q3,match,match,match,match
+HNG,2022Q4,match,match,match,match
+HNG,2023Q1,match,match,match,match
+HNG,2023Q2,match,match,match,match
+HNG,2023Q3,both missing,both missing,match,match
+HNG,2023Q4,both missing,incomplete inputs,match,match
+HNG,2024Q1,match,incomplete inputs,match,match
+HNG,2024Q2,match,incomplete inputs,match,match
+HNG,2024Q3,match,both missing,match,match
+HNG,2024Q4,match,match,match,match
+HPG,2016Q4,both missing,incomplete inputs,both missing,both missing
+HPG,2017Q1,match,both missing,both missing,both missing
+HPG,2017Q2,match,both missing,both missing,both missing
+HPG,2017Q3,match,both missing,match,match
+HPG,2017Q4,match,match,match,match
+HPG,2018Q1,match,match,match,match
+HPG,2018Q2,match,match,match,match
+HPG,2018Q3,match,match,match,match
+HPG,2018Q4,match,match,match,match
+HPG,2019Q1,match,match,match,match
+HPG,2019Q2,match,match,match,match
+HPG,2019Q3,match,match,match,match
+HPG,2019Q4,match,match,match,match
+HPG,2020Q1,match,match,match,match
+HPG,2020Q2,match,match,match,match
+HPG,2020Q3,match,match,match,match
+HPG,2020Q4,match,match,match,match
+HPG,2021Q1,match,match,match,match
+HPG,2021Q2,match,match,match,match
+HPG,2021Q3,match,match,match,match
+HPG,2021Q4,match,match,match,match
+HPG,2022Q1,match,match,match,match
+HPG,2022Q2,match,match,match,match
+HPG,2022Q3,match,match,match,match
+HPG,2022Q4,match,match,match,match
+HPG,2023Q1,match,match,match,match
+HPG,2023Q2,match,match,match,match
+HPG,2023Q3,both missing,both missing,match,match
+HPG,2023Q4,both missing,incomplete inputs,match,match
+HPG,2024Q1,match,incomplete inputs,match,match
+HPG,2024Q2,match,incomplete inputs,match,match
+HPG,2024Q3,both missing,both missing,match,match
+HPG,2024Q4,both missing,both missing,match,match
+HSG,2016Q4,both missing,incomplete inputs,both missing,both missing
+HSG,2017Q1,match,both missing,both missing,both missing
+HSG,2017Q2,match,both missing,both missing,both missing
+HSG,2017Q3,match,both missing,match,match
+HSG,2017Q4,match,match,match,match
+HSG,2018Q1,match,match,match,match
+HSG,2018Q2,match,match,match,match
+HSG,2018Q3,match,match,match,match
+HSG,2018Q4,match,match,match,match
+HSG,2019Q1,match,match,match,match
+HSG,2019Q2,match,match,match,match
+HSG,2019Q3,match,match,match,match
+HSG,2019Q4,match,match,match,match
+HSG,2020Q1,match,match,match,match
+HSG,2020Q2,match,match,match,match
+HSG,2020Q3,match,match,match,match
+HSG,2020Q4,match,match,match,match
+HSG,2021Q1,match,match,match,match
+HSG,2021Q2,both missing,both missing,match,match
+HSG,2021Q3,both missing,incomplete inputs,match,match
+HSG,2021Q4,match,incomplete inputs,match,match
+HSG,2022Q1,match,incomplete inputs,match,match
+HSG,2022Q2,match,both missing,match,match
+HSG,2022Q3,match,match,match,match
+HSG,2022Q4,match,match,match,match
+HSG,2023Q1,match,match,match,match
+HSG,2023Q2,match,match,match,match
+HSG,2023Q3,both missing,both missing,match,match
+HSG,2023Q4,both missing,both missing,both missing,both missing
+HSG,2024Q1,match,both missing,both missing,both missing
+HSG,2024Q2,both missing,both missing,both missing,both missing
+HSG,2024Q3,both missing,both missing,both missing,both missing
+HSG,2024Q4,match,incomplete inputs,match,match
+ITA,2016Q4,both missing,incomplete inputs,both missing,both missing
+ITA,2017Q1,match,both missing,both missing,both missing
+ITA,2017Q2,match,both missing,both missing,both missing
+ITA,2017Q3,match,both missing,match,match
+ITA,2017Q4,match,match,match,match
+ITA,2018Q1,match,match,match,match
+ITA,2018Q2,match,match,match,match
+ITA,2018Q3,match,match,match,match
+ITA,2018Q4,match,match,match,match
+ITA,2019Q1,match,match,match,match
+ITA,2019Q2,match,match,match,match
+ITA,2019Q3,match,match,match,match
+ITA,2019Q4,match,match,match,match
+ITA,2020Q1,match,match,match,match
+ITA,2020Q2,match,match,match,match
+ITA,2020Q3,match,match,match,match
+ITA,2020Q4,match,match,match,match
+ITA,2021Q1,match,match,match,match
+ITA,2021Q2,match,match,match,match
+ITA,2021Q3,match,match,match,match
+ITA,2021Q4,match,match,match,match
+ITA,2022Q1,match,match,match,match
+ITA,2022Q2,match,match,match,match
+ITA,2022Q3,match,match,match,match
+ITA,2022Q4,match,match,match,match
+ITA,2023Q1,match,match,match,match
+ITA,2023Q2,match,match,match,match
+ITA,2023Q3,both missing,both missing,match,match
+ITA,2023Q4,both missing,incomplete inputs,match,match
+ITA,2024Q1,match,incomplete inputs,match,match
+ITA,2024Q2,match,incomplete inputs,match,match
+ITA,2024Q3,match,both missing,match,match
+ITA,2024Q4,match,match,match,match
+KBC,2016Q4,both missing,incomplete inputs,both missing,both missing
+KBC,2017Q1,match,both missing,both missing,both missing
+KBC,2017Q2,match,both missing,both missing,both missing
+KBC,2017Q3,match,both missing,match,match
+KBC,2017Q4,match,match,match,match
+KBC,2018Q1,match,match,match,match
+KBC,2018Q2,match,match,match,match
+KBC,2018Q3,match,match,match,match
+KBC,2018Q4,match,match,match,match
+KBC,2019Q1,match,match,match,match
+KBC,2019Q2,match,match,match,match
+KBC,2019Q3,match,match,match,match
+KBC,2019Q4,match,match,match,match
+KBC,2020Q1,match,match,match,match
+KBC,2020Q2,match,match,match,match
+KBC,2020Q3,match,match,match,match
+KBC,2020Q4,match,match,match,match
+KBC,2021Q1,match,match,match,match
+KBC,2021Q2,match,match,match,match
+KBC,2021Q3,match,match,match,match
+KBC,2021Q4,match,match,match,match
+KBC,2022Q1,match,match,match,match
+KBC,2022Q2,match,match,match,match
+KBC,2022Q3,match,match,match,match
+KBC,2022Q4,match,match,match,match
+KBC,2023Q1,match,match,match,match
+KBC,2023Q2,match,match,match,match
+KBC,2023Q3,both missing,both missing,match,match
+KBC,2023Q4,both missing,incomplete inputs,match,match
+KBC,2024Q1,match,incomplete inputs,match,match
+KBC,2024Q2,both missing,both missing,match,match
+KBC,2024Q3,both missing,both missing,match,match
+KBC,2024Q4,match,incomplete inputs,match,match
+KDC,2016Q4,both missing,incomplete inputs,both missing,both missing
+KDC,2017Q1,match,both missing,both missing,both missing
+KDC,2017Q2,match,both missing,both missing,both missing
+KDC,2017Q3,match,both missing,match,match
+KDC,2017Q4,match,match,match,match
+KDC,2018Q1,match,match,match,match
+KDC,2018Q2,match,match,match,match
+KDC,2018Q3,match,match,match,match
+KDC,2018Q4,match,match,match,match
+KDC,2019Q1,match,match,match,match
+KDC,2019Q2,match,match,match,match
+KDC,2019Q3,match,match,match,match
+KDC,2019Q4,match,match,match,match
+KDC,2020Q1,match,match,match,match
+KDC,2020Q2,match,match,match,match
+KDC,2020Q3,match,match,match,match
+KDC,2020Q4,match,match,match,match
+KDC,2021Q1,match,match,match,match
+KDC,2021Q2,match,match,match,match
+KDC,2021Q3,match,match,match,match
+KDC,2021Q4,match,match,match,match
+KDC,2022Q1,match,match,match,match
+KDC,2022Q2,match,match,match,match
+KDC,2022Q3,match,match,match,match
+KDC,2022Q4,match,match,match,match
+KDC,2023Q1,match,match,match,match
+KDC,2023Q2,match,match,match,match
+KDC,2023Q3,both missing,both missing,match,match
+KDC,2023Q4,both missing,incomplete inputs,match,match
+KDC,2024Q1,match,incomplete inputs,match,match
+KDC,2024Q2,match,incomplete inputs,match,match
+KDC,2024Q3,match,both missing,match,match
+KDC,2024Q4,match,match,match,match
+KDH,2016Q4,both missing,incomplete inputs,both missing,both missing
+KDH,2017Q1,match,both missing,both missing,both missing
+KDH,2017Q2,match,both missing,both missing,both missing
+KDH,2017Q3,match,both missing,match,match
+KDH,2017Q4,match,match,match,match
+KDH,2018Q1,match,match,match,match
+KDH,2018Q2,match,match,match,match
+KDH,2018Q3,match,match,match,match
+KDH,2018Q4,match,match,match,match
+KDH,2019Q1,match,match,match,match
+KDH,2019Q2,match,match,match,match
+KDH,2019Q3,match,match,match,match
+KDH,2019Q4,match,match,match,match
+KDH,2020Q1,match,match,match,match
+KDH,2020Q2,match,match,match,match
+KDH,2020Q3,match,match,match,match
+KDH,2020Q4,match,match,match,match
+KDH,2021Q1,match,match,match,match
+KDH,2021Q2,match,match,match,match
+KDH,2021Q3,match,match,match,match
+KDH,2021Q4,match,match,match,match
+KDH,2022Q1,match,match,match,match
+KDH,2022Q2,match,match,match,match
+KDH,2022Q3,match,match,match,match
+KDH,2022Q4,match,match,match,match
+KDH,2023Q1,match,match,match,match
+KDH,2023Q2,match,match,match,match
+KDH,2023Q3,both missing,both missing,match,match
+KDH,2023Q4,both missing,incomplete inputs,match,match
+KDH,2024Q1,match,incomplete inputs,match,match
+KDH,2024Q2,both missing,both missing,match,match
+KDH,2024Q3,both missing,both missing,match,match
+KDH,2024Q4,both missing,both missing,match,match
+MBB,2016Q4,both missing,both missing,both missing,both missing
+MBB,2017Q1,both missing,both missing,both missing,both missing
+MBB,2017Q2,both missing,both missing,both missing,both missing
+MBB,2017Q3,both missing,both missing,match,both missing
+MBB,2017Q4,both missing,both missing,match,both missing
+MBB,2018Q1,both missing,both missing,match,both missing
+MBB,2018Q2,both missing,both missing,match,both missing
+MBB,2018Q3,both missing,both missing,match,both missing
+MBB,2018Q4,both missing,both missing,match,both missing
+MBB,2019Q1,both missing,both missing,match,both missing
+MBB,2019Q2,both missing,both missing,match,both missing
+MBB,2019Q3,both missing,both missing,match,both missing
+MBB,2019Q4,both missing,both missing,match,both missing
+MBB,2020Q1,both missing,both missing,match,both missing
+MBB,2020Q2,both missing,both missing,match,both missing
+MBB,2020Q3,both missing,both missing,match,both missing
+MBB,2020Q4,both missing,both missing,match,both missing
+MBB,2021Q1,both missing,both missing,match,both missing
+MBB,2021Q2,both missing,both missing,match,both missing
+MBB,2021Q3,both missing,both missing,match,both missing
+MBB,2021Q4,both missing,both missing,match,both missing
+MBB,2022Q1,both missing,both missing,match,both missing
+MBB,2022Q2,both missing,both missing,match,both missing
+MBB,2022Q3,both missing,both missing,match,both missing
+MBB,2022Q4,both missing,both missing,match,both missing
+MBB,2023Q1,both missing,both missing,match,both missing
+MBB,2023Q2,both missing,both missing,match,both missing
+MBB,2023Q3,both missing,both missing,match,both missing
+MBB,2023Q4,both missing,both missing,match,both missing
+MBB,2024Q1,both missing,both missing,match,both missing
+MBB,2024Q2,both missing,both missing,match,both missing
+MBB,2024Q3,both missing,both missing,match,both missing
+MBB,2024Q4,both missing,both missing,match,both missing
+MSN,2016Q4,both missing,incomplete inputs,both missing,both missing
+MSN,2017Q1,match,both missing,both missing,both missing
+MSN,2017Q2,match,both missing,both missing,both missing
+MSN,2017Q3,match,both missing,match,match
+MSN,2017Q4,match,match,match,match
+MSN,2018Q1,match,match,match,match
+MSN,2018Q2,match,match,match,match
+MSN,2018Q3,match,match,match,match
+MSN,2018Q4,match,match,match,match
+MSN,2019Q1,match,match,match,match
+MSN,2019Q2,match,match,match,match
+MSN,2019Q3,match,match,match,match
+MSN,2019Q4,match,match,match,match
+MSN,2020Q1,match,match,match,match
+MSN,2020Q2,match,match,match,match
+MSN,2020Q3,match,match,match,match
+MSN,2020Q4,match,match,match,match
+MSN,2021Q1,match,match,match,match
+MSN,2021Q2,match,match,match,match
+MSN,2021Q3,match,match,match,match
+MSN,2021Q4,match,match,match,match
+MSN,2022Q1,both missing,both missing,match,match
+MSN,2022Q2,both missing,incomplete inputs,match,match
+MSN,2022Q3,match,incomplete inputs,match,match
+MSN,2022Q4,match,incomplete inputs,match,match
+MSN,2023Q1,match,both missing,match,match
+MSN,2023Q2,match,match,match,match
+MSN,2023Q3,both missing,both missing,match,match
+MSN,2023Q4,both missing,incomplete inputs,match,match
+MSN,2024Q1,match,incomplete inputs,match,match
+MSN,2024Q2,both missing,both missing,match,match
+MSN,2024Q3,both missing,both missing,match,match
+MSN,2024Q4,both missing,both missing,match,match
+MWG,2016Q4,both missing,incomplete inputs,both missing,both missing
+MWG,2017Q1,match,both missing,both missing,both missing
+MWG,2017Q2,match,both missing,both missing,both missing
+MWG,2017Q3,match,both missing,match,match
+MWG,2017Q4,match,match,match,match
+MWG,2018Q1,match,match,match,match
+MWG,2018Q2,match,match,match,match
+MWG,2018Q3,match,match,match,match
+MWG,2018Q4,match,match,match,match
+MWG,2019Q1,match,match,match,match
+MWG,2019Q2,match,match,match,match
+MWG,2019Q3,match,match,match,match
+MWG,2019Q4,match,match,match,match
+MWG,2020Q1,match,match,match,match
+MWG,2020Q2,match,match,match,match
+MWG,2020Q3,match,match,match,match
+MWG,2020Q4,match,match,match,match
+MWG,2021Q1,match,match,match,match
+MWG,2021Q2,match,match,match,match
+MWG,2021Q3,match,match,match,match
+MWG,2021Q4,match,match,match,match
+MWG,2022Q1,match,match,match,match
+MWG,2022Q2,match,match,match,match
+MWG,2022Q3,match,match,match,match
+MWG,2022Q4,match,match,match,match
+MWG,2023Q1,match,match,match,match
+MWG,2023Q2,match,match,match,match
+MWG,2023Q3,both missing,both missing,match,match
+MWG,2023Q4,both missing,incomplete inputs,match,match
+MWG,2024Q1,match,incomplete inputs,match,match
+MWG,2024Q2,match,incomplete inputs,match,match
+MWG,2024Q3,match,both missing,match,match
+MWG,2024Q4,match,match,match,match
+NT2,2016Q4,both missing,incomplete inputs,both missing,both missing
+NT2,2017Q1,match,both missing,both missing,both missing
+NT2,2017Q2,match,both missing,both missing,both missing
+NT2,2017Q3,match,both missing,match,match
+NT2,2017Q4,match,match,match,match
+NT2,2018Q1,match,match,match,match
+NT2,2018Q2,match,match,match,match
+NT2,2018Q3,match,match,match,match
+NT2,2018Q4,match,match,match,match
+NT2,2019Q1,match,match,match,match
+NT2,2019Q2,match,match,match,match
+NT2,2019Q3,match,match,match,match
+NT2,2019Q4,match,match,match,match
+NT2,2020Q1,match,match,match,match
+NT2,2020Q2,match,match,match,match
+NT2,2020Q3,match,match,match,match
+NT2,2020Q4,match,match,match,match
+NT2,2021Q1,match,match,match,match
+NT2,2021Q2,match,match,match,match
+NT2,2021Q3,match,match,match,match
+NT2,2021Q4,match,match,match,match
+NT2,2022Q1,match,match,match,match
+NT2,2022Q2,match,match,match,match
+NT2,2022Q3,match,match,match,match
+NT2,2022Q4,match,match,match,match
+NT2,2023Q1,match,match,match,match
+NT2,2023Q2,match,match,match,match
+NT2,2023Q3,match,match,match,match
+NT2,2023Q4,match,match,match,match
+NT2,2024Q1,match,match,match,match
+NT2,2024Q2,both missing,both missing,match,match
+NT2,2024Q3,both missing,both missing,match,match
+NT2,2024Q4,both missing,both missing,match,match
+NVL,2016Q4,both missing,incomplete inputs,both missing,both missing
+NVL,2017Q1,match,both missing,both missing,both missing
+NVL,2017Q2,match,both missing,both missing,both missing
+NVL,2017Q3,match,both missing,match,match
+NVL,2017Q4,match,match,match,match
+NVL,2018Q1,match,match,match,match
+NVL,2018Q2,match,match,match,match
+NVL,2018Q3,match,match,match,match
+NVL,2018Q4,match,match,match,match
+NVL,2019Q1,match,match,match,match
+NVL,2019Q2,match,match,match,match
+NVL,2019Q3,match,match,match,match
+NVL,2019Q4,match,match,match,match
+NVL,2020Q1,match,match,match,match
+NVL,2020Q2,match,match,match,match
+NVL,2020Q3,match,match,match,match
+NVL,2020Q4,match,match,match,match
+NVL,2021Q1,match,match,match,match
+NVL,2021Q2,match,match,match,match
+NVL,2021Q3,match,match,match,match
+NVL,2021Q4,match,match,match,match
+NVL,2022Q1,match,match,match,match
+NVL,2022Q2,match,match,match,match
+NVL,2022Q3,match,match,match,match
+NVL,2022Q4,match,match,match,match
+NVL,2023Q1,match,match,match,match
+NVL,2023Q2,match,match,match,match
+NVL,2023Q3,both missing,both missing,match,match
+NVL,2023Q4,both missing,incomplete inputs,match,match
+NVL,2024Q1,match,incomplete inputs,match,match
+NVL,2024Q2,both missing,both missing,match,match
+NVL,2024Q3,both missing,both missing,match,match
+NVL,2024Q4,match,incomplete inputs,match,match
+PDR,2016Q4,both missing,incomplete inputs,both missing,both missing
+PDR,2017Q1,match,both missing,both missing,both missing
+PDR,2017Q2,match,both missing,both missing,both missing
+PDR,2017Q3,match,both missing,match,match
+PDR,2017Q4,match,match,match,match
+PDR,2018Q1,match,match,match,match
+PDR,2018Q2,match,match,match,match
+PDR,2018Q3,match,match,match,match
+PDR,2018Q4,match,match,match,match
+PDR,2019Q1,match,match,match,match
+PDR,2019Q2,match,match,match,match
+PDR,2019Q3,match,match,match,match
+PDR,2019Q4,match,match,match,match
+PDR,2020Q1,match,match,match,match
+PDR,2020Q2,match,match,match,match
+PDR,2020Q3,match,match,match,match
+PDR,2020Q4,match,match,match,match
+PDR,2021Q1,match,match,match,match
+PDR,2021Q2,match,match,match,match
+PDR,2021Q3,match,match,match,match
+PDR,2021Q4,match,match,match,match
+PDR,2022Q1,match,match,match,match
+PDR,2022Q2,match,match,match,match
+PDR,2022Q3,match,match,match,match
+PDR,2022Q4,match,match,match,match
+PDR,2023Q1,match,match,match,match
+PDR,2023Q2,match,match,match,match
+PDR,2023Q3,match,match,match,match
+PDR,2023Q4,match,match,match,match
+PDR,2024Q1,match,match,match,match
+PDR,2024Q2,match,match,match,match
+PDR,2024Q3,match,match,match,match
+PDR,2024Q4,match,match,match,match
+PLX,2016Q4,both missing,incomplete inputs,both missing,both missing
+PLX,2017Q1,match,both missing,both missing,both missing
+PLX,2017Q2,match,both missing,both missing,both missing
+PLX,2017Q3,match,both missing,match,match
+PLX,2017Q4,match,match,match,match
+PLX,2018Q1,match,match,match,match
+PLX,2018Q2,match,match,match,match
+PLX,2018Q3,match,match,match,match
+PLX,2018Q4,match,match,match,match
+PLX,2019Q1,match,match,match,match
+PLX,2019Q2,match,match,match,match
+PLX,2019Q3,match,match,match,match
+PLX,2019Q4,match,match,match,match
+PLX,2020Q1,match,match,match,match
+PLX,2020Q2,match,match,match,match
+PLX,2020Q3,match,match,match,match
+PLX,2020Q4,match,match,match,match
+PLX,2021Q1,match,match,match,match
+PLX,2021Q2,match,match,match,match
+PLX,2021Q3,both missing,both missing,both missing,both missing
+PLX,2021Q4,both missing,incomplete inputs,both missing,both missing
+PLX,2022Q1,match,incomplete inputs,both missing,both missing
+PLX,2022Q2,match,incomplete inputs,both missing,both missing
+PLX,2022Q3,match,both missing,match,match
+PLX,2022Q4,match,match,match,match
+PLX,2023Q1,match,match,match,match
+PLX,2023Q2,match,match,match,match
+PLX,2023Q3,both missing,both missing,match,match
+PLX,2023Q4,both missing,incomplete inputs,match,match
+PLX,2024Q1,match,incomplete inputs,match,match
+PLX,2024Q2,match,incomplete inputs,match,match
+PLX,2024Q3,both missing,both missing,match,match
+PLX,2024Q4,both missing,incomplete inputs,match,match
+PNJ,2016Q4,both missing,incomplete inputs,both missing,both missing
+PNJ,2017Q1,match,both missing,both missing,both missing
+PNJ,2017Q2,match,both missing,both missing,both missing
+PNJ,2017Q3,match,both missing,match,match
+PNJ,2017Q4,match,match,match,match
+PNJ,2018Q1,match,match,match,match
+PNJ,2018Q2,match,match,match,match
+PNJ,2018Q3,match,match,match,match
+PNJ,2018Q4,match,match,match,match
+PNJ,2019Q1,both missing,both missing,match,match
+PNJ,2019Q2,both missing,incomplete inputs,match,match
+PNJ,2019Q3,match,incomplete inputs,match,match
+PNJ,2019Q4,match,incomplete inputs,match,match
+PNJ,2020Q1,match,both missing,match,match
+PNJ,2020Q2,match,match,match,match
+PNJ,2020Q3,match,match,match,match
+PNJ,2020Q4,match,match,match,match
+PNJ,2021Q1,match,match,match,match
+PNJ,2021Q2,match,match,match,match
+PNJ,2021Q3,match,match,match,match
+PNJ,2021Q4,match,match,match,match
+PNJ,2022Q1,match,match,match,match
+PNJ,2022Q2,match,match,match,match
+PNJ,2022Q3,match,match,match,match
+PNJ,2022Q4,match,match,match,match
+PNJ,2023Q1,match,match,match,match
+PNJ,2023Q2,match,match,match,match
+PNJ,2023Q3,match,match,match,match
+PNJ,2023Q4,match,match,match,match
+PNJ,2024Q1,match,match,match,match
+PNJ,2024Q2,match,match,match,match
+PNJ,2024Q3,both missing,both missing,match,match
+PNJ,2024Q4,both missing,incomplete inputs,match,match
+POW,2016Q4,both missing,both missing,both missing,both missing
+POW,2017Q1,both missing,both missing,both missing,both missing
+POW,2017Q2,both missing,both missing,both missing,both missing
+POW,2017Q3,both missing,both missing,both missing,both missing
+POW,2017Q4,both missing,both missing,both missing,both missing
+POW,2018Q1,match,both missing,both missing,both missing
+POW,2018Q2,both missing,both missing,both missing,both missing
+POW,2018Q3,both missing,both missing,both missing,both missing
+POW,2018Q4,match,incomplete inputs,both missing,both missing
+POW,2019Q1,match,incomplete inputs,both missing,both missing
+POW,2019Q2,match,both missing,match,match
+POW,2019Q3,match,match,match,match
+POW,2019Q4,match,match,match,match
+POW,2020Q1,match,match,match,match
+POW,2020Q2,match,match,match,match
+POW,2020Q3,match,match,match,match
+POW,2020Q4,match,match,match,match
+POW,2021Q1,match,match,match,match
+POW,2021Q2,match,match,match,match
+POW,2021Q3,match,match,match,match
+POW,2021Q4,match,match,match,match
+POW,2022Q1,match,match,match,match
+POW,2022Q2,match,match,match,match
+POW,2022Q3,match,match,match,match
+POW,2022Q4,match,match,match,match
+POW,2023Q1,match,match,match,match
+POW,2023Q2,match,match,match,match
+POW,2023Q3,both missing,both missing,match,match
+POW,2023Q4,both missing,incomplete inputs,match,match
+POW,2024Q1,match,incomplete inputs,match,match
+POW,2024Q2,match,incomplete inputs,match,match
+POW,2024Q3,match,both missing,match,match
+POW,2024Q4,match,match,match,match
+PVD,2016Q4,both missing,incomplete inputs,both missing,both missing
+PVD,2017Q1,match,both missing,both missing,both missing
+PVD,2017Q2,match,both missing,both missing,both missing
+PVD,2017Q3,match,both missing,match,match
+PVD,2017Q4,match,match,match,match
+PVD,2018Q1,match,match,match,match
+PVD,2018Q2,match,match,match,match
+PVD,2018Q3,match,match,match,match
+PVD,2018Q4,match,match,match,match
+PVD,2019Q1,match,match,match,match
+PVD,2019Q2,match,match,match,match
+PVD,2019Q3,match,match,match,match
+PVD,2019Q4,match,match,match,match
+PVD,2020Q1,match,match,match,match
+PVD,2020Q2,match,match,match,match
+PVD,2020Q3,match,match,match,match
+PVD,2020Q4,match,match,match,match
+PVD,2021Q1,match,match,match,match
+PVD,2021Q2,match,match,match,match
+PVD,2021Q3,match,match,match,match
+PVD,2021Q4,match,match,match,match
+PVD,2022Q1,match,match,match,match
+PVD,2022Q2,match,match,match,match
+PVD,2022Q3,match,match,match,match
+PVD,2022Q4,match,match,match,match
+PVD,2023Q1,match,match,match,match
+PVD,2023Q2,match,match,match,match
+PVD,2023Q3,both missing,both missing,match,match
+PVD,2023Q4,both missing,incomplete inputs,match,match
+PVD,2024Q1,match,incomplete inputs,match,match
+PVD,2024Q2,match,incomplete inputs,match,match
+PVD,2024Q3,match,both missing,match,match
+PVD,2024Q4,match,match,match,match
+REE,2016Q4,both missing,incomplete inputs,both missing,both missing
+REE,2017Q1,match,both missing,both missing,both missing
+REE,2017Q2,match,both missing,both missing,both missing
+REE,2017Q3,match,both missing,match,match
+REE,2017Q4,match,match,match,match
+REE,2018Q1,match,match,match,match
+REE,2018Q2,match,match,match,match
+REE,2018Q3,match,match,match,match
+REE,2018Q4,match,match,match,match
+REE,2019Q1,match,match,match,match
+REE,2019Q2,match,match,match,match
+REE,2019Q3,match,match,match,match
+REE,2019Q4,match,match,match,match
+REE,2020Q1,match,match,match,match
+REE,2020Q2,match,match,match,match
+REE,2020Q3,match,match,match,match
+REE,2020Q4,match,match,match,match
+REE,2021Q1,match,match,match,match
+REE,2021Q2,match,match,match,match
+REE,2021Q3,both missing,both missing,both missing,both missing
+REE,2021Q4,both missing,incomplete inputs,both missing,both missing
+REE,2022Q1,match,incomplete inputs,both missing,both missing
+REE,2022Q2,match,incomplete inputs,both missing,both missing
+REE,2022Q3,match,both missing,match,match
+REE,2022Q4,match,match,match,match
+REE,2023Q1,match,match,match,match
+REE,2023Q2,match,match,match,match
+REE,2023Q3,both missing,both missing,match,match
+REE,2023Q4,both missing,incomplete inputs,match,match
+REE,2024Q1,match,incomplete inputs,match,match
+REE,2024Q2,both missing,both missing,match,match
+REE,2024Q3,both missing,both missing,match,match
+REE,2024Q4,match,incomplete inputs,match,match
+ROS,2016Q4,both missing,incomplete inputs,both missing,both missing
+ROS,2017Q1,match,both missing,both missing,both missing
+ROS,2017Q2,match,both missing,both missing,both missing
+ROS,2017Q3,match,both missing,match,match
+ROS,2017Q4,match,match,match,match
+ROS,2018Q1,both missing,both missing,match,match
+ROS,2018Q2,both missing,incomplete inputs,match,match
+ROS,2018Q3,match,incomplete inputs,match,match
+ROS,2018Q4,match,incomplete inputs,match,match
+ROS,2019Q1,match,both missing,match,match
+ROS,2019Q2,match,match,match,match
+ROS,2019Q3,match,match,match,match
+ROS,2019Q4,match,match,match,match
+ROS,2020Q1,match,match,match,match
+ROS,2020Q2,match,match,match,match
+ROS,2020Q3,match,match,match,match
+ROS,2020Q4,match,match,match,match
+ROS,2021Q1,match,match,match,match
+ROS,2021Q2,match,match,match,match
+ROS,2021Q3,both missing,both missing,both missing,both missing
+ROS,2021Q4,both missing,incomplete inputs,both missing,both missing
+ROS,2022Q1,both missing,both missing,both missing,both missing
+ROS,2022Q2,both missing,both missing,both missing,both missing
+ROS,2022Q3,both missing,both missing,both missing,both missing
+ROS,2022Q4,both missing,both missing,both missing,both missing
+ROS,2023Q1,both missing,both missing,both missing,both missing
+ROS,2023Q2,both missing,both missing,both missing,both missing
+ROS,2023Q3,both missing,both missing,both missing,both missing
+ROS,2023Q4,both missing,both missing,both missing,both missing
+ROS,2024Q1,both missing,both missing,both missing,both missing
+ROS,2024Q2,both missing,both missing,both missing,both missing
+ROS,2024Q3,both missing,both missing,both missing,both missing
+ROS,2024Q4,both missing,both missing,both missing,both missing
+SAB,2016Q4,both missing,incomplete inputs,both missing,both missing
+SAB,2017Q1,match,both missing,both missing,both missing
+SAB,2017Q2,match,both missing,both missing,both missing
+SAB,2017Q3,match,both missing,match,match
+SAB,2017Q4,match,match,match,match
+SAB,2018Q1,match,match,match,match
+SAB,2018Q2,match,match,match,match
+SAB,2018Q3,match,match,match,match
+SAB,2018Q4,match,match,match,match
+SAB,2019Q1,match,match,match,match
+SAB,2019Q2,match,match,match,match
+SAB,2019Q3,match,match,match,match
+SAB,2019Q4,match,match,match,match
+SAB,2020Q1,match,match,match,match
+SAB,2020Q2,match,match,match,match
+SAB,2020Q3,match,match,match,match
+SAB,2020Q4,match,match,match,match
+SAB,2021Q1,match,match,match,match
+SAB,2021Q2,match,match,match,match
+SAB,2021Q3,match,match,match,match
+SAB,2021Q4,match,match,match,match
+SAB,2022Q1,match,match,match,match
+SAB,2022Q2,match,match,match,match
+SAB,2022Q3,match,match,match,match
+SAB,2022Q4,match,match,match,match
+SAB,2023Q1,match,match,match,match
+SAB,2023Q2,match,match,match,match
+SAB,2023Q3,both missing,both missing,match,match
+SAB,2023Q4,both missing,incomplete inputs,match,match
+SAB,2024Q1,match,incomplete inputs,match,match
+SAB,2024Q2,match,incomplete inputs,match,match
+SAB,2024Q3,match,both missing,match,match
+SAB,2024Q4,match,match,match,match
+SBT,2016Q4,both missing,incomplete inputs,both missing,both missing
+SBT,2017Q1,match,both missing,both missing,both missing
+SBT,2017Q2,match,both missing,both missing,both missing
+SBT,2017Q3,match,both missing,match,match
+SBT,2017Q4,match,match,match,match
+SBT,2018Q1,match,match,match,match
+SBT,2018Q2,match,match,match,match
+SBT,2018Q3,match,match,match,match
+SBT,2018Q4,match,match,match,match
+SBT,2019Q1,match,match,match,match
+SBT,2019Q2,match,match,match,match
+SBT,2019Q3,match,match,match,match
+SBT,2019Q4,match,match,match,match
+SBT,2020Q1,match,match,match,match
+SBT,2020Q2,match,match,match,match
+SBT,2020Q3,match,match,match,match
+SBT,2020Q4,match,match,match,match
+SBT,2021Q1,match,match,match,match
+SBT,2021Q2,match,match,match,match
+SBT,2021Q3,match,match,match,match
+SBT,2021Q4,match,match,match,match
+SBT,2022Q1,match,match,match,match
+SBT,2022Q2,match,match,match,match
+SBT,2022Q3,match,match,match,match
+SBT,2022Q4,match,match,match,match
+SBT,2023Q1,both missing,both missing,match,match
+SBT,2023Q2,both missing,incomplete inputs,match,match
+SBT,2023Q3,match,incomplete inputs,match,match
+SBT,2023Q4,match,incomplete inputs,match,match
+SBT,2024Q1,match,both missing,match,match
+SBT,2024Q2,both missing,both missing,match,match
+SBT,2024Q3,both missing,incomplete inputs,match,match
+SBT,2024Q4,both missing,both missing,match,match
+SHB,2016Q4,both missing,both missing,both missing,both missing
+SHB,2017Q1,both missing,both missing,both missing,both missing
+SHB,2017Q2,both missing,both missing,both missing,both missing
+SHB,2017Q3,both missing,both missing,match,both missing
+SHB,2017Q4,both missing,both missing,match,both missing
+SHB,2018Q1,both missing,both missing,match,both missing
+SHB,2018Q2,both missing,both missing,match,both missing
+SHB,2018Q3,both missing,both missing,match,both missing
+SHB,2018Q4,both missing,both missing,match,both missing
+SHB,2019Q1,both missing,both missing,match,both missing
+SHB,2019Q2,both missing,both missing,match,both missing
+SHB,2019Q3,both missing,both missing,match,both missing
+SHB,2019Q4,both missing,both missing,match,both missing
+SHB,2020Q1,both missing,both missing,match,both missing
+SHB,2020Q2,both missing,both missing,match,both missing
+SHB,2020Q3,both missing,both missing,match,both missing
+SHB,2020Q4,both missing,both missing,match,both missing
+SHB,2021Q1,both missing,both missing,match,both missing
+SHB,2021Q2,both missing,both missing,match,both missing
+SHB,2021Q3,both missing,both missing,match,both missing
+SHB,2021Q4,both missing,both missing,match,both missing
+SHB,2022Q1,both missing,both missing,match,both missing
+SHB,2022Q2,both missing,both missing,match,both missing
+SHB,2022Q3,both missing,both missing,match,both missing
+SHB,2022Q4,both missing,both missing,match,both missing
+SHB,2023Q1,both missing,both missing,match,both missing
+SHB,2023Q2,both missing,both missing,match,both missing
+SHB,2023Q3,both missing,both missing,match,both missing
+SHB,2023Q4,both missing,both missing,match,both missing
+SHB,2024Q1,both missing,both missing,match,both missing
+SHB,2024Q2,both missing,both missing,match,both missing
+SHB,2024Q3,both missing,both missing,match,both missing
+SHB,2024Q4,both missing,both missing,match,both missing
+SSB,2016Q4,both missing,both missing,both missing,both missing
+SSB,2017Q1,both missing,both missing,both missing,both missing
+SSB,2017Q2,both missing,both missing,both missing,both missing
+SSB,2017Q3,both missing,both missing,both missing,both missing
+SSB,2017Q4,both missing,both missing,both missing,both missing
+SSB,2018Q1,both missing,both missing,both missing,both missing
+SSB,2018Q2,both missing,both missing,match,both missing
+SSB,2018Q3,both missing,both missing,match,both missing
+SSB,2018Q4,both missing,both missing,match,both missing
+SSB,2019Q1,both missing,both missing,match,both missing
+SSB,2019Q2,both missing,both missing,match,both missing
+SSB,2019Q3,both missing,both missing,match,both missing
+SSB,2019Q4,both missing,both missing,match,both missing
+SSB,2020Q1,both missing,both missing,match,both missing
+SSB,2020Q2,both missing,both missing,match,both missing
+SSB,2020Q3,both missing,both missing,match,both missing
+SSB,2020Q4,both missing,both missing,match,both missing
+SSB,2021Q1,both missing,both missing,match,both missing
+SSB,2021Q2,both missing,both missing,match,both missing
+SSB,2021Q3,both missing,both missing,match,both missing
+SSB,2021Q4,both missing,both missing,match,both missing
+SSB,2022Q1,both missing,both missing,match,both missing
+SSB,2022Q2,both missing,both missing,match,both missing
+SSB,2022Q3,both missing,both missing,match,both missing
+SSB,2022Q4,both missing,both missing,match,both missing
+SSB,2023Q1,both missing,both missing,match,both missing
+SSB,2023Q2,both missing,both missing,match,both missing
+SSB,2023Q3,both missing,both missing,match,both missing
+SSB,2023Q4,both missing,both missing,match,both missing
+SSB,2024Q1,both missing,both missing,match,both missing
+SSB,2024Q2,both missing,both missing,match,both missing
+SSB,2024Q3,both missing,both missing,match,both missing
+SSB,2024Q4,both missing,both missing,match,both missing
+SSI,2016Q4,both missing,both missing,both missing,both missing
+SSI,2017Q1,both missing,both missing,both missing,both missing
+SSI,2017Q2,both missing,both missing,both missing,both missing
+SSI,2017Q3,both missing,both missing,match,match
+SSI,2017Q4,both missing,both missing,match,match
+SSI,2018Q1,both missing,both missing,match,match
+SSI,2018Q2,both missing,both missing,match,match
+SSI,2018Q3,both missing,both missing,match,match
+SSI,2018Q4,both missing,both missing,match,match
+SSI,2019Q1,both missing,both missing,match,match
+SSI,2019Q2,both missing,both missing,match,match
+SSI,2019Q3,both missing,both missing,match,match
+SSI,2019Q4,both missing,both missing,match,match
+SSI,2020Q1,both missing,both missing,match,match
+SSI,2020Q2,both missing,both missing,match,match
+SSI,2020Q3,both missing,both missing,match,match
+SSI,2020Q4,both missing,both missing,match,match
+SSI,2021Q1,both missing,both missing,match,match
+SSI,2021Q2,both missing,both missing,match,match
+SSI,2021Q3,both missing,both missing,match,match
+SSI,2021Q4,both missing,both missing,match,match
+SSI,2022Q1,both missing,both missing,match,match
+SSI,2022Q2,both missing,both missing,match,match
+SSI,2022Q3,both missing,both missing,match,match
+SSI,2022Q4,both missing,both missing,match,match
+SSI,2023Q1,both missing,both missing,match,match
+SSI,2023Q2,both missing,both missing,match,match
+SSI,2023Q3,both missing,both missing,match,match
+SSI,2023Q4,both missing,both missing,match,match
+SSI,2024Q1,both missing,both missing,match,match
+SSI,2024Q2,both missing,both missing,match,match
+SSI,2024Q3,both missing,both missing,match,match
+SSI,2024Q4,both missing,both missing,match,match
+STB,2016Q4,both missing,both missing,both missing,both missing
+STB,2017Q1,both missing,both missing,both missing,both missing
+STB,2017Q2,both missing,both missing,both missing,both missing
+STB,2017Q3,both missing,both missing,match,both missing
+STB,2017Q4,both missing,both missing,match,both missing
+STB,2018Q1,both missing,both missing,match,both missing
+STB,2018Q2,both missing,both missing,match,both missing
+STB,2018Q3,both missing,both missing,match,both missing
+STB,2018Q4,both missing,both missing,match,both missing
+STB,2019Q1,both missing,both missing,match,both missing
+STB,2019Q2,both missing,both missing,match,both missing
+STB,2019Q3,both missing,both missing,match,both missing
+STB,2019Q4,both missing,both missing,match,both missing
+STB,2020Q1,both missing,both missing,match,both missing
+STB,2020Q2,both missing,both missing,match,both missing
+STB,2020Q3,both missing,both missing,match,both missing
+STB,2020Q4,both missing,both missing,match,both missing
+STB,2021Q1,both missing,both missing,match,both missing
+STB,2021Q2,both missing,both missing,match,both missing
+STB,2021Q3,both missing,both missing,match,both missing
+STB,2021Q4,both missing,both missing,match,both missing
+STB,2022Q1,both missing,both missing,match,both missing
+STB,2022Q2,both missing,both missing,match,both missing
+STB,2022Q3,both missing,both missing,match,both missing
+STB,2022Q4,both missing,both missing,match,both missing
+STB,2023Q1,both missing,both missing,match,both missing
+STB,2023Q2,both missing,both missing,match,both missing
+STB,2023Q3,both missing,both missing,match,both missing
+STB,2023Q4,both missing,both missing,match,both missing
+STB,2024Q1,both missing,both missing,match,both missing
+STB,2024Q2,both missing,both missing,match,both missing
+STB,2024Q3,both missing,both missing,match,both missing
+STB,2024Q4,both missing,both missing,match,both missing
+TCB,2016Q4,both missing,both missing,both missing,both missing
+TCB,2017Q1,both missing,both missing,both missing,both missing
+TCB,2017Q2,both missing,both missing,both missing,both missing
+TCB,2017Q3,both missing,both missing,both missing,both missing
+TCB,2017Q4,both missing,both missing,match,both missing
+TCB,2018Q1,both missing,both missing,match,both missing
+TCB,2018Q2,both missing,both missing,match,both missing
+TCB,2018Q3,both missing,both missing,match,both missing
+TCB,2018Q4,both missing,both missing,match,both missing
+TCB,2019Q1,both missing,both missing,match,both missing
+TCB,2019Q2,both missing,both missing,match,both missing
+TCB,2019Q3,both missing,both missing,match,both missing
+TCB,2019Q4,both missing,both missing,match,both missing
+TCB,2020Q1,both missing,both missing,match,both missing
+TCB,2020Q2,both missing,both missing,match,both missing
+TCB,2020Q3,both missing,both missing,match,both missing
+TCB,2020Q4,both missing,both missing,match,both missing
+TCB,2021Q1,both missing,both missing,match,both missing
+TCB,2021Q2,both missing,both missing,match,both missing
+TCB,2021Q3,both missing,both missing,match,both missing
+TCB,2021Q4,both missing,both missing,match,both missing
+TCB,2022Q1,both missing,both missing,match,both missing
+TCB,2022Q2,both missing,both missing,match,both missing
+TCB,2022Q3,both missing,both missing,match,both missing
+TCB,2022Q4,both missing,both missing,match,both missing
+TCB,2023Q1,both missing,both missing,match,both missing
+TCB,2023Q2,both missing,both missing,match,both missing
+TCB,2023Q3,both missing,both missing,match,both missing
+TCB,2023Q4,both missing,both missing,match,both missing
+TCB,2024Q1,both missing,both missing,match,both missing
+TCB,2024Q2,both missing,both missing,match,both missing
+TCB,2024Q3,both missing,both missing,match,both missing
+TCB,2024Q4,both missing,both missing,match,both missing
+TCH,2016Q4,both missing,incomplete inputs,both missing,both missing
+TCH,2017Q1,match,both missing,both missing,both missing
+TCH,2017Q2,match,both missing,both missing,both missing
+TCH,2017Q3,match,both missing,match,match
+TCH,2017Q4,match,match,match,match
+TCH,2018Q1,match,match,match,match
+TCH,2018Q2,match,match,match,match
+TCH,2018Q3,match,match,match,match
+TCH,2018Q4,match,match,match,match
+TCH,2019Q1,match,match,match,match
+TCH,2019Q2,match,match,match,match
+TCH,2019Q3,match,match,match,match
+TCH,2019Q4,match,match,match,match
+TCH,2020Q1,match,match,match,match
+TCH,2020Q2,match,match,match,match
+TCH,2020Q3,match,match,match,match
+TCH,2020Q4,match,match,match,match
+TCH,2021Q1,match,match,match,match
+TCH,2021Q2,match,match,match,match
+TCH,2021Q3,match,match,match,match
+TCH,2021Q4,match,match,match,match
+TCH,2022Q1,match,match,match,match
+TCH,2022Q2,match,match,match,match
+TCH,2022Q3,match,match,match,match
+TCH,2022Q4,match,match,match,match
+TCH,2023Q1,match,match,match,match
+TCH,2023Q2,both missing,both missing,match,match
+TCH,2023Q3,both missing,incomplete inputs,match,match
+TCH,2023Q4,match,incomplete inputs,match,match
+TCH,2024Q1,match,incomplete inputs,match,match
+TCH,2024Q2,match,both missing,match,match
+TCH,2024Q3,match,match,match,match
+TCH,2024Q4,both missing,both missing,match,match
+TPB,2016Q4,both missing,both missing,both missing,both missing
+TPB,2017Q1,both missing,both missing,both missing,both missing
+TPB,2017Q2,both missing,both missing,both missing,both missing
+TPB,2017Q3,both missing,both missing,both missing,both missing
+TPB,2017Q4,both missing,both missing,match,both missing
+TPB,2018Q1,both missing,both missing,match,both missing
+TPB,2018Q2,both missing,both missing,match,both missing
+TPB,2018Q3,both missing,both missing,match,both missing
+TPB,2018Q4,both missing,both missing,match,both missing
+TPB,2019Q1,both missing,both missing,match,both missing
+TPB,2019Q2,both missing,both missing,match,both missing
+TPB,2019Q3,both missing,both missing,match,both missing
+TPB,2019Q4,both missing,both missing,match,both missing
+TPB,2020Q1,both missing,both missing,match,both missing
+TPB,2020Q2,both missing,both missing,match,both missing
+TPB,2020Q3,both missing,both missing,match,both missing
+TPB,2020Q4,both missing,both missing,match,both missing
+TPB,2021Q1,both missing,both missing,match,both missing
+TPB,2021Q2,both missing,both missing,match,both missing
+TPB,2021Q3,both missing,both missing,match,both missing
+TPB,2021Q4,both missing,both missing,match,both missing
+TPB,2022Q1,both missing,both missing,match,both missing
+TPB,2022Q2,both missing,both missing,match,both missing
+TPB,2022Q3,both missing,both missing,match,both missing
+TPB,2022Q4,both missing,both missing,match,both missing
+TPB,2023Q1,both missing,both missing,match,both missing
+TPB,2023Q2,both missing,both missing,match,both missing
+TPB,2023Q3,both missing,both missing,match,both missing
+TPB,2023Q4,both missing,both missing,match,both missing
+TPB,2024Q1,both missing,both missing,match,both missing
+TPB,2024Q2,both missing,both missing,match,both missing
+TPB,2024Q3,both missing,both missing,match,both missing
+TPB,2024Q4,both missing,both missing,match,both missing
+VCB,2016Q4,both missing,both missing,both missing,both missing
+VCB,2017Q1,both missing,both missing,both missing,both missing
+VCB,2017Q2,both missing,both missing,both missing,both missing
+VCB,2017Q3,both missing,both missing,match,both missing
+VCB,2017Q4,both missing,both missing,match,both missing
+VCB,2018Q1,both missing,both missing,match,both missing
+VCB,2018Q2,both missing,both missing,match,both missing
+VCB,2018Q3,both missing,both missing,match,both missing
+VCB,2018Q4,both missing,both missing,match,both missing
+VCB,2019Q1,both missing,both missing,match,both missing
+VCB,2019Q2,both missing,both missing,match,both missing
+VCB,2019Q3,both missing,both missing,match,both missing
+VCB,2019Q4,both missing,both missing,match,both missing
+VCB,2020Q1,both missing,both missing,match,both missing
+VCB,2020Q2,both missing,both missing,match,both missing
+VCB,2020Q3,both missing,both missing,match,both missing
+VCB,2020Q4,both missing,both missing,match,both missing
+VCB,2021Q1,both missing,both missing,match,both missing
+VCB,2021Q2,both missing,both missing,match,both missing
+VCB,2021Q3,both missing,both missing,match,both missing
+VCB,2021Q4,both missing,both missing,match,both missing
+VCB,2022Q1,both missing,both missing,match,both missing
+VCB,2022Q2,both missing,both missing,match,both missing
+VCB,2022Q3,both missing,both missing,match,both missing
+VCB,2022Q4,both missing,both missing,match,both missing
+VCB,2023Q1,both missing,both missing,match,both missing
+VCB,2023Q2,both missing,both missing,match,both missing
+VCB,2023Q3,both missing,both missing,match,both missing
+VCB,2023Q4,both missing,both missing,match,both missing
+VCB,2024Q1,both missing,both missing,match,both missing
+VCB,2024Q2,both missing,both missing,match,both missing
+VCB,2024Q3,both missing,both missing,match,both missing
+VCB,2024Q4,both missing,both missing,match,both missing
+VHM,2016Q4,both missing,both missing,both missing,both missing
+VHM,2017Q1,both missing,both missing,both missing,both missing
+VHM,2017Q2,both missing,both missing,both missing,both missing
+VHM,2017Q3,both missing,both missing,both missing,both missing
+VHM,2017Q4,both missing,both missing,both missing,both missing
+VHM,2018Q1,match,both missing,both missing,both missing
+VHM,2018Q2,match,both missing,both missing,both missing
+VHM,2018Q3,match,both missing,both missing,both missing
+VHM,2018Q4,match,match,match,match
+VHM,2019Q1,match,match,match,match
+VHM,2019Q2,match,match,match,match
+VHM,2019Q3,match,match,match,match
+VHM,2019Q4,match,match,match,match
+VHM,2020Q1,match,match,match,match
+VHM,2020Q2,match,match,match,match
+VHM,2020Q3,match,match,match,match
+VHM,2020Q4,match,match,match,match
+VHM,2021Q1,match,match,match,match
+VHM,2021Q2,match,match,match,match
+VHM,2021Q3,match,match,match,match
+VHM,2021Q4,match,match,match,match
+VHM,2022Q1,match,match,match,match
+VHM,2022Q2,match,match,match,match
+VHM,2022Q3,match,match,match,match
+VHM,2022Q4,match,match,match,match
+VHM,2023Q1,match,match,match,match
+VHM,2023Q2,match,match,match,match
+VHM,2023Q3,both missing,both missing,match,match
+VHM,2023Q4,both missing,incomplete inputs,match,match
+VHM,2024Q1,match,incomplete inputs,match,match
+VHM,2024Q2,match,incomplete inputs,match,match
+VHM,2024Q3,match,both missing,match,match
+VHM,2024Q4,both missing,both missing,match,match
+VIB,2016Q4,both missing,both missing,both missing,both missing
+VIB,2017Q1,both missing,both missing,both missing,both missing
+VIB,2017Q2,both missing,both missing,both missing,both missing
+VIB,2017Q3,both missing,both missing,match,both missing
+VIB,2017Q4,both missing,both missing,match,both missing
+VIB,2018Q1,both missing,both missing,match,both missing
+VIB,2018Q2,both missing,both missing,match,both missing
+VIB,2018Q3,both missing,both missing,match,both missing
+VIB,2018Q4,both missing,both missing,match,both missing
+VIB,2019Q1,both missing,both missing,match,both missing
+VIB,2019Q2,both missing,both missing,match,both missing
+VIB,2019Q3,both missing,both missing,match,both missing
+VIB,2019Q4,both missing,both missing,match,both missing
+VIB,2020Q1,both missing,both missing,match,both missing
+VIB,2020Q2,both missing,both missing,match,both missing
+VIB,2020Q3,both missing,both missing,match,both missing
+VIB,2020Q4,both missing,both missing,match,both missing
+VIB,2021Q1,both missing,both missing,match,both missing
+VIB,2021Q2,both missing,both missing,match,both missing
+VIB,2021Q3,both missing,both missing,match,both missing
+VIB,2021Q4,both missing,both missing,match,both missing
+VIB,2022Q1,both missing,both missing,match,both missing
+VIB,2022Q2,both missing,both missing,match,both missing
+VIB,2022Q3,both missing,both missing,match,both missing
+VIB,2022Q4,both missing,both missing,match,both missing
+VIB,2023Q1,both missing,both missing,match,both missing
+VIB,2023Q2,both missing,both missing,match,both missing
+VIB,2023Q3,both missing,both missing,match,both missing
+VIB,2023Q4,both missing,both missing,match,both missing
+VIB,2024Q1,both missing,both missing,match,both missing
+VIB,2024Q2,both missing,both missing,match,both missing
+VIB,2024Q3,both missing,both missing,match,both missing
+VIB,2024Q4,both missing,both missing,match,both missing
+VIC,2016Q4,both missing,incomplete inputs,both missing,both missing
+VIC,2017Q1,match,both missing,both missing,both missing
+VIC,2017Q2,match,both missing,both missing,both missing
+VIC,2017Q3,match,both missing,match,match
+VIC,2017Q4,match,match,match,match
+VIC,2018Q1,match,match,match,match
+VIC,2018Q2,match,match,match,match
+VIC,2018Q3,match,match,match,match
+VIC,2018Q4,match,match,match,match
+VIC,2019Q1,match,match,match,match
+VIC,2019Q2,match,match,match,match
+VIC,2019Q3,match,match,match,match
+VIC,2019Q4,match,match,match,match
+VIC,2020Q1,match,match,match,match
+VIC,2020Q2,match,match,match,match
+VIC,2020Q3,match,match,match,match
+VIC,2020Q4,match,match,match,match
+VIC,2021Q1,match,match,match,match
+VIC,2021Q2,match,match,match,match
+VIC,2021Q3,match,match,match,match
+VIC,2021Q4,match,match,match,match
+VIC,2022Q1,match,match,match,match
+VIC,2022Q2,match,match,match,match
+VIC,2022Q3,match,match,match,match
+VIC,2022Q4,match,match,match,match
+VIC,2023Q1,match,match,match,match
+VIC,2023Q2,match,match,match,match
+VIC,2023Q3,both missing,both missing,match,match
+VIC,2023Q4,both missing,incomplete inputs,match,match
+VIC,2024Q1,match,incomplete inputs,match,match
+VIC,2024Q2,match,incomplete inputs,match,match
+VIC,2024Q3,match,both missing,match,match
+VIC,2024Q4,match,match,match,match
+VJC,2016Q4,both missing,both missing,both missing,both missing
+VJC,2017Q1,match,both missing,both missing,both missing
+VJC,2017Q2,match,both missing,both missing,both missing
+VJC,2017Q3,match,both missing,both missing,both missing
+VJC,2017Q4,match,match,match,match
+VJC,2018Q1,match,match,match,match
+VJC,2018Q2,both missing,both missing,both missing,both missing
+VJC,2018Q3,both missing,incomplete inputs,both missing,both missing
+VJC,2018Q4,match,incomplete inputs,both missing,both missing
+VJC,2019Q1,both missing,both missing,both missing,both missing
+VJC,2019Q2,both missing,both missing,match,match
+VJC,2019Q3,match,incomplete inputs,match,match
+VJC,2019Q4,match,incomplete inputs,match,match
+VJC,2020Q1,match,both missing,match,match
+VJC,2020Q2,match,match,match,match
+VJC,2020Q3,match,match,match,match
+VJC,2020Q4,match,match,match,match
+VJC,2021Q1,both missing,both missing,match,match
+VJC,2021Q2,both missing,both missing,match,match
+VJC,2021Q3,both missing,both missing,match,match
+VJC,2021Q4,both missing,incomplete inputs,match,match
+VJC,2022Q1,match,both missing,match,match
+VJC,2022Q2,match,both missing,match,match
+VJC,2022Q3,match,both missing,match,match
+VJC,2022Q4,match,match,match,match
+VJC,2023Q1,match,match,match,match
+VJC,2023Q2,match,match,match,match
+VJC,2023Q3,both missing,both missing,match,match
+VJC,2023Q4,both missing,incomplete inputs,match,match
+VJC,2024Q1,match,incomplete inputs,match,match
+VJC,2024Q2,both missing,both missing,match,match
+VJC,2024Q3,both missing,both missing,match,match
+VJC,2024Q4,both missing,both missing,match,match
+VNM,2016Q4,both missing,incomplete inputs,both missing,both missing
+VNM,2017Q1,match,both missing,both missing,both missing
+VNM,2017Q2,match,both missing,both missing,both missing
+VNM,2017Q3,match,both missing,match,match
+VNM,2017Q4,match,match,match,match
+VNM,2018Q1,match,match,match,match
+VNM,2018Q2,match,match,match,match
+VNM,2018Q3,match,match,match,match
+VNM,2018Q4,match,match,match,match
+VNM,2019Q1,match,match,match,match
+VNM,2019Q2,match,match,match,match
+VNM,2019Q3,match,match,match,match
+VNM,2019Q4,match,match,match,match
+VNM,2020Q1,match,match,match,match
+VNM,2020Q2,match,match,match,match
+VNM,2020Q3,match,match,match,match
+VNM,2020Q4,match,match,match,match
+VNM,2021Q1,match,match,match,match
+VNM,2021Q2,match,match,match,match
+VNM,2021Q3,match,match,match,match
+VNM,2021Q4,match,match,match,match
+VNM,2022Q1,match,match,match,match
+VNM,2022Q2,match,match,match,match
+VNM,2022Q3,match,match,match,match
+VNM,2022Q4,match,match,match,match
+VNM,2023Q1,match,match,match,match
+VNM,2023Q2,match,match,match,match
+VNM,2023Q3,both missing,both missing,match,match
+VNM,2023Q4,both missing,incomplete inputs,match,match
+VNM,2024Q1,match,incomplete inputs,match,match
+VNM,2024Q2,both missing,both missing,match,match
+VNM,2024Q3,both missing,both missing,match,match
+VNM,2024Q4,match,incomplete inputs,match,match
+VPB,2016Q4,both missing,both missing,both missing,both missing
+VPB,2017Q1,both missing,both missing,both missing,both missing
+VPB,2017Q2,both missing,both missing,both missing,both missing
+VPB,2017Q3,both missing,both missing,match,both missing
+VPB,2017Q4,both missing,both missing,match,both missing
+VPB,2018Q1,both missing,both missing,match,both missing
+VPB,2018Q2,both missing,both missing,match,both missing
+VPB,2018Q3,both missing,both missing,match,both missing
+VPB,2018Q4,both missing,both missing,match,both missing
+VPB,2019Q1,both missing,both missing,match,both missing
+VPB,2019Q2,both missing,both missing,match,both missing
+VPB,2019Q3,both missing,both missing,match,both missing
+VPB,2019Q4,both missing,both missing,match,both missing
+VPB,2020Q1,both missing,both missing,match,both missing
+VPB,2020Q2,both missing,both missing,match,both missing
+VPB,2020Q3,both missing,both missing,match,both missing
+VPB,2020Q4,both missing,both missing,match,both missing
+VPB,2021Q1,both missing,both missing,match,both missing
+VPB,2021Q2,both missing,both missing,match,both missing
+VPB,2021Q3,both missing,both missing,match,both missing
+VPB,2021Q4,both missing,both missing,match,both missing
+VPB,2022Q1,both missing,both missing,match,both missing
+VPB,2022Q2,both missing,both missing,match,both missing
+VPB,2022Q3,both missing,both missing,match,both missing
+VPB,2022Q4,both missing,both missing,match,both missing
+VPB,2023Q1,both missing,both missing,match,both missing
+VPB,2023Q2,both missing,both missing,match,both missing
+VPB,2023Q3,both missing,both missing,match,both missing
+VPB,2023Q4,both missing,both missing,match,both missing
+VPB,2024Q1,both missing,both missing,match,both missing
+VPB,2024Q2,both missing,both missing,match,both missing
+VPB,2024Q3,both missing,both missing,match,both missing
+VPB,2024Q4,both missing,both missing,match,both missing
+VRE,2016Q4,both missing,both missing,both missing,both missing
+VRE,2017Q1,both missing,both missing,both missing,both missing
+VRE,2017Q2,both missing,both missing,both missing,both missing
+VRE,2017Q3,both missing,both missing,both missing,both missing
+VRE,2017Q4,match,incomplete inputs,both missing,both missing
+VRE,2018Q1,match,both missing,both missing,both missing
+VRE,2018Q2,match,both missing,match,match
+VRE,2018Q3,match,match,match,match
+VRE,2018Q4,match,match,match,match
+VRE,2019Q1,match,match,match,match
+VRE,2019Q2,match,match,match,match
+VRE,2019Q3,match,match,match,match
+VRE,2019Q4,match,match,match,match
+VRE,2020Q1,match,match,match,match
+VRE,2020Q2,both missing,both missing,match,match
+VRE,2020Q3,both missing,incomplete inputs,match,match
+VRE,2020Q4,match,incomplete inputs,match,match
+VRE,2021Q1,match,incomplete inputs,match,match
+VRE,2021Q2,match,both missing,match,match
+VRE,2021Q3,match,match,match,match
+VRE,2021Q4,match,match,match,match
+VRE,2022Q1,match,match,match,match
+VRE,2022Q2,match,match,match,match
+VRE,2022Q3,match,match,match,match
+VRE,2022Q4,match,match,match,match
+VRE,2023Q1,match,match,match,match
+VRE,2023Q2,match,match,match,match
+VRE,2023Q3,both missing,both missing,match,match
+VRE,2023Q4,both missing,incomplete inputs,match,match
+VRE,2024Q1,match,incomplete inputs,match,match
+VRE,2024Q2,match,incomplete inputs,match,match
+VRE,2024Q3,match,both missing,match,match
+VRE,2024Q4,match,match,match,match

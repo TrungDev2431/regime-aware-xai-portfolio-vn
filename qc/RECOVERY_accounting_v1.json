@@ -1,0 +1,11 @@
+{
+  "artifacts": {
+    "data/processed/financial_disclosure_registry.parquet": "17cd08e690f0751d45a3b9d74d2991984862118da8501d21a3e635e96c83b526",
+    "data/processed/financial_statement_vintages.parquet": "7ea9d186a65e2c64e4c252a2916b4a417499b282c09baf109e971a3313f9e8ad",
+    "data/processed/fundamental_features_verified.parquet": "6bb84971671d824f491d369eb4698d2a5a3a5c792f7a53b215e01e5aff4854da",
+    "data/processed/fundamental_pit_conservative.parquet": "9cc513cf345c9bcd3346f11826e1291ba77817fb1f2311c6bbc29aa5930abd1d",
+    "data/processed/fundamental_pit_verified.parquet": "37e9a166ea1135c00a738a62b931410a3043df620ff93a235e3bfc0e1951eda1"
+  },
+  "parent": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+  "scope": "accounting"
+}

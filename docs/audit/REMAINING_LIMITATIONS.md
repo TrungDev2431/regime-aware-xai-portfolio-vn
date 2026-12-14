@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Residual risk register for DATA v1.0
 
 Critical means the identified use is blocked. Material means the issue could change inference or a portfolio result. Minor means the documented residual is localized. The Core estimand is the performance of a fixed historical simulation using adjusted-price proxies. No known critical issue remains for that narrow estimand.

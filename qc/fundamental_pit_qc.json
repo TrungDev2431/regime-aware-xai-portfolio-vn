@@ -1,0 +1,27 @@
+{
+  "assumed": 1781,
+  "conservative_days": 1675,
+  "daily": 87698,
+  "decisions": {
+    "A balance only": 19,
+    "B balance only": 27,
+    "C date only, insufficient verified balance rows": 18,
+    "E copy lacks linked publication date": 58,
+    "E index lacks historical release date": 1488,
+    "E no identified consolidated listing": 171
+  },
+  "documents": {
+    "A": 26,
+    "B": 37,
+    "C": 60,
+    "E": 2593
+  },
+  "fiscal": 1781,
+  "pilot_balance": 46,
+  "pilot_dated": 64,
+  "pilot_downloaded": 84,
+  "pilot_periods": 297,
+  "request_seconds": 495.32357038799637,
+  "retrieved_pdf_hashes": 200,
+  "strict_days": 1175
+}

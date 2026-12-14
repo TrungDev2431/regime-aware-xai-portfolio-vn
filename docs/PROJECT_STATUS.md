@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](audit/FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Project status · 15 December 2026
 
 [Integrated acceptance audit](audit/scope/FINAL_PROJECT_AUDIT.md) · [Paper](../reports/scope/report.pdf) · [Slides](../slides/scope/presentation.pdf) · [Reproduction](audit/scope/REPRODUCIBILITY_REPORT.md)

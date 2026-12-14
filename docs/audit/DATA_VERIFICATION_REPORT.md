@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Independent data verification
 
 Core passed with limitations for adjusted proxy research only. See qc/FINAL_QC_REPORT.json and the checks in data.freeze. The gate initially rejected a VN30 discontinuity and floating-point range inconsistency. The final path selects the corroborated index series and applies identical scaling to OHLC.

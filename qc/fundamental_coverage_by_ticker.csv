@@ -1,0 +1,116 @@
+ticker,split,rows,A_assets,A_leverage,B_assets,B_leverage
+ACB,monthly score,41,0,0,0,0
+ACB,other,815,0,0,0,0
+BCM,monthly score,23,0,0,0,0
+BCM,other,457,0,0,0,0
+BID,initial train,358,0,0,0,0
+BID,monthly score,48,0,0,0,0
+BID,other,950,0,0,0,0
+BMP,initial train,23,0,0,0,0
+BVH,initial train,250,0,0,0,0
+BVH,monthly score,47,0,0,0,0
+BVH,other,931,0,0,0,0
+CII,initial train,144,0,0,0,0
+CTD,initial train,394,0,0,0,0
+CTG,initial train,502,0,0,0,0
+CTG,monthly score,48,0,0,0,0
+CTG,other,950,0,0,0,0
+DHG,initial train,144,0,0,0,0
+DPM,initial train,267,0,0,0,0
+EIB,initial train,451,0,0,0,0
+FPT,initial train,474,81,81,0,0
+FPT,monthly score,47,47,47,0,0
+FPT,other,919,904,904,0,0
+GAS,initial train,502,0,0,0,0
+GAS,monthly score,48,0,0,0,0
+GAS,other,950,0,0,0,0
+GMD,initial train,267,0,0,0,0
+GVR,monthly score,41,0,0,0,0
+GVR,other,815,0,0,0,0
+HDB,initial train,451,0,0,0,0
+HDB,monthly score,47,0,0,0,0
+HDB,other,919,0,0,0,0
+HPG,initial train,442,0,0,442,442
+HPG,monthly score,48,0,0,45,45
+HPG,other,950,0,0,880,880
+HSG,initial train,23,0,0,0,0
+KDC,initial train,23,0,0,0,0
+KDH,initial train,108,0,0,0,0
+KDH,monthly score,25,0,0,0,0
+KDH,other,493,0,0,0,0
+MBB,initial train,502,0,0,0,0
+MBB,monthly score,48,0,0,0,0
+MBB,other,950,0,0,0,0
+MSN,initial train,502,0,0,0,0
+MSN,monthly score,48,0,0,0,0
+MSN,other,950,0,0,0,0
+MWG,initial train,502,0,0,0,0
+MWG,monthly score,48,0,0,0,0
+MWG,other,950,0,0,0,0
+NVL,initial train,474,0,0,0,0
+NVL,monthly score,27,0,0,0,0
+NVL,other,532,0,0,0,0
+PDR,monthly score,30,0,0,0,0
+PDR,other,595,0,0,0,0
+PLX,initial train,258,0,0,0,0
+PLX,monthly score,48,0,0,0,0
+PLX,other,950,0,0,0,0
+PNJ,initial train,502,0,0,0,0
+PNJ,monthly score,19,0,0,0,0
+PNJ,other,372,0,0,0,0
+POW,initial train,235,0,0,0,0
+POW,monthly score,48,0,0,0,0
+POW,other,950,0,0,0,0
+REE,initial train,502,0,0,0,0
+REE,monthly score,7,0,0,0,0
+REE,other,135,0,0,0,0
+ROS,initial train,502,0,0,0,0
+ROS,monthly score,1,0,0,0,0
+ROS,other,19,0,0,0,0
+SAB,initial train,502,0,0,0,0
+SAB,monthly score,42,0,0,0,0
+SAB,other,834,0,0,0,0
+SBT,initial train,502,0,0,0,0
+SBT,monthly score,7,0,0,0,0
+SBT,other,135,0,0,0,0
+SHB,monthly score,17,0,0,0,0
+SHB,other,336,0,0,0,0
+SSB,monthly score,17,0,0,0,0
+SSB,other,336,0,0,0,0
+SSI,initial train,502,0,0,0,0
+SSI,monthly score,48,0,0,0,0
+SSI,other,950,0,0,0,0
+STB,initial train,502,0,0,0,0
+STB,monthly score,48,0,0,0,0
+STB,other,950,0,0,0,0
+TCB,initial train,479,0,0,0,0
+TCB,monthly score,48,0,0,0,0
+TCB,other,950,0,0,0,0
+TCH,initial train,83,0,0,0,0
+TCH,monthly score,5,0,0,0,0
+TCH,other,102,0,0,0,0
+TPB,monthly score,47,0,0,0,0
+TPB,other,919,0,0,0,0
+VCB,initial train,502,0,0,0,0
+VCB,monthly score,48,0,0,0,0
+VCB,other,950,0,0,0,0
+VHM,initial train,479,0,0,0,0
+VHM,monthly score,48,0,0,0,0
+VHM,other,950,0,0,0,0
+VIB,monthly score,29,0,0,0,0
+VIB,other,578,0,0,0,0
+VIC,initial train,502,0,0,0,0
+VIC,monthly score,48,0,0,0,0
+VIC,other,950,0,0,0,0
+VJC,initial train,502,0,0,0,0
+VJC,monthly score,48,0,0,0,0
+VJC,other,950,0,0,0,0
+VNM,initial train,502,0,0,0,0
+VNM,monthly score,48,0,0,0,0
+VNM,other,950,0,0,0,0
+VPB,initial train,502,0,0,0,0
+VPB,monthly score,48,0,0,0,0
+VPB,other,950,0,0,0,0
+VRE,initial train,502,0,0,0,0
+VRE,monthly score,48,0,0,0,0
+VRE,other,950,0,0,0,0

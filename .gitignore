@@ -41,3 +41,4 @@ slides/core/
 slides/smoke/
 !reports/full/tables/*.csv
 !docs/audit/scope/*.csv
+!docs/audit/recovered/*.csv

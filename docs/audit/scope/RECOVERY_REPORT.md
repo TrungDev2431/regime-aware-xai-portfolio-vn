@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](../FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Recovery findings · 15 December 2026
 
 The search establishes what could be recovered with current access. It cannot rule out private copies held by contributors. The [26-item request](MISSING_FILE_REQUEST.csv) gives owners, branches, filenames, producing scripts or upstream exports, coverage, minimum fields and delivery actions. Hien's first 16 entries follow the contributor QC inventory. For absent upstream exports the requested paths and schemas are proposed delivery contracts. Use authorized private storage and supply source and content hashes. No request has been sent externally.

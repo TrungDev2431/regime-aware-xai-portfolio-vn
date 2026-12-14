@@ -4,7 +4,15 @@ Does adding estimated market states improve cross-sectional rankings and net por
 
 **Result.** Adding GMM probabilities to stock-only XGBoost increased mean monthly Rank IC by 0.0341 and net Sharpe by 0.0649 in this sample. Both paired 95% intervals include zero. Adding probabilities to raw market controls changed IC by just 0.0022. Momentum earned the highest net Sharpe among those five comparisons.
 
-## Integrated edition · 15 December 2026
+## Current recovery edition · 15 December 2026
+
+[Paper](reports/recovered/report.pdf) · [Editable report](reports/recovered/report.md) · [Slides](slides/recovered/presentation.pdf) · [Figures](reports/recovered/figures) · [Recovery audit and replay](docs/audit/FUNDAMENTAL_RECOVERY_REPORT.md) · [Updated matrices](docs/audit/recovered)
+
+**81 scoring configurations, 264 portfolio scenarios and 103 passing tests.** The corrected A–V scope uses all 49 observed Alpha names without requiring dated membership. Platform capacity is irrelevant to acceptance. All 49 were historical VN30 names. Momentum led both liquidity screens. Verified and conservative balances cover 46 fiscal keys across two issuers. The regime-aware FPT result matches the two-constant control exactly. Daily valuation remains excluded.
+
+Open **Recovery** in the Streamlit sidebar for eligibility, document status, external inputs and comparisons. The earlier publications below preserve the original research record. The current [requirements](docs/audit/recovered/REQUIREMENTS_TRACEABILITY.csv) supersede earlier archive requests.
+
+## Earlier integrated edition · 15 December 2026
 
 [Paper](reports/scope/report.pdf) · [Manuscript](reports/scope/report.md) · [Slides](slides/scope/presentation.pdf) · [Editable deck](slides/scope/presentation.md) · [Figures](reports/scope/figures) · [Paired results](docs/audit/scope/contrasts.csv) · [Acceptance audit](docs/audit/scope/FINAL_PROJECT_AUDIT.md)
 
@@ -18,7 +26,7 @@ Select **Extended comparisons** in Streamlit for the combined results. The five 
 
 ## Contributor audit and exploratory extension
 
-The [updated scope report](docs/audit/FULL_SCOPE_COMPLETION_REPORT.md) documents actual contributor usage, new DATA v1.1 controls, matched comparisons and exact replay commands. This earlier checkpoint predates the assumed-delay tests. Strict fundamental, valuation and broad-universe experiments remain blocked. See [dataset usage](docs/audit/DATASET_UTILIZATION_MATRIX.csv), [model features](docs/audit/MODEL_FEATURE_USAGE_MATRIX.csv) and [portfolio usage](docs/audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv).
+The [updated scope report](docs/audit/FULL_SCOPE_COMPLETION_REPORT.md) documents actual contributor usage, new DATA v1.1 controls, matched comparisons and exact replay commands. This earlier checkpoint predates the assumed-delay tests. The recovery edition supersedes those earlier exclusions. See [dataset usage](docs/audit/DATASET_UTILIZATION_MATRIX.csv), [model features](docs/audit/MODEL_FEATURE_USAGE_MATRIX.csv) and [portfolio usage](docs/audit/PORTFOLIO_EXPERIMENT_USAGE_MATRIX.csv).
 
 ## Layout
 
@@ -89,9 +97,10 @@ python -m src.vnresearch verify-results --config core
 python -m src.vnresearch verify-results --config full
 python -m src.vnresearch generate-report --config full
 python scripts/check_publication.py
-python -m pytest -v tests data/snapshots/Trung/tests
 python scripts/trace.py
 ```
+
+Complete the [extension replay](docs/audit/scope/REPRODUCIBILITY_REPORT.md) and [recovery replay](docs/audit/FUNDAMENTAL_RECOVERY_REPORT.md) before testing a regenerated edition.
 
 The defaults populate outputs/clean-smoke, outputs/clean-core and outputs/replay-full. The dashboard and integration tests use these names. Publication runs numerical verification first and rebuilds the table inputs, exploratory fill stress, 320 dpi PNG and vector PDF figures, Markdown sources and both PDFs. Edit src/vnresearch/manuscript.py for persistent text changes. Publication paths are shared per configuration. Regenerating replaces derived publication products.
 
@@ -117,6 +126,6 @@ Open the local URL printed by Streamlit. Choose a verified experiment and one of
 
 ## Interpretation and review
 
-The adjusted return proxy cannot establish investor total returns. The universe, missing bars, historical actions and executable prices remain imperfect. The apparent Sharpe advantage over M0 changes sign if 2022 is omitted. Fundamentals, valuation, broad-universe validation and strict macro vintages require additional original evidence. Only lagged market-level flow and selected external series were tested as exploratory extensions.
+The adjusted return proxy cannot establish investor total returns. The universe, missing bars, historical actions and executable prices remain imperfect. The apparent Sharpe advantage over M0 changes sign if 2022 is omitted. Additional issuer histories, effective share intervals and strict macro vintages require further evidence. The available collection is selected.
 
 [Reproduction evidence](docs/audit/REPRODUCIBILITY_REPORT.md) · [Validity review](docs/audit/SCIENTIFIC_VALIDITY_REPORT.md) · [Requirements](docs/audit/REQUIREMENTS_TRACEABILITY.csv) · [Experiment register](docs/audit/EXPERIMENT_COMPLETION_MATRIX.csv) · [Decisions](docs/audit/DECISION_LOG.md)

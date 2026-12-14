@@ -1,0 +1,9 @@
+# Exploratory recovery design · 15 December 2026
+
+The owner corrected the universe definition. Alpha capacity is irrelevant to acceptance. Evaluate every distinct available stock identifier without requiring past VN30 membership. Use Alpha observations as evidence of coverage and the existing independently checked vendor series for mark consistency. Preserve Core market states for comparability. Run the existing dynamic rule with a VND 5 billion 20-session median, 95% coverage in 252 sessions, 60 contiguous traded sessions, no adjusted move over 10% within 252 sessions and valid marks. Stress the liquidity floor at VND 20 billion. Use the same learner, dates, purges, selection and fees. Compare all original state controls, momentum and price, liquidity and risk ablations. No selection by test performance.
+
+For partial disclosure evidence use calendar dates strictly before signal day and expire balances after 185 days from period end. Admit issuer-linked documents with legible consolidated VND balance fields, correct period and independently reconciled values. Distinguish exact issuer disclosure from confirmed issuer availability. Use log assets and leverage with fold imputation and a constant-coverage indicator control when the panel is sparse. No complete-case portfolio with fewer than five covered stocks. Keep both vintage categories separate. No valuation from statement-end observations without verified effective intervals. Additional external market returns must use only earlier dates. All tests are post-protocol.
+
+## Post-fit diagnostic
+
+The strict soft model assigned zero monthly SHAP to both fiscal columns. To isolate random feature sampling when the input count changes, refit the two stock models with two constant columns in the same positions and compare to the strict models. Preserve the previous runs.

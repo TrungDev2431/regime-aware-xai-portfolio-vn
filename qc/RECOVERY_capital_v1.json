@@ -1,0 +1,8 @@
+{
+  "artifacts": {
+    "data/processed/shares_outstanding_history.parquet": "67cafb234e47722be8d4740744285481def0b17da912f40a647938aac12db630",
+    "data/processed/valuation_pit_verified.parquet": "01d1cc0ba8d1a22a8f9c1b6e4f1986bdbfd70552eb1225e9e9a65f0f299b1b68"
+  },
+  "parent": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+  "scope": "capital"
+}

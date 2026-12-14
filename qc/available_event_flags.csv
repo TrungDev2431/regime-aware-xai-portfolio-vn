@@ -1,0 +1,931 @@
+date,ticker,basis_event,extreme,divergence,action_status
+2018-01-04,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-01-11,SHB,True,False,False,vendor factor proxy
+2018-01-15,SAB,True,False,False,vendor factor proxy
+2018-01-15,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-01-17,MBB,True,False,False,vendor factor proxy
+2018-01-19,MSN,False,False,True,"Alpha disagreement, separate marks"
+2018-01-22,DPM,False,False,True,"Alpha disagreement, separate marks"
+2018-01-22,VJC,True,False,False,vendor factor proxy
+2018-01-29,NT2,False,False,True,"Alpha disagreement, separate marks"
+2018-01-30,NT2,False,False,True,"Alpha disagreement, separate marks"
+2018-01-31,CTD,False,False,True,"Alpha disagreement, separate marks"
+2018-02-01,MWG,False,False,True,"Alpha disagreement, separate marks"
+2018-02-06,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-06,KBC,False,False,True,"Alpha disagreement, separate marks"
+2018-02-06,MSN,False,False,True,"Alpha disagreement, separate marks"
+2018-02-06,VPB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-07,VCB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-07,VIB,False,True,True,unresolved adjusted jump
+2018-02-09,VCB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-13,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-21,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-02-22,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-02-26,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-02-27,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-02-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-02-28,REE,True,False,False,vendor factor proxy
+2018-03-05,BID,False,False,True,"Alpha disagreement, separate marks"
+2018-03-05,VRE,False,False,True,"Alpha disagreement, separate marks"
+2018-03-06,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-06,BID,False,False,True,"Alpha disagreement, separate marks"
+2018-03-06,MBB,False,False,True,"Alpha disagreement, separate marks"
+2018-03-06,VPB,False,False,True,"Alpha disagreement, separate marks"
+2018-03-09,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-09,GMD,True,False,False,vendor factor proxy
+2018-03-12,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-03-13,EIB,False,False,True,"Alpha disagreement, separate marks"
+2018-03-16,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-20,ACB,True,False,False,vendor factor proxy
+2018-03-21,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-22,BCM,False,True,False,unresolved adjusted jump
+2018-03-23,NVL,True,False,False,vendor factor proxy
+2018-03-26,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-27,NVL,True,False,False,vendor factor proxy
+2018-03-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-30,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-03-30,HSG,True,False,False,vendor factor proxy
+2018-04-03,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-04-06,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-04-19,KDC,False,False,True,"Alpha disagreement, separate marks"
+2018-04-19,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-04-20,MWG,False,False,True,"Alpha disagreement, separate marks"
+2018-04-20,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-04-23,CII,False,False,True,"Alpha disagreement, separate marks"
+2018-04-24,CII,False,False,True,"Alpha disagreement, separate marks"
+2018-04-24,MWG,True,False,False,vendor factor proxy
+2018-04-27,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-04-27,PDR,True,False,False,vendor factor proxy
+2018-05-03,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-05-08,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-05-09,BCM,False,True,True,unresolved adjusted jump
+2018-05-09,VJC,True,False,False,vendor factor proxy
+2018-05-10,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-05-17,NT2,True,False,False,vendor factor proxy
+2018-05-18,BCM,False,True,True,unresolved adjusted jump
+2018-05-18,MSN,False,False,True,"Alpha disagreement, separate marks"
+2018-05-21,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-05-21,MSN,False,False,True,"Alpha disagreement, separate marks"
+2018-05-23,BCM,False,True,True,unresolved adjusted jump
+2018-05-25,FPT,True,False,False,vendor factor proxy
+2018-05-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-05-28,VIB,False,True,False,unresolved adjusted jump
+2018-05-29,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-05-29,SHB,False,True,False,unresolved adjusted jump
+2018-05-31,HSG,True,False,False,vendor factor proxy
+2018-05-31,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-06-04,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-04,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-06-05,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-05,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-06-05,VNM,True,False,False,vendor factor proxy
+2018-06-06,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-07,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-08,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-11,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-12,HPG,True,False,False,vendor factor proxy
+2018-06-13,TCH,False,False,True,"Alpha disagreement, separate marks"
+2018-06-14,DPM,True,False,False,vendor factor proxy
+2018-06-14,PNJ,True,False,False,vendor factor proxy
+2018-06-18,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-06-18,VPB,True,False,False,vendor factor proxy
+2018-06-19,GVR,False,True,False,unresolved adjusted jump
+2018-06-19,MWG,False,False,True,"Alpha disagreement, separate marks"
+2018-06-19,REE,False,False,True,"Alpha disagreement, separate marks"
+2018-06-20,GVR,False,True,False,unresolved adjusted jump
+2018-06-20,HDB,True,False,False,vendor factor proxy
+2018-06-21,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-06-21,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-06-22,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-22,SBT,False,False,True,"Alpha disagreement, separate marks"
+2018-06-25,PLX,True,False,False,vendor factor proxy
+2018-06-27,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-06-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-06-28,GAS,True,False,False,vendor factor proxy
+2018-06-28,VIC,True,False,False,vendor factor proxy
+2018-06-29,CII,False,False,True,"Alpha disagreement, separate marks"
+2018-06-29,SBT,False,False,True,"Alpha disagreement, separate marks"
+2018-06-29,VJC,True,False,False,vendor factor proxy
+2018-07-03,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-03,SBT,False,False,True,"Alpha disagreement, separate marks"
+2018-07-04,BCM,False,True,False,unresolved adjusted jump
+2018-07-04,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-07-04,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-05,TCB,True,False,True,vendor factor proxy
+2018-07-05,TCH,True,False,False,vendor factor proxy
+2018-07-06,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-06,MBB,True,False,False,vendor factor proxy
+2018-07-06,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-09,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-09,TPB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-11,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-12,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-13,NT2,True,False,False,vendor factor proxy
+2018-07-19,POW,False,True,False,unresolved adjusted jump
+2018-07-19,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-20,BCM,False,True,True,unresolved adjusted jump
+2018-07-20,GVR,False,True,True,unresolved adjusted jump
+2018-07-20,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-20,VJC,False,False,True,"Alpha disagreement, separate marks"
+2018-07-23,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-23,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-24,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-25,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-07-25,TCB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-26,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-07-26,BCM,False,True,True,unresolved adjusted jump
+2018-07-27,BCM,False,True,True,unresolved adjusted jump
+2018-07-30,DHG,True,False,False,vendor factor proxy
+2018-07-30,TCH,False,False,True,"Alpha disagreement, separate marks"
+2018-07-31,BCM,False,True,True,unresolved adjusted jump
+2018-08-01,BCM,False,True,True,unresolved adjusted jump
+2018-08-02,BVH,True,False,False,vendor factor proxy
+2018-08-08,PNJ,True,False,False,vendor factor proxy
+2018-08-09,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-08-09,KDC,True,False,False,vendor factor proxy
+2018-08-13,CTD,True,False,False,vendor factor proxy
+2018-08-16,FPT,True,False,False,vendor factor proxy
+2018-08-27,GAS,True,False,False,vendor factor proxy
+2018-08-30,MSN,False,False,True,"Alpha disagreement, separate marks"
+2018-08-31,VHM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-04,VHM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-04,VJC,False,False,True,"Alpha disagreement, separate marks"
+2018-09-05,VJC,True,False,True,vendor factor proxy
+2018-09-05,VNM,True,False,False,vendor factor proxy
+2018-09-06,ACB,True,False,False,vendor factor proxy
+2018-09-06,TPB,False,False,True,"Alpha disagreement, separate marks"
+2018-09-07,TCH,False,False,True,"Alpha disagreement, separate marks"
+2018-09-07,TPB,False,False,True,"Alpha disagreement, separate marks"
+2018-09-10,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-09-10,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-13,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-17,GMD,False,False,True,"Alpha disagreement, separate marks"
+2018-09-18,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-19,BCM,False,True,True,unresolved adjusted jump
+2018-09-20,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-20,NT2,True,False,False,vendor factor proxy
+2018-09-21,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-09-21,KDC,False,False,True,"Alpha disagreement, separate marks"
+2018-09-21,KDH,True,False,False,vendor factor proxy
+2018-09-24,KDC,False,False,True,"Alpha disagreement, separate marks"
+2018-09-24,NVL,False,False,True,"Alpha disagreement, separate marks"
+2018-10-01,BCM,False,True,False,unresolved adjusted jump
+2018-10-03,GVR,False,True,False,unresolved adjusted jump
+2018-10-04,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-10-04,SSI,True,False,False,vendor factor proxy
+2018-10-05,VCB,True,False,False,vendor factor proxy
+2018-10-08,VHM,True,False,False,vendor factor proxy
+2018-10-09,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-10-11,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-10-11,GVR,False,True,True,unresolved adjusted jump
+2018-10-12,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-10-16,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-10-16,SAB,True,False,False,vendor factor proxy
+2018-10-17,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-10-18,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-10-18,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-10-24,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-10-26,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-10-29,VRE,False,False,True,"Alpha disagreement, separate marks"
+2018-10-30,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-10-31,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-10-31,VRE,True,False,False,vendor factor proxy
+2018-11-01,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-11-02,TPB,False,False,True,"Alpha disagreement, separate marks"
+2018-11-05,TPB,False,False,True,"Alpha disagreement, separate marks"
+2018-11-07,VIB,True,False,False,vendor factor proxy
+2018-11-09,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-11-14,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-11-15,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-11-16,VIB,True,False,False,vendor factor proxy
+2018-11-19,MWG,True,False,False,vendor factor proxy
+2018-11-23,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-11-26,SAB,True,False,False,vendor factor proxy
+2018-11-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-11-30,BVH,False,False,True,"Alpha disagreement, separate marks"
+2018-12-03,BVH,False,False,True,"Alpha disagreement, separate marks"
+2018-12-04,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-12-06,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-12-07,BCM,False,False,True,"Alpha disagreement, separate marks"
+2018-12-07,BMP,True,False,False,vendor factor proxy
+2018-12-07,TPB,True,True,True,unresolved adjusted jump
+2018-12-11,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-12-11,SHB,False,False,True,"Alpha disagreement, separate marks"
+2018-12-19,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-12-24,POW,False,False,True,"Alpha disagreement, separate marks"
+2018-12-24,SBT,True,False,False,vendor factor proxy
+2018-12-26,ACB,False,False,True,"Alpha disagreement, separate marks"
+2018-12-26,HSG,False,False,True,"Alpha disagreement, separate marks"
+2018-12-27,GVR,False,False,True,"Alpha disagreement, separate marks"
+2018-12-27,NT2,True,False,False,vendor factor proxy
+2018-12-27,POW,False,False,True,"Alpha disagreement, separate marks"
+2018-12-27,VNM,True,False,False,vendor factor proxy
+2018-12-28,PNJ,True,False,False,vendor factor proxy
+2018-12-28,SAB,False,False,True,"Alpha disagreement, separate marks"
+2018-12-28,VIC,False,False,True,"Alpha disagreement, separate marks"
+2019-01-02,GVR,False,False,True,"Alpha disagreement, separate marks"
+2019-01-02,HDB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-02,PLX,False,False,True,"Alpha disagreement, separate marks"
+2019-01-02,SAB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-03,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-03,SAB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-04,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-08,ACB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-08,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-14,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-14,SBT,True,False,False,vendor factor proxy
+2019-01-15,ACB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-15,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-15,TPB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-16,GVR,False,False,True,"Alpha disagreement, separate marks"
+2019-01-18,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-01-25,EIB,False,False,True,"Alpha disagreement, separate marks"
+2019-01-31,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-02-01,KDC,False,False,True,"Alpha disagreement, separate marks"
+2019-02-11,KDC,False,False,True,"Alpha disagreement, separate marks"
+2019-02-11,VIC,False,False,True,"Alpha disagreement, separate marks"
+2019-02-15,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-02-18,DHG,False,False,True,"Alpha disagreement, separate marks"
+2019-02-21,VHM,False,False,True,"Alpha disagreement, separate marks"
+2019-02-22,VHM,False,False,True,"Alpha disagreement, separate marks"
+2019-02-25,TCH,False,False,True,"Alpha disagreement, separate marks"
+2019-02-26,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-02-26,REE,True,False,False,vendor factor proxy
+2019-02-27,DPM,True,False,False,vendor factor proxy
+2019-03-13,DHG,True,False,False,vendor factor proxy
+2019-03-15,GAS,True,False,False,vendor factor proxy
+2019-03-21,GVR,False,True,False,unresolved adjusted jump
+2019-03-29,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-04-01,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-04-05,MBB,True,False,False,vendor factor proxy
+2019-04-18,SAB,False,False,True,"Alpha disagreement, separate marks"
+2019-04-22,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-04-22,HSG,True,False,False,vendor factor proxy
+2019-04-23,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-04-23,VJC,True,False,False,vendor factor proxy
+2019-04-24,PDR,True,False,False,vendor factor proxy
+2019-05-02,BVH,False,False,True,"Alpha disagreement, separate marks"
+2019-05-06,KDC,False,False,True,"Alpha disagreement, separate marks"
+2019-05-07,KDC,False,False,True,"Alpha disagreement, separate marks"
+2019-05-17,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-05-17,FPT,True,False,False,vendor factor proxy
+2019-05-17,VRE,True,False,False,vendor factor proxy
+2019-05-23,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-05-23,MWG,True,False,False,vendor factor proxy
+2019-05-24,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-05-30,PLX,True,False,False,vendor factor proxy
+2019-06-04,BMP,True,False,False,vendor factor proxy
+2019-06-04,HPG,True,False,False,vendor factor proxy
+2019-06-05,PNJ,True,False,False,vendor factor proxy
+2019-06-05,VIB,True,False,False,vendor factor proxy
+2019-06-05,VNM,True,False,False,vendor factor proxy
+2019-06-11,KDH,True,False,False,vendor factor proxy
+2019-06-11,SBT,False,False,True,"Alpha disagreement, separate marks"
+2019-06-12,SBT,False,False,True,"Alpha disagreement, separate marks"
+2019-06-13,DPM,True,False,False,vendor factor proxy
+2019-06-24,MSN,False,False,True,"Alpha disagreement, separate marks"
+2019-06-27,BCM,True,False,False,vendor factor proxy
+2019-06-28,CTD,False,False,True,"Alpha disagreement, separate marks"
+2019-06-28,CTG,False,False,True,"Alpha disagreement, separate marks"
+2019-06-28,DHG,False,False,True,"Alpha disagreement, separate marks"
+2019-07-01,CTG,False,False,True,"Alpha disagreement, separate marks"
+2019-07-01,DHG,False,False,True,"Alpha disagreement, separate marks"
+2019-07-01,GAS,False,False,True,"Alpha disagreement, separate marks"
+2019-07-02,NVL,True,False,False,vendor factor proxy
+2019-07-04,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-07-04,VIB,False,False,True,"Alpha disagreement, separate marks"
+2019-07-05,TCH,True,False,False,vendor factor proxy
+2019-07-05,VIB,True,False,True,vendor factor proxy
+2019-07-09,SBT,True,False,False,vendor factor proxy
+2019-07-12,KBC,True,False,False,vendor factor proxy
+2019-07-19,EIB,False,False,True,"Alpha disagreement, separate marks"
+2019-07-23,PNJ,True,False,False,vendor factor proxy
+2019-07-25,ACB,True,False,False,vendor factor proxy
+2019-07-29,PVD,False,False,True,"Alpha disagreement, separate marks"
+2019-08-08,ACB,False,False,True,"Alpha disagreement, separate marks"
+2019-08-08,GVR,True,False,False,vendor factor proxy
+2019-08-08,VHM,True,False,False,vendor factor proxy
+2019-08-14,VIB,True,False,False,vendor factor proxy
+2019-08-15,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-08-15,FPT,True,False,False,vendor factor proxy
+2019-08-29,GAS,True,False,False,vendor factor proxy
+2019-09-03,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-09-05,SAB,True,False,False,vendor factor proxy
+2019-09-16,VNM,True,False,False,vendor factor proxy
+2019-09-18,MBB,False,False,True,"Alpha disagreement, separate marks"
+2019-09-20,ACB,False,False,True,"Alpha disagreement, separate marks"
+2019-09-26,CTD,True,False,False,vendor factor proxy
+2019-10-04,SSI,True,False,False,vendor factor proxy
+2019-10-24,KBC,True,False,False,vendor factor proxy
+2019-11-05,GMD,True,False,False,vendor factor proxy
+2019-11-07,BID,True,False,False,vendor factor proxy
+2019-11-15,BVH,True,False,False,vendor factor proxy
+2019-11-21,ACB,False,False,True,"Alpha disagreement, separate marks"
+2019-11-21,EIB,False,False,True,"Alpha disagreement, separate marks"
+2019-11-22,EIB,False,False,True,"Alpha disagreement, separate marks"
+2019-11-22,TCH,True,False,False,vendor factor proxy
+2019-11-22,VPB,False,False,True,"Alpha disagreement, separate marks"
+2019-11-28,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-11-29,BCM,False,False,True,"Alpha disagreement, separate marks"
+2019-11-29,KDC,True,False,False,vendor factor proxy
+2019-12-03,GVR,False,True,True,unresolved adjusted jump
+2019-12-04,BMP,True,False,False,vendor factor proxy
+2019-12-17,PDR,True,False,False,vendor factor proxy
+2019-12-26,VNM,True,False,False,vendor factor proxy
+2019-12-30,VCB,True,False,False,vendor factor proxy
+2020-01-08,PDR,False,False,True,"Alpha disagreement, separate marks"
+2020-01-09,NT2,True,False,False,vendor factor proxy
+2020-01-09,PDR,False,False,True,"Alpha disagreement, separate marks"
+2020-01-31,BVH,False,False,True,"Alpha disagreement, separate marks"
+2020-02-03,BCM,False,True,False,unresolved adjusted jump
+2020-02-03,BVH,False,False,True,"Alpha disagreement, separate marks"
+2020-02-03,GMD,False,False,True,"Alpha disagreement, separate marks"
+2020-02-03,MSN,False,False,True,"Alpha disagreement, separate marks"
+2020-02-04,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-02-04,MSN,False,False,True,"Alpha disagreement, separate marks"
+2020-02-04,SHB,True,True,True,unresolved adjusted jump
+2020-02-05,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-02-13,SAB,True,False,False,vendor factor proxy
+2020-02-27,SHB,False,True,False,unresolved adjusted jump
+2020-02-28,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-02,REE,True,False,False,vendor factor proxy
+2020-03-02,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-03,GVR,False,False,True,"Alpha disagreement, separate marks"
+2020-03-03,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,CII,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,CTD,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,POW,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-09,VIB,False,True,False,unresolved adjusted jump
+2020-03-10,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-10,KDC,False,False,True,"Alpha disagreement, separate marks"
+2020-03-10,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-12,CTD,False,False,True,"Alpha disagreement, separate marks"
+2020-03-12,MSN,False,False,True,"Alpha disagreement, separate marks"
+2020-03-12,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2020-03-12,VRE,False,False,True,"Alpha disagreement, separate marks"
+2020-03-13,POW,False,False,True,"Alpha disagreement, separate marks"
+2020-03-13,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-13,TCB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-16,POW,False,False,True,"Alpha disagreement, separate marks"
+2020-03-16,SAB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-17,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-17,HDB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-17,SAB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-18,CII,False,False,True,"Alpha disagreement, separate marks"
+2020-03-18,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-03-19,CII,False,False,True,"Alpha disagreement, separate marks"
+2020-03-19,HDB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-19,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-03-20,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-20,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-20,BVH,False,False,True,"Alpha disagreement, separate marks"
+2020-03-23,BVH,False,False,True,"Alpha disagreement, separate marks"
+2020-03-23,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-03-23,KDC,False,False,True,"Alpha disagreement, separate marks"
+2020-03-23,VIB,False,True,False,unresolved adjusted jump
+2020-03-24,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-25,BCM,False,True,True,unresolved adjusted jump
+2020-03-25,VHM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-26,CII,False,False,True,"Alpha disagreement, separate marks"
+2020-03-26,SBT,False,False,True,"Alpha disagreement, separate marks"
+2020-03-27,DHG,False,False,True,"Alpha disagreement, separate marks"
+2020-03-27,SBT,False,False,True,"Alpha disagreement, separate marks"
+2020-03-30,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-30,MWG,False,False,True,"Alpha disagreement, separate marks"
+2020-03-30,PLX,True,False,False,vendor factor proxy
+2020-03-30,VHM,False,False,True,"Alpha disagreement, separate marks"
+2020-03-31,CTD,False,False,True,"Alpha disagreement, separate marks"
+2020-03-31,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-01,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-01,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-01,PNJ,True,False,False,vendor factor proxy
+2020-04-06,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-04-07,SBT,False,False,True,"Alpha disagreement, separate marks"
+2020-04-08,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-09,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-09,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-09,SSI,True,False,False,vendor factor proxy
+2020-04-13,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-16,BCM,False,True,True,unresolved adjusted jump
+2020-04-17,BCM,False,True,False,unresolved adjusted jump
+2020-04-21,BCM,False,True,False,unresolved adjusted jump
+2020-04-21,CII,False,False,True,"Alpha disagreement, separate marks"
+2020-04-22,SAB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-22,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-04-23,HSG,True,False,False,vendor factor proxy
+2020-04-27,DPM,True,False,False,vendor factor proxy
+2020-04-28,SAB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-05,BMP,True,False,False,vendor factor proxy
+2020-05-11,DHG,True,False,False,vendor factor proxy
+2020-05-13,FPT,True,False,False,vendor factor proxy
+2020-05-21,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-21,HDB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-21,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-22,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-22,HDB,False,False,True,"Alpha disagreement, separate marks"
+2020-05-22,PDR,True,False,False,vendor factor proxy
+2020-05-22,SHB,False,False,False,no large flag
+2020-05-22,TCB,False,False,True,"Alpha disagreement, separate marks"
+2020-06-11,SBT,False,False,True,"Alpha disagreement, separate marks"
+2020-06-12,GAS,False,False,True,"Alpha disagreement, separate marks"
+2020-06-12,PLX,False,False,True,"Alpha disagreement, separate marks"
+2020-06-12,SBT,False,False,True,"Alpha disagreement, separate marks"
+2020-06-12,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-06-17,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-06-19,VIC,False,False,True,"Alpha disagreement, separate marks"
+2020-06-22,VIC,False,False,True,"Alpha disagreement, separate marks"
+2020-06-29,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-06-29,VNM,True,False,False,vendor factor proxy
+2020-07-09,TCH,True,False,False,vendor factor proxy
+2020-07-14,DHG,True,False,False,vendor factor proxy
+2020-07-14,GAS,True,False,False,vendor factor proxy
+2020-07-17,BMP,True,False,False,vendor factor proxy
+2020-07-20,SSI,True,False,False,vendor factor proxy
+2020-07-23,NT2,True,False,False,vendor factor proxy
+2020-07-27,ACB,False,False,True,"Alpha disagreement, separate marks"
+2020-07-29,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-07-29,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-07-29,HPG,True,False,False,vendor factor proxy
+2020-07-30,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-07-31,KDH,False,False,True,"Alpha disagreement, separate marks"
+2020-07-31,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-08-04,BCM,False,True,False,unresolved adjusted jump
+2020-08-05,DPM,True,False,False,vendor factor proxy
+2020-08-06,VIB,False,False,True,"Alpha disagreement, separate marks"
+2020-08-07,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-08-11,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-08-17,FPT,True,False,False,vendor factor proxy
+2020-08-19,KDH,True,False,False,vendor factor proxy
+2020-08-19,SHB,False,False,True,"Alpha disagreement, separate marks"
+2020-08-20,ACB,True,False,False,vendor factor proxy
+2020-08-27,KDC,True,False,False,vendor factor proxy
+2020-08-28,CTD,True,False,False,vendor factor proxy
+2020-09-01,BCM,False,False,True,"Alpha disagreement, separate marks"
+2020-09-03,GMD,True,False,False,vendor factor proxy
+2020-09-03,PLX,True,False,False,vendor factor proxy
+2020-09-22,GVR,True,False,False,vendor factor proxy
+2020-09-29,VNM,True,False,False,vendor factor proxy
+2020-10-01,HDB,True,False,False,vendor factor proxy
+2020-10-05,MBB,True,False,False,vendor factor proxy
+2020-10-05,REE,False,False,True,"Alpha disagreement, separate marks"
+2020-10-05,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-10-06,VIB,False,True,False,unresolved adjusted jump
+2020-10-07,BMP,True,False,False,vendor factor proxy
+2020-10-19,MWG,True,False,False,vendor factor proxy
+2020-10-20,BVH,True,False,False,vendor factor proxy
+2020-10-22,CII,True,False,False,vendor factor proxy
+2020-10-23,SBT,True,False,False,vendor factor proxy
+2020-10-26,BMP,False,False,True,"Alpha disagreement, separate marks"
+2020-10-29,MSN,False,False,True,"Alpha disagreement, separate marks"
+2020-11-03,KBC,False,False,True,"Alpha disagreement, separate marks"
+2020-11-06,PDR,True,False,False,vendor factor proxy
+2020-11-18,POW,True,False,False,vendor factor proxy
+2020-11-19,VIB,True,False,False,vendor factor proxy
+2020-11-25,BCM,True,False,False,vendor factor proxy
+2020-11-27,HDB,True,False,False,vendor factor proxy
+2020-11-30,SAB,True,False,False,vendor factor proxy
+2020-11-30,TPB,True,False,False,vendor factor proxy
+2020-12-01,TCH,False,False,True,"Alpha disagreement, separate marks"
+2020-12-08,PNJ,True,False,False,vendor factor proxy
+2020-12-10,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2020-12-11,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2020-12-17,CTG,True,False,False,vendor factor proxy
+2020-12-17,KDC,True,False,False,vendor factor proxy
+2020-12-17,MSN,True,False,False,vendor factor proxy
+2020-12-21,VCB,True,False,False,vendor factor proxy
+2020-12-29,TCH,True,False,False,vendor factor proxy
+2020-12-30,EIB,False,False,True,"Alpha disagreement, separate marks"
+2020-12-31,BID,True,False,False,vendor factor proxy
+2021-01-05,VNM,True,False,False,vendor factor proxy
+2021-01-06,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-01-20,NVL,True,False,False,vendor factor proxy
+2021-01-25,DPM,True,False,False,vendor factor proxy
+2021-01-28,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-01-29,SAB,False,False,True,"Alpha disagreement, separate marks"
+2021-01-29,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-02-01,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-02-04,BMP,True,False,False,vendor factor proxy
+2021-02-05,NT2,True,False,False,vendor factor proxy
+2021-03-02,SAB,True,False,False,vendor factor proxy
+2021-03-15,PNJ,True,False,False,vendor factor proxy
+2021-03-23,PDR,True,False,False,vendor factor proxy
+2021-03-30,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2021-04-01,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-04-05,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-04-06,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-04-15,BCM,False,False,True,"Alpha disagreement, separate marks"
+2021-04-16,BCM,False,False,True,"Alpha disagreement, separate marks"
+2021-04-26,PDR,True,False,False,vendor factor proxy
+2021-04-28,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-04-29,NVL,False,False,True,"Alpha disagreement, separate marks"
+2021-05-06,SHB,True,False,True,vendor factor proxy
+2021-05-07,DHG,True,False,False,vendor factor proxy
+2021-05-14,SHB,False,False,False,no large flag
+2021-05-17,BMP,True,False,False,vendor factor proxy
+2021-05-17,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-05-31,HPG,True,False,False,vendor factor proxy
+2021-06-01,FPT,True,False,False,vendor factor proxy
+2021-06-01,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-06-07,VNM,True,False,False,vendor factor proxy
+2021-06-08,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-06-09,NVL,True,False,False,vendor factor proxy
+2021-06-09,SSB,False,False,True,"Alpha disagreement, separate marks"
+2021-06-09,VIB,True,False,False,vendor factor proxy
+2021-06-10,ACB,True,False,False,vendor factor proxy
+2021-06-10,SSB,False,False,True,"Alpha disagreement, separate marks"
+2021-06-11,KDH,True,False,False,vendor factor proxy
+2021-06-15,HSG,True,False,False,vendor factor proxy
+2021-06-15,SSI,True,False,False,vendor factor proxy
+2021-06-23,PLX,True,False,False,vendor factor proxy
+2021-06-28,GAS,True,False,True,vendor factor proxy
+2021-07-01,MSN,True,False,False,vendor factor proxy
+2021-07-05,DPM,True,False,False,vendor factor proxy
+2021-07-06,BID,False,False,True,"Alpha disagreement, separate marks"
+2021-07-06,CTG,False,False,True,"Alpha disagreement, separate marks"
+2021-07-06,MBB,False,False,True,"Alpha disagreement, separate marks"
+2021-07-06,MWG,False,False,True,"Alpha disagreement, separate marks"
+2021-07-06,SBT,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,BID,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,CTG,True,False,True,vendor factor proxy
+2021-07-07,DPM,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,GMD,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,GVR,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,HPG,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,MBB,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,MWG,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,PLX,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,SBT,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,SSI,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,TCH,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,VHM,False,False,True,"Alpha disagreement, separate marks"
+2021-07-07,VRE,False,False,True,"Alpha disagreement, separate marks"
+2021-07-12,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-07-12,MBB,True,False,False,vendor factor proxy
+2021-07-22,BCM,True,False,False,vendor factor proxy
+2021-07-23,SSB,True,False,False,vendor factor proxy
+2021-08-13,GMD,True,False,False,vendor factor proxy
+2021-08-16,FPT,True,False,False,vendor factor proxy
+2021-08-17,VIC,True,False,False,vendor factor proxy
+2021-08-19,VIC,False,False,True,"Alpha disagreement, separate marks"
+2021-08-23,KDC,True,False,False,vendor factor proxy
+2021-08-26,HDB,True,False,False,vendor factor proxy
+2021-08-30,MWG,True,False,False,MWG event correction
+2021-09-07,VNM,True,False,False,vendor factor proxy
+2021-09-08,SSI,True,False,False,vendor factor proxy
+2021-09-10,TCH,True,False,False,vendor factor proxy
+2021-09-13,TCH,False,False,True,"Alpha disagreement, separate marks"
+2021-09-15,VHM,True,False,False,vendor factor proxy
+2021-09-22,CTD,True,False,False,vendor factor proxy
+2021-09-29,NT2,True,False,False,vendor factor proxy
+2021-09-30,POW,True,False,False,vendor factor proxy
+2021-10-04,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-10-05,SHB,False,False,True,"Alpha disagreement, separate marks"
+2021-10-07,VPB,True,False,False,vendor factor proxy
+2021-10-13,GVR,True,False,False,vendor factor proxy
+2021-10-13,SSB,True,False,False,vendor factor proxy
+2021-11-01,EIB,False,False,True,"Alpha disagreement, separate marks"
+2021-11-08,BVH,True,False,False,vendor factor proxy
+2021-11-11,SHB,True,False,False,vendor factor proxy
+2021-11-30,KDC,True,False,True,vendor factor proxy
+2021-12-09,PNJ,True,False,False,vendor factor proxy
+2021-12-10,BCM,True,False,False,vendor factor proxy
+2021-12-14,CTG,True,False,False,vendor factor proxy
+2021-12-20,TPB,True,False,False,vendor factor proxy
+2021-12-22,POW,False,False,True,"Alpha disagreement, separate marks"
+2021-12-22,VCB,True,False,False,vendor factor proxy
+2021-12-23,BID,True,False,False,vendor factor proxy
+2021-12-24,NVL,True,False,False,vendor factor proxy
+2022-01-07,DHG,False,False,True,"Alpha disagreement, separate marks"
+2022-01-07,SAB,True,False,False,vendor factor proxy
+2022-01-07,SHB,False,False,True,"Alpha disagreement, separate marks"
+2022-01-10,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-01-10,CII,False,False,True,"Alpha disagreement, separate marks"
+2022-01-10,VNM,True,False,False,vendor factor proxy
+2022-01-11,TCH,False,False,True,"Alpha disagreement, separate marks"
+2022-01-13,TCH,True,False,False,vendor factor proxy
+2022-01-14,BMP,True,False,False,vendor factor proxy
+2022-01-17,SSB,True,False,False,vendor factor proxy
+2022-01-18,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-01-18,SHB,False,False,True,"Alpha disagreement, separate marks"
+2022-01-19,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-01-19,SHB,False,False,True,"Alpha disagreement, separate marks"
+2022-01-19,VJC,False,False,True,"Alpha disagreement, separate marks"
+2022-01-21,BID,False,False,True,"Alpha disagreement, separate marks"
+2022-01-27,DPM,True,False,False,vendor factor proxy
+2022-02-24,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-03-02,SAB,True,False,False,vendor factor proxy
+2022-03-04,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-03-07,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-03-07,PNJ,True,False,False,vendor factor proxy
+2022-04-01,DHG,True,False,False,vendor factor proxy
+2022-04-04,NT2,True,False,False,vendor factor proxy
+2022-04-12,MSN,True,False,False,vendor factor proxy
+2022-04-19,KDC,True,False,False,vendor factor proxy
+2022-04-19,REE,True,False,False,vendor factor proxy
+2022-04-19,SHB,False,False,True,"Alpha disagreement, separate marks"
+2022-04-20,PDR,True,False,False,vendor factor proxy
+2022-04-25,TPB,False,False,True,"Alpha disagreement, separate marks"
+2022-04-25,VIC,False,False,True,"Alpha disagreement, separate marks"
+2022-04-26,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-04-26,TPB,False,False,True,"Alpha disagreement, separate marks"
+2022-04-27,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-04-28,PVD,True,False,False,vendor factor proxy
+2022-05-04,VIB,False,False,True,"Alpha disagreement, separate marks"
+2022-05-05,VIB,False,False,True,"Alpha disagreement, separate marks"
+2022-05-10,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-05-11,BMP,True,False,False,vendor factor proxy
+2022-05-12,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2022-05-13,VIB,True,False,False,vendor factor proxy
+2022-05-16,VIB,False,False,True,"Alpha disagreement, separate marks"
+2022-05-17,REE,True,False,False,vendor factor proxy
+2022-05-20,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-05-24,VIB,False,False,True,"Alpha disagreement, separate marks"
+2022-05-31,VHM,True,False,False,vendor factor proxy
+2022-06-02,ACB,True,False,False,vendor factor proxy
+2022-06-07,CII,False,False,True,"Alpha disagreement, separate marks"
+2022-06-07,MWG,True,False,False,vendor factor proxy
+2022-06-09,VNM,False,False,True,"Alpha disagreement, separate marks"
+2022-06-10,GAS,False,False,True,"Alpha disagreement, separate marks"
+2022-06-13,FPT,True,False,False,vendor factor proxy
+2022-06-16,MWG,True,False,True,vendor factor proxy
+2022-06-16,SSB,True,False,False,vendor factor proxy
+2022-06-16,VRE,False,False,True,"Alpha disagreement, separate marks"
+2022-06-17,HPG,True,False,False,vendor factor proxy
+2022-06-20,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-06-21,KBC,True,False,False,vendor factor proxy
+2022-06-22,SSI,True,False,True,vendor factor proxy
+2022-06-23,PNJ,True,False,False,vendor factor proxy
+2022-06-27,NVL,False,False,True,"Alpha disagreement, separate marks"
+2022-06-28,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-06-28,NVL,False,False,True,"Alpha disagreement, separate marks"
+2022-06-29,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-06-30,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-07-01,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-07-01,SBT,False,False,True,"Alpha disagreement, separate marks"
+2022-07-01,VIB,False,False,True,"Alpha disagreement, separate marks"
+2022-07-01,VNM,False,False,True,"Alpha disagreement, separate marks"
+2022-07-04,GAS,True,False,False,vendor factor proxy
+2022-07-04,KDH,True,False,False,vendor factor proxy
+2022-07-04,MSN,True,False,False,vendor factor proxy
+2022-07-06,VNM,True,False,False,vendor factor proxy
+2022-07-07,VIC,False,False,True,"Alpha disagreement, separate marks"
+2022-07-20,DPM,True,False,True,vendor factor proxy
+2022-07-22,TCH,True,False,False,vendor factor proxy
+2022-08-05,PVD,True,False,False,vendor factor proxy
+2022-08-19,KDC,True,False,False,vendor factor proxy
+2022-08-22,MBB,True,False,False,vendor factor proxy
+2022-08-24,FPT,True,False,False,vendor factor proxy
+2022-09-14,HSG,True,False,False,vendor factor proxy
+2022-09-16,PDR,False,False,True,"Alpha disagreement, separate marks"
+2022-09-16,VRE,False,False,True,"Alpha disagreement, separate marks"
+2022-09-19,PDR,False,False,True,"Alpha disagreement, separate marks"
+2022-09-19,VRE,False,False,True,"Alpha disagreement, separate marks"
+2022-09-27,HDB,True,False,False,vendor factor proxy
+2022-09-28,VPB,True,False,False,vendor factor proxy
+2022-09-30,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-03,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-10-04,VRE,False,False,True,"Alpha disagreement, separate marks"
+2022-10-06,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-07,BCM,True,False,False,vendor factor proxy
+2022-10-07,GMD,True,False,False,vendor factor proxy
+2022-10-07,NT2,True,False,True,vendor factor proxy
+2022-10-11,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-10-11,VPB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-12,GVR,True,False,True,vendor factor proxy
+2022-10-12,VPB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-25,CII,False,False,True,"Alpha disagreement, separate marks"
+2022-10-25,DPM,False,False,True,"Alpha disagreement, separate marks"
+2022-10-25,GMD,False,False,True,"Alpha disagreement, separate marks"
+2022-10-25,VHM,False,False,True,"Alpha disagreement, separate marks"
+2022-10-26,BMP,True,False,False,vendor factor proxy
+2022-10-26,GMD,False,False,True,"Alpha disagreement, separate marks"
+2022-10-26,SBT,False,False,True,"Alpha disagreement, separate marks"
+2022-10-26,VHM,False,False,True,"Alpha disagreement, separate marks"
+2022-10-27,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-27,PVD,False,False,True,"Alpha disagreement, separate marks"
+2022-10-28,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-10-28,PNJ,True,False,False,vendor factor proxy
+2022-11-02,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-11-07,BCM,False,False,True,"Alpha disagreement, separate marks"
+2022-11-08,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-11-09,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-11-09,PLX,True,False,False,vendor factor proxy
+2022-11-10,REE,False,False,True,"Alpha disagreement, separate marks"
+2022-11-10,SBT,False,False,True,"Alpha disagreement, separate marks"
+2022-11-16,SBT,False,False,True,"Alpha disagreement, separate marks"
+2022-11-17,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-11-17,GMD,False,False,True,"Alpha disagreement, separate marks"
+2022-11-21,SBT,True,False,False,vendor factor proxy
+2022-11-22,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-11-23,EIB,False,False,True,"Alpha disagreement, separate marks"
+2022-11-23,NT2,False,False,True,"Alpha disagreement, separate marks"
+2022-11-23,SHB,True,False,False,vendor factor proxy
+2022-11-24,MSN,False,False,True,"Alpha disagreement, separate marks"
+2022-11-24,NT2,False,False,True,"Alpha disagreement, separate marks"
+2022-11-25,BVH,True,False,True,vendor factor proxy
+2022-11-29,VIC,False,False,True,"Alpha disagreement, separate marks"
+2022-12-01,TCH,True,False,True,vendor factor proxy
+2022-12-02,CII,False,False,True,"Alpha disagreement, separate marks"
+2022-12-02,NVL,False,False,True,"Alpha disagreement, separate marks"
+2022-12-07,PDR,False,False,True,"Alpha disagreement, separate marks"
+2022-12-09,CTD,False,False,True,"Alpha disagreement, separate marks"
+2022-12-12,PDR,False,False,True,"Alpha disagreement, separate marks"
+2022-12-13,PDR,False,False,True,"Alpha disagreement, separate marks"
+2022-12-19,TCH,False,False,True,"Alpha disagreement, separate marks"
+2022-12-20,SAB,True,False,False,vendor factor proxy
+2022-12-22,VNM,True,False,False,vendor factor proxy
+2022-12-27,CTD,False,False,True,"Alpha disagreement, separate marks"
+2022-12-27,KBC,False,False,True,"Alpha disagreement, separate marks"
+2022-12-29,PNJ,True,False,False,vendor factor proxy
+2023-01-03,BID,False,False,True,"Alpha disagreement, separate marks"
+2023-01-06,PNJ,True,False,False,vendor factor proxy
+2023-01-06,SAB,False,False,True,"Alpha disagreement, separate marks"
+2023-02-01,CTD,False,False,True,"Alpha disagreement, separate marks"
+2023-02-02,MWG,False,False,True,"Alpha disagreement, separate marks"
+2023-02-07,GMD,False,False,True,"Alpha disagreement, separate marks"
+2023-02-09,VIB,True,False,False,vendor factor proxy
+2023-02-10,KDC,False,False,True,"Alpha disagreement, separate marks"
+2023-02-16,DPM,True,False,False,vendor factor proxy
+2023-02-17,EIB,True,False,False,vendor factor proxy
+2023-02-23,HSG,False,False,True,"Alpha disagreement, separate marks"
+2023-02-28,REE,True,False,False,vendor factor proxy
+2023-03-02,SAB,True,False,False,vendor factor proxy
+2023-03-20,TPB,True,False,False,vendor factor proxy
+2023-03-20,VJC,False,False,True,"Alpha disagreement, separate marks"
+2023-03-23,NT2,True,False,False,vendor factor proxy
+2023-04-06,VIB,True,False,False,vendor factor proxy
+2023-05-10,DHG,True,False,False,vendor factor proxy
+2023-05-19,BMP,True,False,False,vendor factor proxy
+2023-05-19,REE,True,False,False,vendor factor proxy
+2023-05-29,HDB,True,False,False,vendor factor proxy
+2023-06-01,ACB,True,False,False,vendor factor proxy
+2023-06-09,PNJ,True,False,False,vendor factor proxy
+2023-06-09,SAB,True,False,False,vendor factor proxy
+2023-06-09,TPB,True,False,False,vendor factor proxy
+2023-06-14,MBB,True,False,False,vendor factor proxy
+2023-06-20,SBT,True,False,False,vendor factor proxy
+2023-06-20,SSI,True,False,False,vendor factor proxy
+2023-06-22,VIB,True,False,False,vendor factor proxy
+2023-06-23,SSB,True,False,False,vendor factor proxy
+2023-06-26,HSG,True,False,False,vendor factor proxy
+2023-07-05,FPT,True,False,False,vendor factor proxy
+2023-07-14,MBB,True,False,False,vendor factor proxy
+2023-07-19,HDB,True,False,False,vendor factor proxy
+2023-07-24,SHB,True,False,False,vendor factor proxy
+2023-07-25,VCB,True,False,False,vendor factor proxy
+2023-07-31,VIC,False,False,True,"Alpha disagreement, separate marks"
+2023-08-03,VNM,True,False,False,vendor factor proxy
+2023-08-04,SSB,False,False,True,"Alpha disagreement, separate marks"
+2023-08-22,DPM,True,False,False,vendor factor proxy
+2023-08-22,SSB,False,False,True,"Alpha disagreement, separate marks"
+2023-08-24,FPT,True,False,False,vendor factor proxy
+2023-08-29,GAS,True,False,False,vendor factor proxy
+2023-08-31,TCH,True,False,False,vendor factor proxy
+2023-09-14,NT2,True,False,True,vendor factor proxy
+2023-09-14,SAB,True,False,False,vendor factor proxy
+2023-09-21,GMD,True,False,False,vendor factor proxy
+2023-09-21,PLX,True,False,False,vendor factor proxy
+2023-09-22,EIB,True,False,False,vendor factor proxy
+2023-09-22,GAS,True,False,False,vendor factor proxy
+2023-09-27,PDR,False,False,True,"Alpha disagreement, separate marks"
+2023-09-28,CTD,True,False,False,vendor factor proxy
+2023-10-03,KDH,True,False,False,vendor factor proxy
+2023-10-13,CII,True,False,False,vendor factor proxy
+2023-10-17,GVR,False,False,True,"Alpha disagreement, separate marks"
+2023-10-18,GVR,False,False,True,"Alpha disagreement, separate marks"
+2023-10-18,KBC,False,False,True,"Alpha disagreement, separate marks"
+2023-10-18,TCH,False,False,True,"Alpha disagreement, separate marks"
+2023-10-18,VIC,False,False,True,"Alpha disagreement, separate marks"
+2023-10-20,PNJ,True,False,False,vendor factor proxy
+2023-10-31,PVD,False,False,True,"Alpha disagreement, separate marks"
+2023-11-03,SSB,False,False,True,"Alpha disagreement, separate marks"
+2023-11-06,SSB,False,False,True,"Alpha disagreement, separate marks"
+2023-11-06,VPB,False,False,True,"Alpha disagreement, separate marks"
+2023-11-09,VPB,True,False,False,vendor factor proxy
+2023-11-15,BMP,False,False,True,"Alpha disagreement, separate marks"
+2023-11-16,GVR,True,False,True,vendor factor proxy
+2023-11-20,BMP,True,False,False,vendor factor proxy
+2023-11-23,MWG,False,False,True,"Alpha disagreement, separate marks"
+2023-11-23,TCH,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,CII,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,CTD,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,KBC,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,MWG,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,NVL,False,False,True,"Alpha disagreement, separate marks"
+2023-11-24,TCH,False,False,True,"Alpha disagreement, separate marks"
+2023-11-27,BVH,True,False,False,vendor factor proxy
+2023-11-27,CTD,False,False,True,"Alpha disagreement, separate marks"
+2023-11-28,BCM,True,False,False,vendor factor proxy
+2023-11-28,BID,True,False,False,vendor factor proxy
+2023-11-30,CTG,True,False,False,vendor factor proxy
+2023-11-30,KDC,False,False,True,"Alpha disagreement, separate marks"
+2023-12-01,KDC,False,False,True,"Alpha disagreement, separate marks"
+2023-12-27,VNM,True,False,False,vendor factor proxy
+2024-01-04,SAB,True,False,False,vendor factor proxy
+2024-01-11,KDC,True,False,False,vendor factor proxy
+2024-01-19,VIB,True,False,False,vendor factor proxy
+2024-03-14,CII,True,False,False,vendor factor proxy
+2024-03-14,NT2,True,False,False,vendor factor proxy
+2024-03-15,PNJ,True,False,False,vendor factor proxy
+2024-03-15,VNM,True,False,False,vendor factor proxy
+2024-04-12,REE,True,False,False,vendor factor proxy
+2024-04-17,VIB,True,False,False,vendor factor proxy
+2024-04-22,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-04-22,HDB,False,False,True,"Alpha disagreement, separate marks"
+2024-04-22,VPB,False,False,True,"Alpha disagreement, separate marks"
+2024-04-24,HDB,False,False,True,"Alpha disagreement, separate marks"
+2024-04-24,HSG,True,False,False,vendor factor proxy
+2024-04-24,SAB,False,False,True,"Alpha disagreement, separate marks"
+2024-04-25,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-05-10,PDR,True,False,False,vendor factor proxy
+2024-05-14,PLX,True,False,False,vendor factor proxy
+2024-05-17,BMP,True,False,False,vendor factor proxy
+2024-05-21,REE,True,False,False,vendor factor proxy
+2024-05-21,TCB,True,False,False,vendor factor proxy
+2024-05-22,VPB,True,False,False,vendor factor proxy
+2024-05-23,HPG,True,False,False,vendor factor proxy
+2024-05-23,MBB,True,False,False,vendor factor proxy
+2024-05-31,ACB,True,False,False,vendor factor proxy
+2024-06-11,DHG,True,False,False,vendor factor proxy
+2024-06-12,FPT,True,False,False,vendor factor proxy
+2024-06-13,KDC,True,False,True,vendor factor proxy
+2024-06-18,CII,True,False,False,vendor factor proxy
+2024-06-20,TCB,True,False,False,vendor factor proxy
+2024-06-20,TPB,True,False,False,vendor factor proxy
+2024-06-28,MWG,True,False,False,vendor factor proxy
+2024-07-05,SAB,True,False,False,vendor factor proxy
+2024-07-12,HDB,True,False,False,vendor factor proxy
+2024-07-18,SHB,True,False,False,vendor factor proxy
+2024-07-22,NVL,False,False,True,"Alpha disagreement, separate marks"
+2024-08-01,CII,False,False,True,"Alpha disagreement, separate marks"
+2024-08-01,NVL,False,False,True,"Alpha disagreement, separate marks"
+2024-08-01,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-08-01,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,CII,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,CTD,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,DPM,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,GMD,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,HSG,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,PVD,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,REE,False,False,True,"Alpha disagreement, separate marks"
+2024-08-05,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-08-06,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-08-08,DHG,True,False,False,vendor factor proxy
+2024-08-08,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-08-16,CII,False,False,True,"Alpha disagreement, separate marks"
+2024-08-16,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-08-16,NVL,False,False,True,"Alpha disagreement, separate marks"
+2024-08-16,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-08-16,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-08-19,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2024-08-20,NVL,False,False,True,"Alpha disagreement, separate marks"
+2024-08-20,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-08-21,DPM,True,False,False,vendor factor proxy
+2024-08-22,VIB,True,False,False,vendor factor proxy
+2024-08-23,SSB,True,False,False,vendor factor proxy
+2024-08-26,PNJ,False,False,True,"Alpha disagreement, separate marks"
+2024-09-11,NVL,False,False,True,"Alpha disagreement, separate marks"
+2024-09-12,SBT,False,False,True,"Alpha disagreement, separate marks"
+2024-09-13,GAS,True,False,False,vendor factor proxy
+2024-09-17,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-09-19,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-09-19,EIB,True,False,False,vendor factor proxy
+2024-09-19,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-09-20,PVD,False,False,True,"Alpha disagreement, separate marks"
+2024-09-23,SSI,True,False,False,vendor factor proxy
+2024-09-23,TPB,True,False,False,vendor factor proxy
+2024-09-24,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-09-24,VNM,True,False,False,vendor factor proxy
+2024-10-02,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-10-02,PNJ,True,False,False,vendor factor proxy
+2024-10-08,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-10-14,KDC,True,False,False,vendor factor proxy
+2024-10-14,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-10-17,KDH,True,False,False,vendor factor proxy
+2024-10-17,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-10-21,EIB,False,False,True,"Alpha disagreement, separate marks"
+2024-10-22,GMD,True,False,False,vendor factor proxy
+2024-11-04,BCM,True,False,False,vendor factor proxy
+2024-11-06,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-11-13,BMP,True,False,False,vendor factor proxy
+2024-11-14,CTD,False,False,True,"Alpha disagreement, separate marks"
+2024-11-14,GVR,True,False,False,vendor factor proxy
+2024-11-18,KBC,False,False,True,"Alpha disagreement, separate marks"
+2024-11-18,TCH,False,False,True,"Alpha disagreement, separate marks"
+2024-11-19,BVH,True,False,False,vendor factor proxy
+2024-12-02,FPT,True,False,False,vendor factor proxy
+2024-12-05,PDR,False,False,True,"Alpha disagreement, separate marks"
+2024-12-11,HDB,True,False,False,vendor factor proxy
+2024-12-23,BID,True,False,False,vendor factor proxy
+2024-12-23,BMP,False,False,True,"Alpha disagreement, separate marks"
+2024-12-24,CTD,True,False,False,vendor factor proxy
+2024-12-24,DHG,True,False,False,vendor factor proxy
+2024-12-26,CII,True,False,False,vendor factor proxy
+2024-12-26,SAB,True,False,False,vendor factor proxy
+2024-12-26,VNM,True,False,False,vendor factor proxy
+2024-12-30,HDB,False,False,True,"Alpha disagreement, separate marks"

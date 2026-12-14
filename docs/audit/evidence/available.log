@@ -1,0 +1,16 @@
+trained global
+trained soft
+trained momentum
+trained raw
+trained raw_soft
+trained price
+trained liquid
+trained risk
+trained price_soft
+trained liquid_soft
+trained risk_soft
+{'status': 'PASS', 'paths': 61, 'trade_rows': 36022, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 1.1102230246251565e-16, 'cost': 5.204170427930421e-18, 'cash': 2.7475799413423374e-12, 'turnover': 3.0655478155949822e-12, 'nav': 2.7473578967374124e-12, 'return': 1.276687089379891e-13, 'cagr': 5.100555394710327e-13, 'sharpe': 1.5918377727075494e-12, 'drawdown': 6.479261571712414e-13}}
+trained global
+trained soft
+trained momentum
+{'status': 'PASS', 'paths': 53, 'trade_rows': 32502, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 1.1102230246251565e-16, 'cost': 3.469446951953614e-18, 'cash': 2.3232527013306026e-12, 'turnover': 3.447908625275886e-12, 'nav': 2.3243629243552277e-12, 'return': 1.50338075322054e-13, 'cagr': 5.94252945462781e-13, 'sharpe': 1.798089455107288e-12, 'drawdown': 7.559508574672691e-13}}

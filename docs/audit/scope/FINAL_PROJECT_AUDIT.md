@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](../FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Acceptance audit · 15 December 2026
 
 The original protocol and DATA v1.0 and v1.1 are preserved. No additional verified source qualified for DATA v1.2. The integrated edition adds eight assumed-lag specifications and two HMM sensitivity specifications to the accepted 43 scores and 93 paths. The total is **53 scores including momentum and 103 distinct strategy and fee combinations**. The three separate execution stresses remain outside this count.

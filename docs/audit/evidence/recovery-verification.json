@@ -1,0 +1,110 @@
+{
+  "parent": {
+    "qc/DATA_v1.0.json": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+    "qc/DATA_v1.1.json": "8827bd47d85a866c4067cdcfab62bbbd1409b3252436843689362c19153de65b"
+  },
+  "runs": {
+    "available": {
+      "manifest": "5807112d19151ba4e3603ba416ba735361080fd7374eedca044e414010d678c3",
+      "verification": {
+        "max_absolute_error": {
+          "cagr": 5.100555394710327e-13,
+          "cash": 2.7475799413423374e-12,
+          "cost": 5.204170427930421e-18,
+          "drawdown": 6.479261571712414e-13,
+          "forward20": 0,
+          "forward5": 0,
+          "nav": 2.7473578967374124e-12,
+          "rank_ic": 1.1102230246251565e-16,
+          "return": 1.276687089379891e-13,
+          "sharpe": 1.5918377727075494e-12,
+          "turnover": 3.0655478155949822e-12
+        },
+        "paths": 61,
+        "status": "PASS",
+        "trade_rows": 36022
+      }
+    },
+    "available/stress": {
+      "manifest": "9fee6a276078728f7d8b46fe1ebe8337b220a4c3619f478aaf69f21ad1a9585e",
+      "verification": {
+        "max_absolute_error": {
+          "cagr": 5.94252945462781e-13,
+          "cash": 2.3232527013306026e-12,
+          "cost": 3.469446951953614e-18,
+          "drawdown": 7.559508574672691e-13,
+          "forward20": 0,
+          "forward5": 0,
+          "nav": 2.3243629243552277e-12,
+          "rank_ic": 1.1102230246251565e-16,
+          "return": 1.50338075322054e-13,
+          "sharpe": 1.798089455107288e-12,
+          "turnover": 3.447908625275886e-12
+        },
+        "paths": 53,
+        "status": "PASS",
+        "trade_rows": 32502
+      }
+    },
+    "disclosure": {
+      "manifest": "61ce8cd1e4a2becb7523e20a336b10f2ead1bb33190e1bde72713a9aab33ea05",
+      "verification": {
+        "max_absolute_error": {
+          "cagr": 6.395326976327276e-13,
+          "cash": 2.497779760801677e-12,
+          "cost": 3.469446951953614e-18,
+          "drawdown": 5.822009541134321e-13,
+          "forward20": 0,
+          "forward5": 0,
+          "nav": 2.495781359357352e-12,
+          "rank_ic": 9.71445146547012e-17,
+          "return": 1.3883685867632778e-13,
+          "sharpe": 2.2466750682070824e-12,
+          "turnover": 3.79407616435401e-12
+        },
+        "paths": 59,
+        "status": "PASS",
+        "trade_rows": 29870
+      }
+    },
+    "placebo": {
+      "manifest": "58fe94a2f73a724bde3d76b7e996dee5cb3ab74378a2068abc1809d362a9ac0f",
+      "verification": {
+        "max_absolute_error": {
+          "cagr": 6.876270386424466e-13,
+          "cash": 2.795541576006144e-12,
+          "cost": 5.204170427930421e-18,
+          "drawdown": 8.604228440844963e-13,
+          "forward20": 0,
+          "forward5": 0,
+          "nav": 2.794431352981519e-12,
+          "rank_ic": 9.71445146547012e-17,
+          "return": 1.5625001292818297e-13,
+          "sharpe": 2.459810133359497e-12,
+          "turnover": 3.580691299021055e-12
+        },
+        "paths": 47,
+        "status": "PASS",
+        "trade_rows": 25453
+      }
+    }
+  },
+  "source": {
+    "dashboard/pages/1_Recovery.py": "e2e370c7aa9cad1a21ab2f5b8f9dba4d26986b7e7db8226b820b889006587257",
+    "docs/audit/RECOVERY_PROTOCOL.md": "5e6b7f660e06b16197b1abdc4f6e5f95efa4cfa8cb81a099e0cbb5c5c54da512",
+    "scripts/available.py": "e690bf60c500d8eab4dad7e83dab24a82e11610cff719a748fb8e30e49bc9081",
+    "scripts/bank_review.py": "3bafc553faacce70f1258c41e290d18c2bc75397ef96794ada1caf4b5739695e",
+    "scripts/check_recovery.py": "e38503ef021565c57a36cc30d936f8f82e32460c8845bb223c9d14de94eb345d",
+    "scripts/deliver_recovery.py": "f28aca63e38261ea13bd3c50d92b50dbcb32fe174a57547ae2c0f1d9b76a3e9c",
+    "scripts/disclosures.py": "c38031c63e6fe9b42e5ccf12e6972f1b7fcd40e5ee0a572ae252d0e12ab549e2",
+    "scripts/financial_panel.py": "fbacb662b595bbea914db887752bf34d37db8c10a8fd2ffcfb6867e71d2ac904",
+    "scripts/ocr_reports.py": "0628b8a4862422e2548ad59579efe27cd7ec3d0791d8685250163afadd589233",
+    "scripts/placebo.py": "3147e6c11415a1c30b68a88271d7bdd4739202947d4f1980c9c08a223105aa74",
+    "scripts/recovered_models.py": "96df3892b50ccaf8d2eef807038600b6c0a9f67265e6d1459c36731b52eaf62f",
+    "scripts/recovery_sections.md": "e775eba70569717c0c4ec7e8e5fc3f4043ab4fa753ec3ffe7da11f3e83ff1120",
+    "scripts/restore_macro.py": "37e4645c8df4d6d4b94173ceb4f088387b2aefb23351ed356b8190a47f7d566e",
+    "scripts/trailing_audit.py": "b51dd1378204ea236eee16ba4cff92bb67de86dd270b735b63e86cac792757b6",
+    "scripts/vintages.py": "f555fead39dda8b5d2d1fd0728e086d17268e1aa86ee5cfe329a8bd0de43a7cb",
+    "tests/test_recovery.py": "71bec63a19ec1aa97ca5a34c1bac98a238e746b4440cadf42fa1e9579b7845a2"
+  }
+}

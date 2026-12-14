@@ -1,0 +1,17 @@
+dataset,folder,historical_status,rows,cols,start_date,end_date,dup_dates,is_sorted,weekend_rows,null_cells,actual_rows,actual_cols,sha256,reconstruction
+dji_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0,1761.0,9.0,303c80982e0087c87deab41cb368dd192d14ff13ba78f2e90d5bebbd1deb15bb,reconstructed
+dxy_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,3522,1761.0,9.0,3ed9c8bdcfa265fe5efd451cdcda78e95af1f8fcd1ec0fdaacfbf57728d02938,reconstructed
+fx_usdvnd_clean.parquet,external,PASSED,1732,4,2018-01-02,2024-12-31,0,True,0,0,1732.0,4.0,af3227be440b55f87be1121f5b5c820d65a6a7c55ec02dcdae41a48b91d28ea8,reconstructed
+gold_xauusd_clean.parquet,external,PASSED,1812,9,2018-01-02,2024-12-31,0,True,0,0,1812.0,9.0,4f9f0ba22327cc4edcd41e1c2aafc5881bea699c3a4f8f6bd9f69fb146c4404b,reconstructed
+hsi_clean.parquet,external,PASSED,1722,11,2018-01-02,2024-12-31,0,True,0,0,,,,"Yahoo HTTP 429, local Alpha differs"
+kospi_clean.parquet,external,PASSED,1719,11,2018-01-02,2024-12-30,0,True,0,0,,,,"Yahoo HTTP 429, local Alpha differs"
+nasdaq_clean.parquet,external,PASSED,1793,9,2018-01-02,2024-12-31,0,True,0,0,1793.0,9.0,1fcba2c4df3a1867785f45a9ad95f3471310086ad701af3d6c08127f81c00d67,reconstructed
+nikkei_clean.parquet,external,PASSED,1709,11,2018-01-04,2024-12-30,0,True,0,0,,,,"Yahoo HTTP 429, local Alpha differs"
+oxy_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0,1761.0,9.0,184a20eaeb9929546928b9497e6042646b33bc8d9020cc74883fd7d2aca72b98,reconstructed
+rate_lsqd_clean.parquet,external,PASSED,1688,7,2018-01-02,2024-12-31,0,True,0,7,1688.0,7.0,63e89cb3069bde8892e776cc67af78a67bc8f928ae447cca38db6c1b9e431bd2,reconstructed
+sp500_clean.parquet,external,PASSED,1761,9,2018-01-02,2024-12-31,0,True,0,0,1761.0,9.0,75d8920e4369c2c8ee647fe65e71e93c3203e68347bf23ac959af1794e807a60,reconstructed
+vxx_clean.parquet,external,PASSED,1745,9,2018-01-25,2024-12-31,0,True,0,0,1745.0,9.0,b2c1c1e6c28c56803b4cdd6497158f408ac8f63e445e389750549b0cf480b117,reconstructed
+external_market_features.parquet,processed,PASSED,1826,39,2018-01-02,2024-12-31,0,True,0,324,1748.0,16.0,3918fcd71ab64718d861cbdc8f798fc298e623c8ce4e7839197bebca17fe01ad,partial observed fields
+macro_pit.parquet,processed,PASSED,1827,8,2018-01-01,2024-12-31,0,True,0,214,,,,"excluded, generated series"
+foreign_flow.parquet,processed,PASSED,1826,13,2018-01-02,2024-12-31,0,True,0,4,1748.0,16.0,56e04ef9738defdae7725853ee51b2d1ef224e4e901e1f07f741c5854d8539e7,partial observed fields
+rates.parquet,processed,PASSED,1688,14,2018-01-02,2024-12-31,0,True,0,37,1688.0,6.0,cf8e9fecebc02e07784bc8679d5d2fdd900bd3b02fa95b63f7cc45a1e521122f,partial observed fields

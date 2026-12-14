@@ -1,3 +1,5 @@
+> **Historical checkpoint.** The [current recovery audit](FUNDAMENTAL_RECOVERY_REPORT.md) supersedes prior archive requests. The actual 49-name A–V inventory has been tested and partial issuer vintages recovered.
+
 # Full-scope audit · 15 December 2026
 
 **Core passes with limitations. Full research remains partially blocked.** The earlier full configuration was the executable part of the v1.0 design. It never trained a fundamental or valuation model. The four workstreams supplied different kinds of evidence. The [branch review](BRANCH_INTEGRATION_VERIFICATION.md) separates the operations performed on each, and the [unused input register](UNUSED_DATA_REPORT.md) explains the remaining exclusions.
