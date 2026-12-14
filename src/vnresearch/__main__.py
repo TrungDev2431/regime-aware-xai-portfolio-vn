@@ -199,7 +199,7 @@ def main():
             if data.GATE.exists() and data.PANEL.exists():
                 raise
             data.freeze()
-    name = args.output or ("replay-" + args.config)
+    name = args.output or (("replay-" if args.config == "full" else "clean-") + args.config)
     if not name.replace("-", "").replace("_", "").isalnum() or name == "full":
         p.error("Choose a new output name. The original full run is archived.")
     run(args.task, cfg, Path("outputs") / name, args.refit)

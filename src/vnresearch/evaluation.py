@@ -92,7 +92,7 @@ def evaluate(p, out, cfg):
     pairs = ic.pivot(index="date", columns="model", values="ic")
     contrasts = []
     for left, right in [("soft", "global"), ("raw_soft", "raw"), ("soft", "raw")]:
-        if left not in pairs:
+        if left not in pairs or right not in pairs:
             continue
         d = (pairs[left] - pairs[right]).dropna()
         low, high = interval(d, cfg["seed"])
