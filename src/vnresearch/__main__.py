@@ -69,7 +69,18 @@ def run(task, cfg, out, refit=False):
         if task == "generate-report":
             from .report import report
 
-            report(out, cfg)
+            if cfg["full"]:
+                # The fill stress writes Parquets. Keep those writes out of the verified run.
+                import shutil
+                import tempfile
+
+                with tempfile.TemporaryDirectory() as folder:
+                    for path in out.iterdir():
+                        if path.suffix in {".csv", ".parquet"} and path.is_file():
+                            shutil.copyfile(path, Path(folder) / path.name)
+                    report(Path(folder), cfg)
+            else:
+                report(out, cfg)
         return
     # The default destinations are also names of retained research evidence.
     if out.is_symlink() or (
@@ -78,6 +89,7 @@ def run(task, cfg, out, refit=False):
         in {
             "adversarial",
             "available",
+            "available-v2",
             "clean-smoke",
             "disclosure",
             "extended-v11",

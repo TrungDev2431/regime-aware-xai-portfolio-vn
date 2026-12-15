@@ -208,7 +208,9 @@ def evidence():
     pairs = scores.dropna(subset="target_return").drop_duplicates("date").sort_values("date")
     assert (pairs.label_end_date > pairs.execution_date.shift(-1)).sum() == 8
     first = PX[PX.index_member].groupby("ticker").date.min()
-    alt = pd.read_parquet("outputs/available/predictions.parquet").query("monthly and model=='soft'")
+    alt = pd.read_parquet("outputs/available-v2/predictions.parquet").query(
+        "monthly and model=='soft'"
+    )
     assert len(alt) == 2077 and (alt.date < alt.ticker.map(first)).sum() == 84
     kdc = pd.read_parquet("data/recovery/field/additional_daily.parquet").set_index(KEY)
     overlap = kdc.index.intersection(keys.index)

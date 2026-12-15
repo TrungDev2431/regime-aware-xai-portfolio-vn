@@ -4,12 +4,23 @@ from src.vnresearch.utilization import BASE, P, STOCK as STOCK, PRICE, LIQ, RISK
 from src.vnresearch import data, models, features, portfolio, evaluation, verify
 from src.vnresearch.audit import ALPHA, TRUNG, PROC, KEY, sha, dump
 from pathlib import Path
+from decimal import Decimal
 import pandas as pd
 import numpy as np
 import json, shutil
 
 QC = Path("qc")
-OUT = Path("outputs/available")
+OUT = Path("outputs/available-v2")
+
+
+def extreme_returns(close, previous):
+    """Compare adjacent adjusted marks in decimal units, including the exact 10% boundary."""
+    valid = close.notna() & previous.gt(0)
+    result = pd.Series(False, index=close.index)
+    current = close[valid].astype(str).map(Decimal)
+    prior = previous[valid].astype(str).map(Decimal)
+    result.loc[valid] = (current - prior).abs() * 10 > prior
+    return result
 
 
 def inventory():
@@ -69,6 +80,7 @@ def inventory():
     )
     x["alpha_return"] = x.groupby("ticker").alpha_close.pct_change(fill_method=None)
     x["raw_return"] = x.groupby("ticker").close.pct_change(fill_method=None)
+    x["extreme"] = extreme_returns(x.adj_close, x.groupby("ticker").adj_close.shift())
     x["basis_event"] = x.daily_factor.sub(1).abs().gt(0.005)
     x["divergence"] = (x.alpha_return - x.ret).abs().gt(0.05)
     x["action_status"] = np.select(

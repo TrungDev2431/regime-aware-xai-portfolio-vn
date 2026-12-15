@@ -71,7 +71,6 @@ date,ticker,basis_event,extreme,divergence,action_status
 2018-05-28,BCM,False,False,True,"Alpha disagreement, separate marks"
 2018-05-28,VIB,False,True,False,unresolved adjusted jump
 2018-05-29,ACB,False,False,True,"Alpha disagreement, separate marks"
-2018-05-29,SHB,False,True,False,unresolved adjusted jump
 2018-05-31,HSG,True,False,False,vendor factor proxy
 2018-05-31,SAB,False,False,True,"Alpha disagreement, separate marks"
 2018-06-04,BCM,False,False,True,"Alpha disagreement, separate marks"

@@ -1,7 +1,7 @@
 {
   "artifacts": {
-    "outputs/available/stress/design.parquet": "4b1f21195cebd8a5df3d3396050d412d4784521ddc456b514338bca7fe8e76bc",
-    "outputs/available/stress/panel.parquet": "c948b12df7c0bf2b0e0b755e29fb70c13b8027037e926e1e06264fa24c2f067f"
+    "outputs/available-v2/stress/design.parquet": "a915d1e3451a9fec7ab48a33d09fcf5bbc7c386b05e82f08c79939aa630d1c79",
+    "outputs/available-v2/stress/panel.parquet": "f836a6f979dd024b69be66b25255160077d9a70e33843fe848a45404d54670f8"
   },
   "parent": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
   "scope": "liquid20"

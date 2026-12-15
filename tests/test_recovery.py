@@ -7,7 +7,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 from scripts.financial_panel import build, multiples
 from scripts.vintages import period
-from scripts.available import eligibility, sha
+from scripts.available import eligibility, extreme_returns, sha
 
 
 def test_date_order_and_expiry():
@@ -85,9 +85,26 @@ def test_publication():
         assert len(x) == count and x.iloc[:, 0].is_unique
 
 
-@pytest.mark.skipif(not Path("outputs/available/panel.parquet").exists(), reason="local run")
-def test_causal_universe():
-    d = pd.read_parquet("outputs/available/panel.parquet")
+def test_return_screen_boundary():
+    current = pd.Series([2420, 1980, 2420.001, 1979.999, 0.33, np.nan, 1.0])
+    previous = pd.Series([2200] * 4 + [0.30, 1.0, np.nan])
+    assert extreme_returns(current, previous).tolist() == [
+        False,
+        False,
+        True,
+        True,
+        False,
+        False,
+        False,
+    ]
+
+
+@pytest.mark.parametrize("folder", ["available", "available-v2"])
+def test_causal_universe(folder):
+    path = Path("outputs") / folder / "panel.parquet"
+    if not path.exists():
+        pytest.skip("local run")
+    d = pd.read_parquet(path)
     prior = d.date < "2022-01-01"
     d.loc[~prior, "trading_value"] = 0
     d.index_member = False
@@ -127,3 +144,33 @@ def test_trailing_calendar_and_mutation():
     assert out.iloc[5].eq("incomplete inputs").all()
     x.loc[5, "cfo"] = 100
     pd.testing.assert_frame_equal(out.iloc[:5], audit(x).iloc[:5])
+
+
+@pytest.mark.skipif(not Path("outputs/available-v2/panel.parquet").exists(), reason="local run")
+def test_return_screen_eligibility():
+    dated = pd.read_parquet("data/processed/stock_daily_core_clean.parquet").sort_values(
+        ["ticker", "date"]
+    )
+    prior = dated.groupby("ticker").adj_close.shift()
+    exact = extreme_returns(dated.adj_close, prior)
+    assert dated.loc[dated.extreme != exact, ["ticker", "date"]].values.tolist() == [
+        ["SHB", pd.Timestamp("2018-05-29")]
+    ]
+    for flags, n, affected in [(dated.extreme, 35, 3130), (exact, 34, 2878)]:
+        window = flags.groupby(dated.ticker).transform(lambda g: g.rolling(252, min_periods=1).max())
+        assert flags.sum() == n and dated.loc[flags].ticker.nunique() == 6
+        assert window.sum() == affected and not window[dated.index_member].any()
+    history = dated.groupby("ticker").tradable.transform(lambda g: g.rolling(60).sum())
+    assert (dated.index_member & history.eq(60)).equals(dated.eligible)
+    assert dated.eligible.sum() == 50076
+
+    for folder, floor, kept, excluded in [
+        ("available-v2", 5e9, 62376, 995),
+        ("available-v2/stress", 20e9, 55308, 637),
+    ]:
+        d = pd.read_parquet(Path("outputs") / folder / "panel.parquet")
+        assert d.eligible.sum() == kept and eligibility(d, floor).equals(d.eligible)
+        d["extreme"] = False
+        d["action_reliable"] = d.adj_close.gt(0) & d.factor.gt(0) & d.ret.notna()
+        loose = eligibility(d, floor)
+        assert loose[d.eligible].all() and loose.sum() - kept == excluded

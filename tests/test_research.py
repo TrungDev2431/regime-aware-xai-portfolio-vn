@@ -351,12 +351,21 @@ def test_canonical_publication():
         "slides/main.tex",
         "slides/presentation.pdf",
     } <= files.keys()
-    for name in ("states", "wealth", "shap", "intervals", "costs"):
+    for name in (
+        "sample",
+        "coverage",
+        "states",
+        "wealth",
+        "shap",
+        "intervals",
+        "costs",
+        "feature_sets",
+    ):
         for ext in ("png", "pdf"):
             assert f"report/figures/{name}.{ext}" in files
         assert "{" + name + "}" in (root / "main.tex").read_text()
         assert "{" + name + "}" in Path("slides/main.tex").read_text()
-    for name in ("scores", "states", "controls", "variants", "alternatives", "years"):
+    for name in ("scores", "states", "controls", "variants", "alternatives", "years", "feature_sets"):
         assert f"report/tables/{name}.tex" in files
     for name in ("report/report.pdf", "slides/presentation.pdf"):
         assert Path(name).read_bytes().startswith(b"%PDF-")
@@ -364,7 +373,14 @@ def test_canonical_publication():
 
 def test_archived_run_is_protected(tmp_path):
 
-    for name in ("final-core", "replay-full", "field-expanded", "clean-smoke"):
+    for name in (
+        "final-core",
+        "replay-full",
+        "field-expanded",
+        "clean-smoke",
+        "available",
+        "available-v2",
+    ):
         out = tmp_path / name
         out.mkdir()
         with pytest.raises(FileExistsError):

@@ -16,8 +16,10 @@ def digest(path):
 def audit(detach=False):
     root = Path("docs/audit")
     hashes = {}
-    with (root / "FINAL_ARTIFACT_MANIFEST.csv").open() as stream:
-        for row in csv.DictReader(stream):
+    for register in ["FINAL_ARTIFACT_MANIFEST.csv", "REVISION_ARTIFACT_MANIFEST.csv"]:
+        with (root / register).open() as stream:
+            rows = list(csv.DictReader(stream))
+        for row in rows:
             if row["classification"] != "EXTERNAL_RESTRICTED_STORAGE":
                 continue
             path = Path(row["path_or_private_group"])
@@ -58,8 +60,8 @@ def audit(detach=False):
         shared,
         "shared output paths remaining",
     )
-    if detach and shared:
-        raise ValueError("Unexpected shared outputs")
+    if shared:
+        raise ValueError("Shared outputs remain. Run --detach on a verified private copy.")
 
 
 if __name__ == "__main__":

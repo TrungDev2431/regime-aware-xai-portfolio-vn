@@ -29,7 +29,7 @@ def check_broad(path, floor):
             (ok.rolling(252).sum() >= 240)
             & (ok.rolling(60).sum() == 60)
             & (g.trading_value.rolling(20).median() >= floor)
-            & (g.ret.abs().rolling(252, min_periods=1).max() <= 0.10)
+            & (g.ret.abs().round(12).rolling(252, min_periods=1).max() <= 0.10)
             & g.ret.notna()
             & ~g.invalid_range
         )

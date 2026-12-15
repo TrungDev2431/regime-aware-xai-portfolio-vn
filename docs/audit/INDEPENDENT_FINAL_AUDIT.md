@@ -1,5 +1,7 @@
 # Independent scientific audit of the VN30 study
 
+> This review describes the earlier publication. The [subsequent revision](MANUSCRIPT_REVISION.md) supersedes the retrospective roster results and page counts. The dated VN30 estimates are unchanged.
+
 15 December 2026 · integration/full-research-pipeline · baseline bebaf5f44c273cd195337fd390ed2bc1272ae269
 
 **Decision.** The evidence supports a limited historical comparison. It does not establish a stable trading advantage. No critical error was identified in the primary experiment. Read the [eleven-part verdict](FINAL_SCIENTIFIC_VERDICT.md), [severity register](FINDINGS_AND_RESOLUTIONS.csv) and [replay evidence](evidence/independent-final.log) together.

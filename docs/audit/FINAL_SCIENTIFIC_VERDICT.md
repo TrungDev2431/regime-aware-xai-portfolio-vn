@@ -1,5 +1,7 @@
 # Independent verdict · 15 December 2026
 
+> This review describes the earlier publication. The [subsequent revision](MANUSCRIPT_REVISION.md) supersedes the retrospective roster results and page counts. The dated VN30 estimates are unchanged.
+
 **Qualified pass for historical Core Research.** The study is scientifically ready for review within its stated population. Formal submission awaits confirmation of the byline, student identifiers and affiliation. Full Research remains incomplete.
 
 |Dimension|Assessment|

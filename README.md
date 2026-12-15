@@ -1,6 +1,6 @@
 # Regime-aware stock selection in Vietnam
 
-[Research article](report/report.pdf) · [Beamer presentation](slides/presentation.pdf) · [Verification map](docs/audit/MANUSCRIPT_VERIFICATION.md)
+[Research article](report/report.pdf) · [Beamer presentation](slides/presentation.pdf) · [Verification map](docs/audit/MANUSCRIPT_VERIFICATION.md) · [Revision record](docs/audit/MANUSCRIPT_REVISION.md)
 
 Does conditioning on market regimes improve stock rankings and portfolio outcomes? On historical VN30 membership from 2018–2024, four annual test folds give a mean rank IC gain of 0.0341 against stock-only trees. The paired 95% interval spans −0.0111 to 0.0783. Net Sharpe at 20 bp per side is 0.462 with probabilities, 0.397 without and 0.777 for momentum. The 47 labeled months leave substantial uncertainty. These are historical simulations.
 
@@ -8,11 +8,11 @@ Does conditioning on market regimes improve stock rankings and portfolio outcome
 
 [Scientific verdict](docs/audit/FINAL_SCIENTIFIC_VERDICT.md) · [Audit](docs/audit/INDEPENDENT_FINAL_AUDIT.md) · [Checklist](docs/audit/FINAL_SUBMISSION_CHECKLIST.md) · [Submission manifest](docs/audit/FINAL_SUBMISSION_MANIFEST.csv)
 
-The defensible scope is a historical VN30 comparison. The 49-name panel uses retrospective selection. Sparse financial values have no established incremental advantage over missingness indicators. The [16 original external deliveries](docs/audit/DEFERRED_INPUTS.csv) remain deferred. Authorship and affiliation await confirmation.
+The defensible scope is a historical VN30 comparison. The 49-name panel uses retrospective selection. After correcting a threshold comparison, the regime strategy trails the stock-only strategy at both liquidity floors. The dated VN30 results are unchanged. Sparse financial values have no established incremental advantage over missingness indicators. The [16 original external deliveries](docs/audit/DEFERRED_INPUTS.csv) remain deferred. Authorship and affiliation await confirmation.
 
 ## Start here
 
-Use Python 3.12 and run from the repository root. The lock includes research, OCR, dashboard and test dependencies. The publication build also needs latexmk, pdfLaTeX, BibTeX, Latin Modern, Beamer, microtype and natbib.
+Use Python 3.12 and run from the repository root. The lock includes research, OCR, dashboard and test dependencies. The publication build also needs latexmk, pdfLaTeX, BibTeX, Latin Modern, Beamer, microtype, placeins and natbib.
 
 ```bash
 python3.12 -m venv .venv

@@ -146,10 +146,16 @@ def run():
         git("log", "--all", "--oneline", "-Sversion https://git-lfs.github.com/spec/v1"),
         len(list(Path(".git/lfs/objects").rglob("*"))),
     )
-    a = pd.read_parquet("outputs/available/panel.parquet")
+    selection_bias()
+
+
+def selection_bias():
+    a = pd.read_parquet("outputs/available-v2/panel.parquet")
     first = a[a.index_member].groupby("ticker").date.min()
     a["prior"] = a.date < a.ticker.map(first)
-    p = pd.read_parquet("outputs/available/predictions.parquet").query("model=='global' and monthly")
+    p = pd.read_parquet("outputs/available-v2/predictions.parquet").query(
+        "model=='global' and monthly"
+    )
     a = a.merge(p[["date", "ticker", "monthly"]], how="left")
     a["pre_entry"] = a.eligible & a.prior
     a["pre_score"] = a.pre_entry & a.monthly.eq(True)

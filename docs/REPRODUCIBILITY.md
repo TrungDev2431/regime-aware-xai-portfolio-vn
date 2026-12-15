@@ -11,9 +11,9 @@ A 16-thread diagnostic added six minimum-variance ledger rows despite return dif
 
 ## Transfer and independent verification
 
-Use a private, non-shallow Git checkout of this revision. The source pins in config/sources.json include three commits outside integration ancestry. An integration-only clone or a ZIP alone can lack those objects. The custodian can transfer the pinned Git histories separately using a private bundle made from the verified contributor refs, main, the integration branch and the recovery tag. On receipt check each pin with git cat-file and run scripts/snapshot.py. Mutable remote names are unnecessary. Keep the bundle, recovery archive and any workspace ZIP private. Restore only the private groups listed in the cleanup register over the current source checkout. Never overwrite the audited sources with an old workspace archive.
+Use a private, non-shallow Git checkout of this revision. The source pins in config/sources.json include three commits outside integration ancestry. An integration-only clone or a ZIP alone can lack those objects. The custodian can transfer the pinned Git histories separately using a private bundle made from the verified contributor refs, main, the integration branch and the recovery tag. On receipt check each pin with git cat-file and run scripts/snapshot.py. Mutable remote names are unnecessary. Keep the bundle, recovery archive and any workspace ZIP private. Restore the private groups listed in the cleanup register and the [revision supplement](audit/REVISION_ARTIFACT_MANIFEST.csv) over the current source checkout. The original outputs/available and corrected outputs/available-v2 are separate. Never overwrite the audited sources with an old workspace archive.
 
-For an exact copy of the retained archive run the following before any refit or cache creation. The first check covers 22 private groups, including the single event CSV hashed as a group. The optional --detach flag separates old shared inodes after digest validation. The audit assumes trusted checkpoints because joblib can execute code.
+For an exact copy of the retained archive run the following before any refit or cache creation. The first check covers 22 historical groups and one corrected group, including the single event CSV hashed as a group. The optional --detach flag separates old shared inodes after digest validation. The audit assumes trusted checkpoints because joblib can execute code.
 
 ```bash
 python scripts/archive_integrity.py
@@ -50,8 +50,7 @@ echo 'f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16  qc/DATA_
 python -m src.vnresearch run-robustness --config smoke --output clean-smoke --refit
 python -m src.vnresearch run-robustness --config core --output final-core --refit
 python -m src.vnresearch run-robustness --config full --output replay-full --refit
-python scripts/publish.py --refresh
-python scripts/check_publication.py
+python -m src.vnresearch generate-report --config full --output replay-full
 python scripts/trace.py
 ```
 
@@ -70,7 +69,7 @@ python -m scripts.scope_check
 python -m scripts.trace_scope
 ```
 
-With historical caches restored, reconstruct the original version decisions, roster union and disclosure fits. The content digests and original response metadata are necessary for the same versions. Optical extraction can vary by system. Where text is absent, the archived extraction commands are `python -m scripts.ocr_reports 1 12`, `python -m scripts.field_ocr columns` and `python -m scripts.field_ocr vendor`. Recheck pages if OCR changes.
+The roster fit requires that outputs/available-v2 does not yet exist. It uses decimal price comparisons at the 10% boundary. With historical caches restored, reconstruct the original version decisions, roster union and disclosure fits. The content digests and original response metadata are necessary for the same versions. Optical extraction can vary by system. Where text is absent, the archived extraction commands are `python -m scripts.ocr_reports 1 12`, `python -m scripts.field_ocr columns` and `python -m scripts.field_ocr vendor`. Recheck pages if OCR changes.
 
 ```bash
 python scripts/check_documents.py
@@ -95,11 +94,11 @@ python -m scripts.field_checks
 python -m scripts.field_coverage
 python -m scripts.field_matrices
 python scripts/publish.py --refresh
-python scripts/check_publication.py
+python scripts/check_publication.py --extensions
 ```
 
 The initial discovery scripts supplement, disclosures, field_sources and extra_catalog also have network modes. They are unnecessary for a cache replay. Original inventory counts describe the acquisition workspace. Later file counts depend on the retained outputs.
 
 ## Publishing
 
-Run `python scripts/publish.py` for an offline build from public exhibits. The refresh flag first verifies replay-full and regenerates the numerical tables and five PDF/PNG pairs. Each TeX root is built by latexmk with pdfLaTeX, BibTeX where applicable, a temporary output directory and fixed source epoch. Inspect both PDFs before accepting a changed build. The publication JSON covers the products and dashboard inputs. The final artifact CSV records this accepted snapshot. Differences in TeX packages and fonts may change bytes on other hosts.
+Run `python scripts/publish.py` for an offline build from public exhibits. The refresh flag requires the verified replay-full, the extended and financial results and their audit matrices. It regenerates the tables and eight PDF/PNG pairs. The full report command stages copies of the CSV and Parquet inputs in a temporary directory for the fill stress. The retained experiment files stay untouched. Each TeX root is built by latexmk with pdfLaTeX, BibTeX where applicable, a temporary output directory and fixed source epoch. Inspect both PDFs before accepting a changed build. The publication JSON covers the products and dashboard inputs. The submission manifest records current public hashes. The original artifact CSV remains the historical inventory. Differences in TeX packages and fonts may change bytes on other hosts.

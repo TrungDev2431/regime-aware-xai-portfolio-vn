@@ -1,21 +1,24 @@
 # Manuscript verification
 
-The [design](../../regime_aware_quant_research_full_report.md) supplies the research questions and hypotheses. The [data plan](../../KE_HOACH_CHUAN_BI_DU_LIEU_PHAN_CONG_NHOM_KHOA.md) supplies roles and availability requirements. [Contributor evidence](BRANCH_INTEGRATION_VERIFICATION.md) limits attribution to verified work. Names, student identifiers, order and affiliation remain editable pending confirmation.
+The [research design](../../regime_aware_quant_research_full_report.md) defines the questions and hypotheses. The [data plan](../../KE_HOACH_CHUAN_BI_DU_LIEU_PHAN_CONG_NHOM_KHOA.md) defines roles and availability. [Contributor evidence](BRANCH_INTEGRATION_VERIFICATION.md) supports the source attributions. Author order, names, student identifiers and affiliation await confirmation.
 
-|Question and hypothesis|Article section|Evidence and assessment|
+|Question|Article sections|Evidence and interpretation|
 |---|---|---|
-|RQ1, H1. Distinct states|4.2, 6.1|Figure 1, regime_diagnostics.csv, transitions.csv. Partition is descriptive and changes over time.|
-|RQ2, H1. Market characteristics|3, 6.1|Table 2. Low-trend volatility and correlation are higher. The clustering uses these variables.|
-|RQ3, H2. Signal dependence|6.2, 6.4|importance_state.csv, ic_state.csv. Conditional feature correlations vary. Six middle-state months limit inference.|
-|RQ4, H3. Ranking|5, 6.2, 6.5|Table 3, Figure 4. Low-state gain, aggregate paired interval includes zero.|
-|RQ5, H4. Attribution|4.3, 6.4|Figure 3, attribution_state.csv. Differences persist after centering. Causality remains unidentified.|
-|RQ6, H5. Portfolio risk|4.4, 6.3, 6.5|Figure 2, Table 3. Smaller drawdown versus M0, lower Sharpe than momentum.|
-|RQ7, H6. Turnover and costs|6.3, 7.1, B|Figure 5, Table 5. Fee drag is visible. No factor-adjusted alpha claim.|
-|RQ8. Stability|6.1, 6.4, 6.5, B|rank_stability.csv, Table 6. Omitting 2022 reverses the Sharpe gain.|
-|Data preparation and availability|3, 4, A, C|Coverage, QC, market_summary and features tables. Dated roster, correction, missingness and purge conventions documented.|
-|Robustness and figures|7, B, C|Tables 4–7 and Figures 1–5 consolidate the proposed plots. Coverage, exposure, transition and drift details remain in numerical evidence. Additional EDA can be generated with the run-eda stage.|
-|Scope and negative controls|7.2–7.3, 8–9, C|[Roster](ACTUAL_ALPHA_INVENTORY.md), [coverage](FUNDAMENTAL_RECOVERY_COVERAGE.md) and [controls](FUNDAMENTAL_NEGATIVE_CONTROLS.md). Four indicative valuations, no daily series.|
+|RQ1, H1. Distinct states|4.2, 6.1|Figure 3, regime_diagnostics.csv and transitions.csv. The descriptive partition changes across annual fits.|
+|RQ2, H1. Market characteristics|3.3, 6.1|Figure 1 and Table 2. Low-trend volatility and correlation are higher. Both enter clustering.|
+|RQ3, H2. Signal dependence|6.2, 6.4|Feature IC for 60-session returns varies across states. Six middle-state months limit inference. See the replay's feature_ic.csv and the published ic_state.csv.|
+|RQ4, H3. Ranking|5, 6.2, 6.5, 7.2|Tables 3–4 and Figures 6 and 8. The low-state gain is descriptive. The primary pooled interval spans zero and the estimate depends on the baseline.|
+|RQ5, H4. Attribution|4.3, 6.4|Figure 5 and attribution_state.csv. Centered contributions vary across stocks. They do not identify causal effects.|
+|RQ6, H5. Portfolio risk|4.4, 6.3, 6.5, A|Figure 4 and Table 3. Smaller drawdown versus M0, lower Sharpe than momentum.|
+|RQ7, H6. Turnover and costs|6.3, 7.1, B|Figure 7 and Table 7. Costs reduce simulated returns. There is no factor-adjusted alpha estimate.|
+|RQ8. Stability|6.1, 6.4, 6.5, B|rank_stability.csv and Table 8. Omitting 2022 reverses the Sharpe gain.|
+|Synthesis|8–9|Table 5 distinguishes descriptive findings, uncertainty and the limits of inference for H1–H6.|
 
-Tables refer to [the published CSVs](../../report/tables). [The independent check](../../scripts/check_publication.py) derives five monthly IC paths from ranks, net returns from wealth, CAGR, drawdown, Sharpe and all 25 paired differences with their 50 interval endpoints. Figure sources are regimes, portfolio_returns, paired, attribution_state and performance. The article and slides share the five charts and score table. Six numerical tables are typeset from results. Table 1 records protocol choices.
+## Trace from evidence to exhibits
 
-The [bibliography](../../report/references.bib) has 14 cited works. Metadata were checked against publication and bibliographic records, using DOI identifiers and the NeurIPS proceedings. The article uses author-year citations. The 14-page A4 article has the conclusion and Appendix A on page 11, Appendices B and C on pages 12 and 13, and references on page 14. The 11-frame presentation uses the same notation. Both were rendered and inspected page by page. The build rejects unresolved references and overfull boxes.
+* Sections 3–4 and Appendix A use the [frozen gate](../../qc/DATA_v1.0.json), membership calendar and [data lineage](../DATA_LINEAGE.md). Table 1 summarizes the primary protocol. Figures 1–2 use daily eligibility, market returns, standardized features and [financial coverage](final/coverage.csv). The [screen check](../../tests/test_recovery.py) removes only the return exclusion from each eligibility rule.
+* [Publication checks](../../scripts/check_publication.py) reproduce the five main paths, 25 paired comparisons, market summaries, annual counts, correlations and all 11 rows of [Table 4 and Figure 8](../../report/tables/feature_sets.csv). [Extension checks](../../scripts/check_extended.py) verify dated controls, probabilities and 23 paired comparisons. Section 7.1 and Tables 6–8 cover alternative models, trading rules and year sensitivity.
+* Section 7.3 uses the [retrospective sample](ACTUAL_ALPHA_INVENTORY.md) and [paired results](recovered/paired.csv). Section 7.4 and Appendix C distinguish [document recovery](FUNDAMENTAL_RECOVERY_COVERAGE.md), observed inputs, [split counts](final/expanded_usage.csv), [Table 9 controls](final/expanded_controls.csv) and [valuation dates](../../qc/valuation_points.csv).
+* [Independent recalculation](../../scripts/independent_audit.py) verifies labels, state filters, ranks, NAV, synthetic units, cash, fees, post-cost orders, financial splits and the missingness contrast. See the [revision record](MANUSCRIPT_REVISION.md) and [verification output](evidence/manuscript-revision.log).
+
+The [article](../../report/report.pdf) has 18 A4 pages. Table 4 and Figure 8 share page 12. The synthesis is on page 14, the appendices span pages 14–17 and the 20 cited works appear on page 18. The [14 slides](../../slides/presentation.pdf) share eight figures and the main score table with the article. The [publication manifest](../../report/publication.json) binds the PDFs, sources and public exhibits. Both PDFs were rendered and inspected page by page.

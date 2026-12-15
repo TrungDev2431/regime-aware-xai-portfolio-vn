@@ -7,7 +7,7 @@
 - [x] Recalculate 91 ranking configurations and 274 portfolio scenarios. Inspect estimators, control samples and paired uncertainty.
 - [x] Declare all 16 original deliveries DEFERRED_PENDING_CONTRIBUTOR_DELIVERY. Exclude them from the Core gate.
 - [x] Compile and inspect [article](../../report/report.pdf) and [slides](../../slides/presentation.pdf). Check all dashboard panels and run the complete test suite.
-- [x] Record [verification evidence](evidence/independent-final.log) and [file hashes](FINAL_SUBMISSION_MANIFEST.csv).
+- [x] Record [initial checks](evidence/independent-final.log), [revision checks](evidence/manuscript-revision.log) and [file hashes](FINAL_SUBMISSION_MANIFEST.csv).
 - [ ] Confirm author names, ordering, student identifiers and affiliation in both editable TeX roots before formal submission. Rebuild after editing and update delivery hashes.
 - [ ] At submission, use the venue's authorized channel and confirm its disclosure requirements. Send only approved academic materials. Keep all private inputs, raw reconciliation, archives and fitted outputs with the custodian.
 

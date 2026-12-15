@@ -167,6 +167,83 @@ def verify(out):
     )
 
 
+def revision(out):
+    if __package__:
+        from .check_extended import bootstrap
+    else:
+        from check_extended import bootstrap
+
+    tables = Path("report/tables")
+    m = pd.read_parquet("data/processed/market_features.parquet").set_index("date")
+    panel = pd.read_parquet("data/processed/stock_daily_core_clean.parquet")
+    counts = panel.groupby("date").eligible.sum()
+    annual = pd.read_csv(tables / "annual_coverage.csv", index_col="year")
+    pd.testing.assert_frame_equal(
+        counts.groupby(counts.index.year.astype("int64")).agg(
+            ["size", "sum", "min", "median", "max"]
+        ),
+        annual,
+        check_names=False,
+    )
+    r = m.vnindex.pct_change(fill_method=None)
+    sd = panel[panel.eligible].groupby("date").ret.std().reindex(m.index)
+    np.testing.assert_allclose(
+        [r, r.rolling(20).std(), sd], [m.market_ret, m.mvol20, m.dispersion], atol=1e-12
+    )
+    assert r.count() == 1747
+    print(
+        "Daily index return limits and median volatility and dispersion (%)",
+        (100 * np.array([r.min(), r.max(), r.rolling(20).std().median(), sd.median()])).round(2),
+    )
+    corr = pd.read_csv(tables / "feature_correlations.csv", index_col=0)
+    features = pd.read_parquet(out / "features.parquet")
+    for a in corr:
+        for b in corr:
+            x = features[[a, b]].dropna().to_numpy()
+            np.testing.assert_allclose(np.corrcoef(x.T)[0, 1], corr.loc[a, b], atol=1e-12)
+
+    # Match each table cell and interval directly to monthly scores and daily wealth.
+    groups = pd.read_csv(tables / "feature_sets.csv").rename(columns={"global": "base"})
+    assert len(groups) == groups.conditioned.nunique() == 11
+    points, draws = {}, {}
+    months = days = None
+    for folder in [out, Path("outputs/extended-v11")]:
+        p = pd.read_parquet(folder / "predictions.parquet")
+        paths = pd.read_parquet(folder / "portfolio_nav.parquet")
+        for name in (set(groups.base) | set(groups.conditioned)) & set(p.model):
+            x = p[p.monthly & p.model.eq(name) & p.target_return.notna()]
+            rho = x.groupby("date").apply(
+                lambda d: d.score.rank().corr(d.target_return.rank()), include_groups=False
+            )
+            nav = paths[paths.strategy.eq(name) & paths.bps.eq(20)].set_index("date").nav.sort_index()
+            daily = nav / nav.shift(fill_value=1) - 1
+            assert (len(rho), len(daily)) == (47, 978)
+            if months is None:
+                months, days = rho.index, daily.index
+            assert rho.index.equals(months) and daily.index.equals(days)
+            pair = np.array([rho.mean(), np.sqrt(252) * daily.mean() / daily.std()])
+            if name in points:
+                np.testing.assert_allclose(points[name], pair, atol=1e-12, rtol=0)
+            points[name] = pair
+            draws[name] = np.array([bootstrap(rho, 3), bootstrap(daily, 63)])
+    for row in groups.itertuples():
+        a, b = row.base, row.conditioned
+        values = [
+            points[a],
+            points[b],
+            points[b] - points[a],
+            *np.quantile(draws[b] - draws[a], [0.025, 0.975], axis=1),
+        ]
+        expected = [
+            [getattr(row, k + "_ic"), getattr(row, k + "_sharpe")]
+            for k in ("base", "plus", "delta", "low", "high")
+        ]
+        np.testing.assert_allclose(values, expected, rtol=0, atol=1e-10)
+    print("PASS annual coverage, correlations and all 11 matched feature contrasts")
+    for key in ("all_global", "all_soft", "all_gmm3", "all_hmm3"):
+        print(key, "Rank IC, Sharpe", points[key])
+
+
 def extensions():
     final = Path("docs/audit/final")
     for name, count in [("MODEL_FEATURE_USAGE", 91), ("PORTFOLIO_EXPERIMENT_USAGE", 274)]:
@@ -206,3 +283,4 @@ if __name__ == "__main__":
     verify(args.run)
     if args.extensions:
         extensions()
+        revision(args.run)

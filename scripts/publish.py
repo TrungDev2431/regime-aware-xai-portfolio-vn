@@ -32,6 +32,21 @@ def exhibits():
         lines.extend([r"\bottomrule", r"\end{tabular}"])
         (TABLES / f"{name}.tex").write_text("\n".join(lines) + "\n")
 
+    groups = table("feature_sets")
+    write(
+        "feature_sets",
+        ["Inputs", "Base IC", "State IC", "Base SR", "State SR"],
+        [
+            [
+                r.inputs,
+                f"{r.base_ic:.4f}",
+                f"{r.plus_ic:.4f}",
+                f"{r.base_sharpe:.3f}",
+                f"{r.plus_sharpe:.3f}",
+            ]
+            for r in groups.itertuples()
+        ],
+    )
     states = table("states")
     write(
         "states",
@@ -232,6 +247,7 @@ def manifest():
                 "scripts/trace_scope.py",
                 "scripts/trace_recovery.py",
                 "scripts/publish.py",
+                "scripts/revision_exhibits.py",
                 "src/vnresearch/figures.py",
                 "src/vnresearch/report.py",
             ],
@@ -272,6 +288,7 @@ if __name__ == "__main__":
             ],
             check=True,
         )
+        subprocess.run([sys.executable, "-m", "scripts.revision_exhibits"], check=True)
     exhibits()
     compile_pdf(REPORT, "report")
     compile_pdf(Path("slides"), "presentation")
