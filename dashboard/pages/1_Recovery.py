@@ -75,6 +75,10 @@ elif page == "Model comparisons":
     st.dataframe(table(root / "MODEL_FEATURE_USAGE_MATRIX.csv"), hide_index=True)
 else:
     st.write(
-        "All 16 original deliveries are deferred. Historical QC describes earlier files. Local reconstructions are separate and cannot certify release vintages."
+        "All 16 files arrived. Three regional index histories enter the exploratory comparison, nine reproduce existing inputs and four processed panels are excluded. Financial coverage is unchanged."
     )
+    st.dataframe(table("data_audit/new_data_inventory.csv"), hide_index=True)
+    st.dataframe(table("results/data_comparison/coverage_summary.csv"), hide_index=True)
+    st.dataframe(table("results/v12/paired.csv"), hide_index=True)
+    st.caption("Earlier reconstruction record, before delivery")
     st.dataframe(table("qc/macro_recovery.csv"), hide_index=True)

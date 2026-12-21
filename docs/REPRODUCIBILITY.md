@@ -1,4 +1,6 @@
-# Reproduction from the study root
+# Historical reproduction from the study root
+
+For the current release, use the [DATA v1.2 commands](../EXPERIMENT_REPRODUCIBILITY.md). These historical instructions describe the prerequisite study.
 
 Use the [installation commands](../README.md) and the exact Python 3.12 lock. Start a new process for each command. Before importing numerical libraries set
 
@@ -101,4 +103,4 @@ The initial discovery scripts supplement, disclosures, field_sources and extra_c
 
 ## Publishing
 
-Run `python scripts/publish.py` for an offline build from public exhibits. The refresh flag requires the verified replay-full, the extended and financial results and their audit matrices. It regenerates the tables and eight PDF/PNG pairs. The full report command stages copies of the CSV and Parquet inputs in a temporary directory for the fill stress. The retained experiment files stay untouched. Each TeX root is built by latexmk with pdfLaTeX, BibTeX where applicable, a temporary output directory and fixed source epoch. Inspect both PDFs before accepting a changed build. The publication JSON covers the products and dashboard inputs. The submission manifest records current public hashes. The original artifact CSV remains the historical inventory. Differences in TeX packages and fonts may change bytes on other hosts.
+Run `python scripts/publish.py` for an offline build from public exhibits. The refresh flag requires the verified replay-full, the extended and financial results and their audit matrices. It regenerates the tables and eleven PDF/PNG pairs. The full report command stages copies of the CSV and Parquet inputs in a temporary directory for the fill stress. The retained experiment files stay untouched. Each TeX root is built by latexmk with pdfLaTeX, BibTeX where applicable, a temporary output directory and fixed source epoch. Inspect both PDFs before accepting a changed build. The publication JSON covers the products and dashboard inputs. SUBMISSION_SHA256.csv records current public hashes. The original artifact CSV remains the historical inventory. Differences in TeX packages and fonts may change bytes on other hosts.

@@ -1,0 +1,26 @@
+{
+  "archive": "cfbc2f41d4b4831bcd220efe6feef5cd28c368f2332ea5fa3453f556bab2839e",
+  "artifacts": {
+    "outputs/hien-v12/asof.parquet": "d343c73140ab8347b14dc0c1994f35ace48d02ab08dcf1ca79cfdda799d6b6ba",
+    "outputs/hien-v12/design.parquet": "dd5b09bd1aeaafe4558c78744fe3c38e753ea1ff103b33ec45c246f8d360bc0a",
+    "outputs/hien-v12/panel.parquet": "3f9bca863f56772ab87b02367725915595db4312d4d1135ccceb35f2d9804a57"
+  },
+  "config": "d69970bf65b940f0b0fc29a59e3e3ead14a646c9f927f7c5e4c25ca82bc0d313",
+  "design_rows": 44586,
+  "new_fields": [
+    "hsi_r1",
+    "hsi_r5",
+    "kospi_r1",
+    "kospi_r5",
+    "nikkei_r1",
+    "nikkei_r5"
+  ],
+  "parent": "8827bd47d85a866c4067cdcfab62bbbd1409b3252436843689362c19153de65b",
+  "rows": 87400,
+  "sources": {
+    "hsi": "2b88b82be47e8872228ccda43aa87e8e78ac09d936440dc877454ccde593fa4e",
+    "kospi": "04e690316c5274cd9f05f2654cb48831089bb662ac92abc1c46764871a656f61",
+    "nikkei": "c3e7f486a81907e853b3e8eafc26b1aab037d98c614d1d116ca1205eae4f9bf8"
+  },
+  "version": "DATA v1.2"
+}

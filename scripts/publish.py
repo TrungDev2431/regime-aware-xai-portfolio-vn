@@ -225,6 +225,9 @@ def manifest():
         for root in [
             REPORT,
             Path("slides"),
+            Path("results/v12"),
+            Path("results/data_comparison"),
+            Path("data_audit"),
             Path("docs/audit/scope"),
             Path("docs/audit/recovered"),
             FINAL,
@@ -248,6 +251,11 @@ def manifest():
                 "scripts/trace_recovery.py",
                 "scripts/publish.py",
                 "scripts/revision_exhibits.py",
+                "config/hien-v12.json",
+                "scripts/hien_data.py",
+                "scripts/hien_fit.py",
+                "scripts/hien_results.py",
+                "scripts/hien_exhibits.py",
                 "src/vnresearch/figures.py",
                 "src/vnresearch/report.py",
             ],
@@ -289,6 +297,7 @@ if __name__ == "__main__":
             check=True,
         )
         subprocess.run([sys.executable, "-m", "scripts.revision_exhibits"], check=True)
+    subprocess.run([sys.executable, "-m", "scripts.hien_exhibits"], check=True)
     exhibits()
     compile_pdf(REPORT, "report")
     compile_pdf(Path("slides"), "presentation")

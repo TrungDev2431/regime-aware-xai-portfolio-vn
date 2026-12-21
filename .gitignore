@@ -57,3 +57,6 @@ qc/transition_reconciliation.csv
 # Private transfer archives
 /*.zip
 /*.tar.zst
+!data_audit/*.csv
+!results/data_comparison/*.csv
+!results/v12/*.csv

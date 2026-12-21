@@ -1,0 +1,12 @@
+{
+  "parent": "DATA v1.1",
+  "version": "DATA v1.2",
+  "scope": "Exploratory regional index returns. Preserve the dated VN30 panel, labels and portfolio rule.",
+  "indexes": {"hsi": "^HSI", "kospi": "^KS11", "nikkei": "^N225"},
+  "horizons": [1, 5],
+  "max_age_days": 7,
+  "availability": "First VN session strictly after each source session, no same-day close",
+  "comparisons": [["asia_global","all_global"], ["asia_soft","all_soft"], ["asia_soft","asia_global"], ["soft","global"], ["soft","momentum"], ["F1_soft","F4_soft"], ["F1_global","F4_global"]],
+  "primary": "Unchanged M2 minus M0",
+  "state": "Frozen domestic GMM re-estimated annually with identical inputs. No tuning."
+}

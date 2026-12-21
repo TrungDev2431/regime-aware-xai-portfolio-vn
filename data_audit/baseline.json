@@ -1,0 +1,37 @@
+{
+  "commit": "09b0a2ed983ac9bc998c28dca83f76fbbcf359a8",
+  "sha256": {
+    "qc/DATA_v1.0.json": "f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16",
+    "qc/DATA_v1.1.json": "8827bd47d85a866c4067cdcfab62bbbd1409b3252436843689362c19153de65b",
+    "docs/audit/FINAL_SUBMISSION_MANIFEST.csv": "64dab52ab19998985c1f6be1f6bd827e1cc592570c248473819bbe22af16a55a",
+    "docs/audit/FINAL_ARTIFACT_MANIFEST.csv": "9f390f67c43b525804bba9d345ec33bbbc9763f37050e017ff19ea230a227484",
+    "docs/audit/REVISION_ARTIFACT_MANIFEST.csv": "fd74f2cb78ded3af86b3c4bbe7d4d54b81f6aee145951290e34447dab25ed26d",
+    "outputs/replay-full/run.json": "5237ef94b18b8f5681e6bd22f614684180603acdf2c8671635689a0ee9426ba3",
+    "outputs/extended-v11/manifest.json": "8827bd47d85a866c4067cdcfab62bbbd1409b3252436843689362c19153de65b",
+    "outputs/field-expanded/manifest.json": "b5f391ae1feeee21d4890adbe244f5e90ae0be1189cf9d284100762e17682405",
+    "config/full.json": "934f911d88bdccc9236aef6683b6ed0b1de080b80a6ae773959111d4cf39bbea",
+    "report/report.pdf": "ee9277a0bf50a574eb4c025e1a7262392570e3c674f7dc729aa7c9d67153ab1c",
+    "slides/presentation.pdf": "d12afc939adc97a3c9b54eaf1060d884e2f74db422c2a45e84a53a7055742ae9",
+    "report/publication.json": "e93cec347f6e12480b5a717a34148470812bc2a6d6aec5d80c6532c0fde0b0a2",
+    "regime-aware-xai.zip": "cb87ba7c4940b3b5a1bf893e5d74985e990ae43912b308e6a2ee926774bf3264",
+    "data.zip": "cfbc2f41d4b4831bcd220efe6feef5cd28c368f2332ea5fa3453f556bab2839e"
+  },
+  "members": {
+    "data/cleaned/external/dji_clean.parquet": "2c74f37b6b99fd71bb5a3c8bd83c86698cb7e1459404b563fdb8e0a6a9ca31e3",
+    "data/cleaned/external/dxy_clean.parquet": "d93e60353790c2898ae3f7b3b5daa587fa63cc489d9367cd76ba20c5bc53a007",
+    "data/cleaned/external/fx_usdvnd_clean.parquet": "6989aca3af52b91aeb1b8095dfdbd71d2c0aa22a79100ab65a913ec941c89e70",
+    "data/cleaned/external/gold_xauusd_clean.parquet": "29c1d3173570512067091850f04b8b5be05f85da1962a2959268884a16016d54",
+    "data/cleaned/external/hsi_clean.parquet": "2b88b82be47e8872228ccda43aa87e8e78ac09d936440dc877454ccde593fa4e",
+    "data/cleaned/external/kospi_clean.parquet": "04e690316c5274cd9f05f2654cb48831089bb662ac92abc1c46764871a656f61",
+    "data/cleaned/external/nasdaq_clean.parquet": "c3ef9177a728d6cb129f5751bcd67b31a83a0264d8eee7dd366b0ee2129f605f",
+    "data/cleaned/external/nikkei_clean.parquet": "c3e7f486a81907e853b3e8eafc26b1aab037d98c614d1d116ca1205eae4f9bf8",
+    "data/cleaned/external/oxy_clean.parquet": "4d709f6420a35828138e7a5616bf2cc64c765788a3c77ae88f81ff65d3c26625",
+    "data/cleaned/external/rate_lsqd_clean.parquet": "3fffd000be6150b18878dde037dfcb926a6575f23655173d317bae7123bf6e16",
+    "data/cleaned/external/sp500_clean.parquet": "4821a95099c3d8a8c2452cb8234ee43db84b8b3aa0999a688d353d2860738867",
+    "data/cleaned/external/vxx_clean.parquet": "68a389c6d840b9577cf27ff28e4f98f44ab2e3526a9d1f7cf369dd695ec30739",
+    "data/processed/external_market_features.parquet": "4e139744d0c8d3ba2378114f4d9526829605aebbe65da1e388d4e39ce63e620a",
+    "data/processed/foreign_flow.parquet": "8de1eb0dd6393a0e2d2997f31f9e6d00cc1b5c34cadf0f06fcf69a4ac58ab4d3",
+    "data/processed/macro_pit.parquet": "0c002ce568d86518496f54c3fa540b3cd7ad7233c0c3e3578640606022fd12ec",
+    "data/processed/rates.parquet": "eabbbf3d880e859f73180fcdd87f7943ef1e7121e19e7befd01ab8b85dd20238"
+  }
+}

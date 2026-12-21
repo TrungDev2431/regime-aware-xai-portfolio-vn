@@ -1,0 +1,263 @@
+21 December 2026 · selected output from initial fits and exact replay
+Fit full
+Model is not converging.  Current: -1593.708477313485 is not greater than -1593.7084154432116. Delta is -6.187027338455664e-05
+trained global
+trained soft
+trained price
+trained liquid
+trained risk
+trained raw
+trained raw_soft
+trained external
+trained flow
+trained hard
+trained separate
+trained ols
+trained logit
+trained forest
+trained lightgbm
+trained momentum
+trained gmm2
+trained gmm4
+trained hmm3
+trained kmeans3
+trained global_depth2
+trained soft_depth2
+trained global_depth4
+trained soft_depth4
+trained global_seed7
+trained soft_seed7
+trained global_rolling
+trained soft_rolling
+trained global_h5
+trained soft_h5
+Fit replay
+Model is not converging.  Current: -26303.85789449651 is not greater than -26303.854542761914. Delta is -0.0033517345946165733
+trained price_soft
+trained liquid_soft
+trained risk_soft
+trained flow_soft
+trained external_soft
+trained joint
+trained joint_soft
+trained all_global
+trained all_soft
+trained macro_gmm3
+trained all_gmm3
+trained macro_hmm3
+trained all_hmm3
+Fit bal
+trained F1_global
+trained F3_global
+trained F4_global
+trained F1_soft
+trained F3_soft
+trained F4_soft
+Fit asia
+trained asia_global
+trained asia_soft
+trained F2_global
+trained F2_soft
+F2 constants EXACT
+Fit second
+trained asia_global
+trained asia_soft
+trained F2_global
+trained F2_soft
+second design 44586 EXACT
+second predictions 41292 EXACT
+second rankings 41292 EXACT
+second trades 26995 EXACT
+second portfolio_returns 49878 EXACT
+second target_weights 26995 EXACT
+second holdings 396682 EXACT
+python -m scripts.run_updated_experiments
+python scripts/check_documents.py
+v2 273 273
+Unique PDFs through v2 200
+field 383 383
+Unique PDFs through field 426
+python -m scripts.hien_data
+File audit {'duplicate': 9, 'exclude': 4, 'integrate': 3}
+Panel verified 87400 44586 {'hsi_r1': 1746, 'hsi_r5': 1742, 'kospi_r1': 1746, 'kospi_r5': 1742, 'nikkei_r1': 1742, 'nikkei_r5': 1737}
+                                      metric  baseline  updated  difference
+                             delivered files         0       16          16
+                          delivery duplicate         0        9           9
+                            delivery exclude         0        4           4
+                          delivery integrate         0        3           3
+Core input files plus new regional histories       936      939           3
+                       financial source PDFs       426      426           0
+                           historical roster        50       50           0
+                    issuer quarters searched      1650     1650           0
+                     verified balance sheets        86       86           0
+                       issuers with balances         5        5           0
+                   fixed experiment quarters        83       83           0
+                    fixed experiment issuers         4        4           0
+                 net income and revenue keys         6        6           0
+                          CFO and capex keys        18       18           0
+                       new income statements         0        0           0
+                    new cash flow statements         0        0           0
+                              monthly scores      1431     1431           0
+                        scores with balances       112      112           0
+                       source index sessions         0     5150        5150
+                repeated input marks skipped         0    17502       17502
+             legacy Asian mark disagreements         0     2019        2019
+                    duplicate dates in files         0        0           0
+               regional monthly observations         0     8586        8586
+     monthly scores with all regional fields         0     1431        1431
+python -m scripts.hien_fit full
+hien-v12-full features 50076 EXACT
+hien-v12-full regimes 13500 EXACT
+hien-v12-full targets5 50076 EXACT
+hien-v12-full targets20 50076 EXACT
+hien-v12-full design 44586 EXACT
+hien-v12-full shap 81567 EXACT
+hien-v12-full rankings 206460 EXACT
+hien-v12-full design 44586 EXACT
+hien-v12-full predictions 206460 EXACT
+hien-v12-full trades 37521 EXACT
+hien-v12-full portfolio_returns 78240 EXACT
+hien-v12-full target_weights 37521 EXACT
+hien-v12-full holdings 538492 EXACT
+{'status': 'PASS', 'paths': 80, 'trade_rows': 37521, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 9.71445146547012e-17, 'cost': 3.469446951953614e-18, 'cash': 2.497779760801677e-12, 'turnover': 3.79407616435401e-12, 'nav': 2.495781359357352e-12, 'return': 1.3883685867632778e-13, 'cagr': 6.395326976327276e-13, 'sharpe': 2.2466750682070824e-12, 'drawdown': 5.822009541134321e-13}}
+python -m scripts.hien_fit replay
+replay design 44586 EXACT
+replay predictions 103230 EXACT
+replay trades 30249 EXACT
+replay portfolio_returns 58680 EXACT
+replay target_weights 30249 EXACT
+replay holdings 440692 EXACT
+{'status': 'PASS', 'paths': 60, 'trade_rows': 30249, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 9.71445146547012e-17, 'cost': 3.469446951953614e-18, 'cash': 2.497779760801677e-12, 'turnover': 3.79407616435401e-12, 'nav': 2.495781359357352e-12, 'return': 1.3883685867632778e-13, 'cagr': 6.395326976327276e-13, 'sharpe': 2.2466750682070824e-12, 'drawdown': 5.822009541134321e-13}}
+python -m scripts.hien_fit balances
+balances design 44586 EXACT
+balances predictions 55056 EXACT
+balances trades 27666 EXACT
+balances portfolio_returns 51834 EXACT
+balances target_weights 27666 EXACT
+balances holdings 406462 EXACT
+{'status': 'PASS', 'paths': 53, 'trade_rows': 27666, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 9.71445146547012e-17, 'cost': 3.469446951953614e-18, 'cash': 2.497779760801677e-12, 'turnover': 3.79407616435401e-12, 'nav': 2.495781359357352e-12, 'return': 1.3883685867632778e-13, 'cagr': 6.395326976327276e-13, 'sharpe': 2.2466750682070824e-12, 'drawdown': 5.822009541134321e-13}}
+python -m scripts.hien_fit regional
+F2 constants EXACT
+{'status': 'PASS', 'paths': 51, 'trade_rows': 26995, 'max_absolute_error': {'forward5': 0, 'forward20': 0, 'rank_ic': 9.71445146547012e-17, 'cost': 3.469446951953614e-18, 'cash': 2.497779760801677e-12, 'turnover': 3.79407616435401e-12, 'nav': 2.495781359357352e-12, 'return': 1.3883685867632778e-13, 'cagr': 6.395326976327276e-13, 'sharpe': 2.2466750682070824e-12, 'drawdown': 5.822009541134321e-13}}
+python -m scripts.hien_results
+      model  rank_ic   sharpe
+     global 0.011165 0.397398
+       soft 0.045301 0.462256
+        raw 0.056129 0.348981
+   raw_soft 0.058332 0.260971
+   momentum 0.042801 0.776589
+ all_global 0.074288 0.470602
+   all_soft 0.044527 0.354693
+   all_gmm3 0.027917 0.101082
+   all_hmm3 0.061209 0.516159
+asia_global 0.059723 0.484645
+  asia_soft 0.043444 0.126742
+  F2_global 0.002591 0.398312
+    F2_soft 0.057856 0.484883
+  F1_global 0.025685 0.542809
+    F1_soft 0.067776 0.613702
+  F3_global 0.031229 0.450083
+    F3_soft 0.052667 0.545927
+  F4_global 0.017825 0.468667
+    F4_soft 0.049266 0.611551
+       left       right  metric     delta       low     high  block
+asia_global  all_global rank_ic -0.014566 -0.051020 0.021203      3
+asia_global  all_global  sharpe  0.014043 -0.506963 0.531284     63
+  asia_soft    all_soft rank_ic -0.001083 -0.062396 0.056904      3
+  asia_soft    all_soft  sharpe -0.227950 -0.629732 0.295856     63
+  asia_soft asia_global rank_ic -0.016279 -0.052441 0.016438      3
+  asia_soft asia_global  sharpe -0.357903 -0.860890 0.172895     63
+       soft      global rank_ic  0.034136 -0.011092 0.078326      3
+       soft      global  sharpe  0.064857 -0.410244 0.506676     63
+       soft    momentum rank_ic  0.002501 -0.088193 0.097168      3
+       soft    momentum  sharpe -0.314334 -0.964124 0.351257     63
+    F1_soft     F4_soft rank_ic  0.018509 -0.005860 0.045173      3
+    F1_soft     F4_soft  sharpe  0.002151 -0.239517 0.205076     63
+  F1_global   F4_global rank_ic  0.007860 -0.011424 0.026969      3
+  F1_global   F4_global  sharpe  0.074142 -0.106180 0.249766     63
+python scripts/publish.py --refresh
+Public replay verified 19 score and portfolio pairs, 14 paired intervals
+Output written on report.pdf (20 pages, 722273 bytes).
+Output written on report.pdf (21 pages, 747343 bytes).
+Output written on report.pdf (21 pages, 749165 bytes).
+Output written on report.pdf (21 pages, 749165 bytes).
+Output written on presentation.pdf (22 pages, 547979 bytes).
+Output written on presentation.pdf (22 pages, 548134 bytes).
+python scripts/check_publication.py outputs/hien-v12-full --extensions
+Verified 153 products against publication hashes
+M0 Rank IC 0.0111651749992096 Sharpe 0.3973983100933951
+M1 Rank IC 0.0561292112730495 Sharpe 0.3489808450494148
+M2 Rank IC 0.0453014713897856 Sharpe 0.4622556624620061
+M3 Rank IC 0.0583317796730641 Sharpe 0.2609714120377898
+Momentum Rank IC 0.0428008941602547 Sharpe 0.7765893550954257
+PASS 25 paired contrasts including both interval endpoints
+folds.csv EXACT excluding runtimes
+regime_diagnostics.csv EXACT excluding runtimes
+performance_year.csv EXACT excluding runtimes
+performance_state.csv EXACT excluding runtimes
+importance_year.csv EXACT excluding runtimes
+importance_state.csv EXACT excluding runtimes
+PASS denominators, training folds, selection, risk, turnover, regime and attribution exhibits
+PASS experiment counts, disclosure scope, feature splits and missingness comparison
+Daily index return limits and median volatility and dispersion (%) [-6.67  4.98  0.95  1.47]
+PASS annual coverage, correlations and all 11 matched feature contrasts
+all_global Rank IC, Sharpe [0.07428815 0.47060175]
+all_soft Rank IC, Sharpe [0.04452668 0.35469261]
+all_gmm3 Rank IC, Sharpe [0.02791685 0.10108203]
+all_hmm3 Rank IC, Sharpe [0.06120896 0.51615855]
+python scripts/check_extended.py
+vxx_change 1731 non-null values matched
+dji_change 1746 non-null values matched
+gold_change 1745 non-null values matched
+futures_volume_z 1588 non-null values matched
+net_volume_ratio 1174 non-null values matched
+All expanded controls and probabilities match design
+23 paired comparisons independently reproduced from monthly ranks and daily NAV
+python scripts/independent_audit.py
+Rolling eligibility, both targets, timestamps, 12 annual state filters verified
+Overlap, retrospective selection, KDC and four valuation dates checked
+original annual M2 splits [0, 0, 0, 0]
+expanded annual M2 splits [8, 5, 20, 21]
+Values and flags SR [0.61370165 0.61155061] delta 0.0021510478781164855 interval [-0.23951669  0.2050756 ]
+Rank, IC, labels, precision 91
+Independent share and cash ledgers or benchmark rebases 274
+Post-cost targets 37521 trade rows, selection and weighting checks 533
+python scripts/archive_integrity.py
+7230 private paths verified, 225 pairs verified, 0 detached, 0 shared output paths remaining
+python scripts/check_freeze.py
+f93a93aa1639e28967606cef7292e670a39edc0ffd06c38fac898cfad4e9fa16
+inputs 936 differences []
+processing 6 differences []
+products 14 differences []
+PASS identical manifest
+python scripts/dashboard_check.py
+clean-smoke Regime Monitor PASS
+clean-smoke Stock Ranking PASS
+clean-smoke Explainability PASS
+clean-smoke Portfolio PASS
+clean-smoke Diagnostics PASS
+final-core Regime Monitor PASS
+final-core Stock Ranking PASS
+final-core Explainability PASS
+final-core Portfolio PASS
+final-core Diagnostics PASS
+replay-full Regime Monitor PASS
+replay-full Stock Ranking PASS
+replay-full Explainability PASS
+replay-full Portfolio PASS
+replay-full Diagnostics PASS
+Regime inputs PASS
+Accounting delay PASS
+HMM initialization PASS
+Universe PASS
+Disclosure dates PASS
+Model comparisons PASS
+External inputs PASS
+Four issuers, including conservative dates Regime-aware PASS
+Four issuers, including conservative dates Global PASS
+FPT only Regime-aware PASS
+FPT only Global PASS
+python -m pytest -q -p no:cacheprovider tests data/snapshots/Trung/tests
+........................................................................ [ 55%]
+.........................................................                [100%]
+129 passed in 29.60s

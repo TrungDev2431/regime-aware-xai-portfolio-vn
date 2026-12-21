@@ -36,8 +36,7 @@
 \small Data Mining and Analysis \quad $\cdot$ \quad \Affiliation
 \end{center}
 \begin{abstract}
-Can a description of the market improve the ranking of individual stocks?
-We study historical VN30 constituents from 2018 to 2024 and evaluate annual expanding-window forecasts over 2021--2024. We compare a stock-only boosted tree model with an otherwise identical model that adds three Gaussian mixture probabilities estimated from prior market history. At 47 month ends with observable forward returns, the mean cross-sectional rank correlation rises from 0.0112 to 0.0453. The paired difference is 0.0341, with a 95\% block bootstrap interval of $[-0.0111,0.0783]$. An equal-weight portfolio of the five highest scores earns a net annualized Sharpe ratio of 0.462 against 0.397 for the stock-only model and 0.777 for simple momentum. Adding probabilities to a model that already observes the market variables changes mean rank correlation by only 0.0022. Feature attributions indicate that much of the state contribution is common to stocks on the same date. In a separate four-issuer experiment, financial values and indicators of data availability produce similar net Sharpe ratios. The short evaluation period, uncertain price adjustments and sparse historical disclosures limit inference. The results support a descriptive role for regimes but leave their incremental investment value unresolved.
+Does conditioning on the market regime improve stock selection and net performance? We reconstruct dated VN30 membership from 2018 through 2024 and test annual expanding-window models over 2021--2024. Adding three Gaussian mixture probabilities to stock characteristics raises mean cross-sectional rank correlation by 0.0341 across 47 labeled month ends. The paired 95\% interval spans $-0.0111$ to 0.0783. The five highest scores receive equal weights at the next close. At 20 basis points per side, net Sharpe ratios are 0.462 with probabilities, 0.397 without and 0.777 for momentum. Centering TreeSHAP contributions within each date reveals how much of the state effect is common to stocks. Six regional index returns extend the market information set while leaving issuer coverage unchanged. Both matched extensions have lower ranking correlations. Only 112 of 1,431 monthly scores have observed financial balances, and replacing the values with availability flags changes the regime model's Sharpe ratio by just 0.0022. The short test period, sparse releases and uncertain price adjustments preclude a firm conclusion about incremental investment value.
 \end{abstract}
 \noindent\small\textit{Keywords}\quad Vietnam, stock selection, regime probabilities, walk-forward evaluation, transaction costs, explainable machine learning\normalsize
 
@@ -48,27 +47,38 @@ We ask whether market states can be distinguished in Vietnamese equities, how th
 
 The key comparison holds the learner and trading rule fixed. A second comparison gives the learner the underlying market variables directly. This separates the value of adding market information from the value of compressing it into probabilities. Two further diagnostics address interpretation. We remove the common component of feature attributions within each date, and we compare sparse financial variables with controls that preserve their pattern of availability.
 
-\section{Related literature}
+Our contribution is an empirical comparison for Vietnam under common information and trading constraints. We also ask whether regional index returns change the result when the learner already sees domestic and international conditions. The forecasting algorithms, clustering methods and portfolio rules follow established approaches.
+
+\subsection{Related literature}
 Common risk factors provide one explanation for correlated returns across securities \citep{ff}. Predictability from relative past performance motivates a direct momentum comparison \citep{jt}. For stocks listed in Ho Chi Minh City, \citet{vo} report momentum profits with six months of formation and nine months of holding. Our 60-session signal and monthly long-only rule ask whether recent relative strength remains a useful benchmark over shorter horizons. Evidence on nonlinear interactions in cross-sectional prediction \citep{gu} motivates using boosted trees \citep{xgb}. With a small universe, the sample available to estimate an interaction may matter more than the flexibility of the estimator. We compare linear scores and state-specific fits with random forests \citep{breiman} and a second boosting implementation, LightGBM \citep{ke}.
 
 In the switching model of \citet{hamilton}, the previous state influences the probability of the next state. Our primary mixture leaves that dependence unrestricted by a transition equation. Regime shifts can change the distribution of portfolio returns \citep{ang}. Our question concerns the ordering of securities within a single market. Mixture clustering \citep{fraley} produces a probability vector without a transition law. A hidden Markov model (HMM) adds temporal dependence. Its forward recursion \citep{rabiner} allows us to estimate a state using only information available at the decision date. Both descriptions depend on the variables and training history that define them.
 
 Additive explanations \citep{shap} and their tree implementation \citep{tree} allow us to compare contributions to a forecast across dates. They explain fitted functions under a particular allocation of interactions. They cannot identify an economic mechanism. Likewise, the cost of changing positions can alter the ordering of strategies \citep{cost}. We track both the forecasts and the resulting trades. The danger of selecting trading rules after examining their performance \citep{snoop} motivates reporting the original comparison alongside its less favorable alternatives.
 
-\section{Data}
+\section{Data and information availability}
 \subsection{Historical constituents and prices}
 The VN30 tracks a large, liquid segment of the Ho Chi Minh City market. A constituent list effective on a signal date defines the primary universe. We reconstruct semiannual membership from dated notices, including the opening interval inferred by reversing the January 2018 change. Sparse observed index weights provide checks on membership. We do not attempt to recover the official index weights for every session.
 
-The calendar has 1,748 sessions in 2018--2024. The union of the dated lists has 50 names, giving 87,400 stock--date keys. Of 52,440 constituent observations, 52,430 have positive close, volume and traded value. The history and return screens leave 50,076 observations in 48 names. Across the prediction folds, 47 names enter training and 38 receive scores. Sample selection can itself induce apparent predictability \citep{survival}. Observed trading does not certify exchange listing dates or recovery values at delisting. A list formed from all historical constituents would reveal some future entrants in earlier years. We examine that retrospective selection separately in Section~\ref{sec:extensions}.
+The calendar has 1,748 sessions in 2018--2024. The union of the dated lists has 50 names, giving 87,400 stock--date keys. Of 52,440 constituent observations, 52,430 have positive close, volume and traded value. The history and return screens leave 50,076 observations in 48 names. Across the prediction folds, 47 names enter training and 38 receive scores. Sample selection can itself induce apparent predictability \citep{survival}. Observed trading does not certify exchange listing dates or recovery values at delisting. A list formed from all historical constituents would reveal some future entrants in earlier years. We examine that retrospective selection separately in Section~\ref{sec:union}.
 
 CafeF daily records supply stock prices and trading activity. Cached vendor responses supplement the contributor history. The local Alpha export supplies independent checks and fills ten missing early VN30 index observations. We use the VN-Index as the broad market series, including the FHSC bulletin close on 17 May 2024. We use the adjusted VN30 field because the reported close on 1 February 2021 conflicts with the next reference price. The data register in Appendix~\ref{app:data} records the source conventions.
 
 \subsection{Price adjustments and incomplete information}
 For each stock we multiply raw open, high, low and close by the ratio of vendor-adjusted to raw close and the cumulative event correction. Volume and traded value remain in reported units. For MWG on 30 August 2021 the raw and adjusted series both show a break. A share distribution of one new share per two held and a cash amount of VND 500 imply a continuity multiplier of $1.5P_-/(P_--500)$ from the event day, where $P_-$ is the preceding raw close in VND. We keep this documented correction separate from the Alpha factors. The resulting prices are proxies. They cannot establish total shareholder return, and later vendor revisions may affect reconstructed history.
 
-We mask inconsistent high--low ranges on 92 constituent rows and retain separately valid closes. Missing prices remain missing. The ten unavailable member observations break the continuous trading screen. A security can qualify immediately upon entry if it already has enough observed history. There is no requirement to survive until the end of the sample. A static sector classification supports descriptive checks only. Historical classification changes are unknown. Exchange rates, overnight rates, foreign market series and foreign flows have uneven observation or release histories. Their lagged variants enter exploratory comparisons only. Sixteen planned contributor products were unavailable in their original form. They remain outside the primary data set.
+We mask inconsistent high--low ranges on 92 constituent rows and retain separately valid closes. Missing prices remain missing. The ten unavailable member observations break the continuous trading screen. A security can qualify immediately upon entry if it already has enough observed history. There is no requirement to survive until the end of the sample. A static sector classification supports descriptive checks only. Historical classification changes are unknown. Exchange rates, overnight rates, foreign market series and foreign flows have uneven observation or release histories. Their lagged variants enter exploratory comparisons only.
 
 The financial archive contains dated and undated copies of statements, sometimes with multiple versions for one period. Fiscal period end alone gives no evidence that a balance was public. We retain document identity, reporting scope, release evidence and revisions separately. A later experiment uses only fields passing these checks and distinguishes issuer posting days from conservative archive dates.
+
+\subsection{What the additional series measure}
+The additional data comprise twelve cleaned market series and four processed panels. Nine cleaned series reproduce earlier prices or rates. The processed panels include simulated foreign flows, an artificial bond yield or macroeconomic observations without original release records. We retain the observed flow series and existing overnight rates. We exclude the mixed panels and construct the new returns from closes.
+
+The Hang Seng, KOSPI and Nikkei 225 histories supply the new information \citep{hsi,krx,nikkei}. The contributor obtained unadjusted index closes from Yahoo Finance in October 2026. The earlier Hang Seng proxy had an incompatible scale. The Korean and Japanese series show calendar discrepancies in 2024. We keep the new histories separate from those proxies. The index providers document the benchmarks. Historical download timestamps cannot verify the original publication time or rule out corrections.
+
+\exhibit{update_coverage}{Coverage before and after adding regional returns}{Frozen refers to the existing domestic and extended panels. Updated adds the regional series. The financial experiment keeps the same four issuers. Index sessions count source rows across markets. The six returns are new variables, so a zero in the frozen column means absent by design.}
+
+The extra series describe markets and supply no company accounts. Table~\ref{tab:update_coverage} therefore distinguishes a wider set of predictors from a denser history of disclosures. For example, a fiscal quarter can end well before investors see its financial statements. Assigning the final balance to the quarter end would give the model advance information.
 
 \subsection{Coverage and variation in the sample}
 The first 59 sessions supply trading history. Eligible observations increase from 5,490 in 2018 to 7,500 in 2019. The number of eligible names falls to 25 on some dates in 2020 and 2021. From 2022 onward all 30 qualify each day. Figure~\ref{fig:sample} shows why annual totals alone can obscure short gaps.
@@ -82,6 +92,9 @@ Daily index returns range from $-6.67\%$ to $4.98\%$. Median rolling volatility 
 The 20-session return and relative strength have a pooled correlation of 0.75 (Figure~\ref{fig:coverage}). Related inputs may share attribution. The financial variables pose a different problem. Both are missing for 1,319 of 1,431 month-end scores, and only FPT and HPG supply values in the last two test years. A model could therefore learn which firms have records even if the balances convey little about returns.
 
 \section{Methodology}
+Figure~\ref{fig:pipeline} separates observations available on a signal date from the later execution and evaluation steps. We repeat the estimation step at the start of each test year.
+
+\plot{.99}{pipeline}{From historical observations to a held-out portfolio. Stock ranks use contemporaneous inputs and parameters fitted on earlier years. Realized forward returns enter evaluation only after the required horizon has elapsed.}
 \subsection{Information sets and targets}
 Let $P_{it}$ denote the adjusted close of stock $i$ on session $t$ and $r_{it}=P_{it}/P_{i,t-1}-1$. The eligible set $E_t$ requires current membership and positive raw close, volume and value in each of the last 60 sessions. A conservative data-quality screen excludes a name if any observed $|r_{iu}|>0.10$ for $t-251\le u\le t$, including pre-entry history. This flags possible adjustment discontinuities. Genuine market moves and distributions can also trigger it. We keep the prices for features, labels and valuation.
 
@@ -150,6 +163,11 @@ For labeled dates $\mathcal D$ and names $I_t$ with observed outcomes, mean rank
 \]
 Both ranks use the labeled cross-section and average ties. Precision at five (P@5) is the fraction of the five selections in the realized top $\lceil0.30n_t\rceil$ by average rank among $n_t$ valid targets. With $D$ daily observations, annualized Sharpe is $\sqrt{252}\bar R/s_R$ at zero risk-free return. Annualized growth is $(V_D/V_0)^{252/D}-1$ and maximum drawdown is the minimum of $V_d/\max_{0\le j\le d} V_j-1$.
 
+\subsection{Regional returns and financial controls}
+Let $s_j(t)$ be the latest observed session of index $j$ strictly before Vietnamese session $t$. We require a gap of at most seven calendar days. For $h\in\{1,5\}$ we use $I_{j,s_j(t)}/I_{j,s_j(t)-h}-1$, where subtraction counts that index's own sessions. This conservative one-date delay avoids assuming same-day dissemination. Holidays may repeat an observation within the age limit. No future close fills a missing value.
+
+In a separate experiment we add log assets and liabilities divided by assets after disclosure. Balance-sheet equality, units, consolidation and period identity must be established. Each record enters after its release day and expires 185 calendar days after period end. A matched control replaces both values by indicators of their absence. Constant columns test the effect of adding two inputs under random column sampling. A further control reassigns observed pairs while preserving missing positions. All variants use the same eligible rows and training dates.
+
 \section{Experimental design}
 The first two questions concern the existence and characteristics of distinct states (RQ1--2, H1). We examine whether signal correlations vary by state (RQ3, H2), whether conditioning improves ranks in at least some states (RQ4, H3) and whether attribution changes (RQ5, H4). The primary statistic is the average monthly IC difference between M2 and M0. It measures average improvement. State-specific estimates address H3 descriptively, without selecting a favorable subgroup for testing.
 
@@ -174,7 +192,13 @@ There are 48 month-end signals with 1,431 scores per primary model. The final mo
 
 We draw 2,000 paired circular block bootstrap samples \citep{circular}, resampling dates jointly across strategies. Each block starts uniformly at a date, wraps at the sample end and joins independently drawn blocks until we truncate to the original length. Blocks span three month ends for mean IC and 63 sessions for Sharpe. Each draw recomputes both statistics, including both return standard deviations. We report percentile endpoints at 2.5\% and 97.5\%. These intervals condition on the forecasts and omit retraining uncertainty. For a common resampled date sequence $J_b$ and statistic $S$ (mean IC or annualized Sharpe), the paired draw is $\Delta_b^*=S(X_{J_b})-S(Y_{J_b})$, where $X$ and $Y$ denote the two IC or daily return series. The initial internal protocol specified the primary comparison and secondary variants. Paired Sharpe intervals, year omissions, centered explanations and disclosure controls are subsequent analyses. Repeated use of the same years makes their intervals nominal.
 
+The primary contrast, horizon, annual folds and trading rule remain fixed. We treat changes in feature groups, portfolio settings and estimators as sensitivity analyses. In the regional comparison the common baseline has 50 inputs. We append six returns to each of two specifications, holding the three domestic regime probabilities fixed in the conditioned version. The expanded-state models remain separate diagnostics. No parameter or trading rule was selected using the regional test outcomes.
+
 \section{Empirical results}
+\subsection{Effective coverage}
+All six regional returns are observed at every evaluation month end. The financial comparison remains sparse. Only four stocks contribute observed balances, and coverage contracts in the final two years. Figure~\ref{fig:filings} shows the same counts in both versions. The regional comparison therefore uses exactly the original 1,401 labeled stock observations and 978 portfolio sessions.
+
+\plot{.96}{filings}{Financial coverage under both information sets. Panel (a) counts month ends with paired balances among scored issuers. Panel (b) counts issuers with usable statements in each fiscal quarter across all five firms, including observations outside the financial test. The marks coincide because the additional files contain no issuer filings.}
 \subsection{Market regimes}
 The low-trend component combines high daily volatility with stronger co-movement (Table~\ref{tab:states}). Its average pairwise correlation is 0.48, almost twice the high-state value. The middle state has the weakest breadth but the highest median traded value on average. Thus trend ordering alone does not order every indicator of market stress. Returns and volatility enter the clustering directly, so differences in their conditional means are descriptive evidence.
 
@@ -212,7 +236,6 @@ The paired M2 minus M0 difference is 0.0341 in IC, with a 95\% interval of $[-0.
 
 Eight of 46 consecutive pairs of labeled months share some forward return days. The primary resamples use just 16 block starts per draw for each metric. This count describes the resampling scheme, not the effective number of independent observations. Structural changes across years may weaken the stationarity approximation. Stock-level observations on the same date share market conditions. Treating them as independent replications would misrepresent the precision of the ranking comparison. Omitting 2022 changes the estimated Sharpe difference to $-0.176$ (Table~\ref{tab:years}). Avoiding some of the losses in that year accounts for an important part of the pooled advantage.
 
-\section{Robustness and extensions}\label{sec:extensions}
 \subsection{Alternative representations and trading rules}
 The predefined alternatives in Tables~\ref{tab:alternatives} and \ref{tab:variants} show sensitivity to both representation and implementation. Hard assignment gives a Sharpe ratio of 0.423 and separate fits give 0.137. A three-state filtered HMM gives 0.286. The three-state HMM shows a small likelihood decrease in the 2019 fit. In the later expanded market specification a similar warning occurs in 2023. Continuing the 2023 fit changes no most probable labels, while a different initialization changes two. We retain this warning and treat expanded HMM results as exploratory.
 
@@ -248,12 +271,24 @@ The FPT-only M2 model never splits on either financial column in 240 trees. Repl
 
 With FPT, REE, HPG and PNJ, the M2 trees make 54 financial splits. The annual counts are 8, 5, 20 and 21. Across years 20 splits use assets and 34 use leverage. Both fields have nonzero mean absolute test attribution in each fold. The values affect decisions, replacing 44 selected positions relative to missingness indicators alone. Yet the estimated Sharpe advantage over those indicators is only 0.0022, with interval $[-0.2395,0.2051]$. The interval admits material losses and gains. Similar point estimates cannot establish equivalence. Table~\ref{tab:controls} reports the controls, including those with higher precision than the observed-value model.
 
-\section{Discussion}
+\subsection{Do regional returns change the results?}
+Table~\ref{tab:regional} compares each specification on the same dates. The six new inputs reduce mean IC by 0.0146 for the global model and 0.0011 for the conditioned model. The corresponding Sharpe changes are $+0.014$ and $-0.228$. All four paired intervals include zero (Figure~\ref{fig:incremental}). The global portfolio trades more after the extension, while the conditioned portfolio has a deeper drawdown despite similar turnover.
+
+\exhibit{regional}{Regional returns added to the full information set}{Original uses 50 inputs. Regional adds six prior index returns. GMM also includes the three domestic probabilities. Net return is cumulative, volatility is annualized and maximum drawdown is measured from the running peak. All three are percentages. Turnover is annual traded value in multiples of wealth.}
+
+\plot{.99}{incremental}{Paired differences with nominal 95\% circular block intervals. The upper rows vary regional inputs or add regime probabilities. The lower rows compare observed balances with missingness flags in the separate financial experiment.}
+
+The global trees split on regional returns 38 times across four fits, and the conditioned trees do so 26 times. Both models have negative mean IC in 2023. With regional inputs the conditioned model trails the global model by 0.358 in net Sharpe, with interval $[-0.861,0.173]$. The regional variables mainly shift scores together. Across the six variables and four fits, mean absolute contributions in the global model fall from 0.020 to 0.001 percentage points after within-date centering. A split on a market variable need not change the relative order of stocks.
+
+\FloatBarrier
+\section{Discussion and limitations}
 A regime variable can help a shallow tree distinguish a volatile decline from a quieter market. The largest conditional ranking difference occurs in the low-trend state, where co-movement is strongest. One possible explanation is that the same relative price signal has a different meaning in a broad decline. A competing explanation is that the model has learned an association peculiar to a few difficult months. The year omissions and changing cluster definitions give weight to this concern.
 
 The probabilities are functions of observable market history and estimated parameters. When the raw variables are available, a tree ensemble can already approximate some of the partitions that the mixture supplies. The small M3 versus M1 difference is consistent with such overlap. M1 ranks the full cross-section more accurately on average than M2 but makes fewer successful top-five selections.
 
 Momentum uses a single observable signal and trades less. Its Sharpe advantage over M2 is 0.314, with a paired interval of $[-0.351,0.964]$. Its favorable result in these years does not establish persistent abnormal returns. We have no independent factor-adjusted alpha estimate. Exposure to a narrow index segment, price adjustments, execution constraints and the particular stress episodes in the sample limit economic interpretation. The financial controls add another caution. When a handful of issuers supply nearly all observed values, a split may distinguish issuer identity or document availability as readily as financial condition.
+
+The regional histories change the inputs available to every stock on a given date. They leave the issuer-specific evidence unchanged. The weaker ranking estimates could reflect interactions, feature sampling or the particular years observed. The same years informed several comparisons. Even a large realized portfolio difference has limited precision here. Broader research would require original releases for macroeconomic indicators and company statements, a historical listing universe beyond VN30 and independently observed execution costs.
 
 Table~\ref{tab:hypotheses} distinguishes within-sample patterns from tests of incremental performance. Across years (RQ8), attribution ranks are more stable than portfolio outcomes. In particular, the sign of the pooled Sharpe difference depends on retaining 2022.
 
@@ -270,8 +305,12 @@ H6, RQ7 & M2 Sharpe falls from 0.573 to 0.295 at 50 bp per side. & Costs erode s
 \bottomrule\end{tabular}
 \end{table}
 
+\FloatBarrier
 \section{Conclusion}
-Conditioning on market probabilities improves the point estimate of ranking accuracy relative to a stock-only boosted tree. The paired uncertainty admits a decline, and the incremental difference largely disappears once the learner sees raw market conditions. The simulated portfolio suffers a smaller drawdown than its stock-only counterpart but trails momentum on net Sharpe. This sample provides insufficient evidence for deploying a regime-based stock-selection rule. A prospective test should preserve the information comparison on new dates, with dated listing histories, archived disclosures and independently validated execution costs.
+Conditioning on market probabilities improves the point estimate of ranking accuracy relative to a stock-only boosted tree. The paired uncertainty admits a decline, and the incremental difference largely disappears once the learner sees raw market conditions. The simulated portfolio suffers a smaller drawdown than its stock-only counterpart but trails momentum on net Sharpe. The regional extension and financial controls leave incremental predictive value unresolved. This sample provides insufficient evidence for deploying a regime-based stock-selection rule. A prospective test should preserve the information comparison on new dates, with dated listing histories, archived disclosures and independently validated execution costs.
+
+\section*{Author contributions}
+Hien supplied the external series and documented the source and calendar checks. Trung's contribution includes the market and accounting snapshot. The team lead provided access to Alpha data. The reconciliation records document additional quality checks. Individual responsibility for integration, validation, experiment execution and manuscript preparation awaits confirmation.
 
 \appendix
 \small
@@ -307,8 +346,8 @@ where $S$ is $10^4$ times the sample covariance over complete rows in the last 6
 
 \paragraph{Block length.} With six-month blocks the primary IC interval is $[-0.0119,0.0777]$. With 21- and 126-session blocks the Sharpe intervals are $[-0.3202,0.4264]$ and $[-0.4270,0.5359]$. These checks preserve the paired paths and vary only the assumed dependence length.
 
-\paragraph{Reproduction and contributions.}
-The licensed inputs and historical document cache remain private. The input manifests, model and portfolio matrices, public aggregate tables and fixed software versions identify the computations. The offline publication build reads the checked exhibits. The authorized replay and verification commands are in \texttt{docs/REPRODUCIBILITY.md}. The team lead held Alpha access. The Trung snapshot supplies market and accounting records, the hien snapshot documents external-data quality checks, and the qc snapshot provides reconciliation evidence. These source roles do not determine author order.
+\paragraph{Reproduction.}
+The licensed inputs and historical document cache remain private. The input manifests, model and portfolio matrices, public aggregate tables and fixed software versions identify the computations. The offline publication build reads the checked exhibits. The authorized replay and aggregate verification procedures are in \texttt{EXPERIMENT\_REPRODUCIBILITY.md}.
 
 \clearpage
 \section{Additional comparisons}\label{app:robust}
@@ -336,7 +375,7 @@ All controls retain the same dates, names, training boundaries, seed and tree se
 Four FPT snapshots combine price, voting-share evidence and available financial statements on 23 June 2022, 13 July 2023, 19 June 2024 and 14 October 2024. Capitalization multiplies the unadjusted close one session after the notice by the indicated voting shares. Trailing sales and earnings use the last fiscal year plus current cumulative results less the prior comparable period. Only the first three dates also support parent book equity after subtracting minority interests. Effective shares between notices and consistent daily statement vintages remain unresolved. These observations assume unchanged shares through that close and enter no trading rule.
 
 \clearpage
-\begingroup\small
+\begingroup\fontsize{9.5}{10.9}\selectfont
 \bibliographystyle{plainnat}
 \bibliography{references}
 \endgroup

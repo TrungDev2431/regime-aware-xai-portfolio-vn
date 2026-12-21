@@ -1,4 +1,6 @@
-# Submission checklist
+# Historical submission checklist
+
+The [DATA v1.2 audit](../../FINAL_SCIENTIFIC_AUDIT.md) supersedes the delivery status and publication references below.
 
 - [x] Check baseline bebaf5f and recovery tag against the local inventory. Retain the historical cleanup register unchanged.
 - [x] Protect archived runs and verify the separate private transfer contents.

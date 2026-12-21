@@ -44,6 +44,19 @@ M3 & All three sets\\\bottomrule
 M2 minus M0 adds market context. M3 minus M1 tests its incremental representation.
 \end{columns}
 \end{frame}
+\begin{frame}{What did the new delivery add?}
+\small
+\topic{Three regional histories}
+Hien supplied 16 files. Hang Seng, KOSPI and Nikkei 225 supply 5,150 source sessions. One- and five-session returns enter only after their source dates.
+\topic{Nine duplicates and four exclusions}
+Nine series reproduce existing marks. We exclude the mixed panel, simulated flows, constructed yields and macro histories without release evidence.
+\topic{Unchanged issuer coverage}
+The new files contain no company statements. We keep the same 50 historical constituents, including firms that later leave the index.
+\end{frame}
+\begin{frame}{How does a signal become a portfolio?}
+\chart{.99}{pipeline}
+\small The learner sees only information available at the signal date. Training excludes labels that cross the annual cutoff. Every order uses the next close.
+\end{frame}
 \begin{frame}{Each forecast uses only prior fitted parameters}
 \topic{2018 \quad Price history and initial market estimates}
 Dated rosters contain 50 distinct names over seven years. Eligibility requires current membership, continuous trading and a price screen.
@@ -53,16 +66,7 @@ Refit the market model annually. Remove labels ending on or after each training 
 Rank the next 20-session return each month. Buy five equal positions at the following close. Charge 20 basis points on each purchase or sale.
 \medskip\par\small 48 month ends $\cdot$ 47 labeled dates $\cdot$ 1,401 labeled stock observations $\cdot$ 978 portfolio sessions
 \end{frame}
-\begin{frame}{Market risk varies across the sample}
-\begin{columns}
-\column{.67\textwidth}\chart{1}{sample}
-\column{.31\textwidth}
-\topic{Dated membership}
-50,076 eligible stock-days across 48 names. The first 59 sessions provide history.
-\topic{Price screen}
-No 252-session exclusion window after a move above 10\% intersects dated membership.
-\end{columns}
-\end{frame}
+
 \begin{frame}{Regimes differ in both trend and co-movement}
 \begin{columns}
 \column{.68\textwidth}\chart{1}{states}
@@ -101,22 +105,8 @@ M2 loses 43.7\% from its peak. Omitting 2022 reverses its Sharpe advantage over 
 \chart{.79}{shap}
 \small The low-state probability shifts many scores together. Subtracting the within-date mean reveals a larger relative role for illiquidity. These attributions describe fitted forecasts. They cannot establish causality.
 \end{frame}
-\begin{frame}{Weekly trading raises turnover and lowers M2 Sharpe}
-\chart{.75}{costs}
-\small M2 earns a Sharpe ratio of 0.573 at zero cost and 0.295 at 50 bp. At 20 bp, weekly trading raises annual turnover from 14.71 to 37.81 times wealth and reduces Sharpe from 0.462 to 0.146.
-\end{frame}
-\begin{frame}{The ranking gain depends on the inputs}
-\begin{columns}
-\column{.68\textwidth}\chart{1}{feature_sets}
-\column{.30\textwidth}
-\small
-\topic{Exploratory comparison}
-With all 50 inputs, mean IC falls from 0.0743 to 0.0445 when the original probabilities enter.
-\topic{Expanded states}
-Only the HMM raises net Sharpe, from 0.471 to 0.516. Its interval includes zero.
-\end{columns}
-\medskip\footnotesize Conditioned minus global estimates with nominal 95\% paired intervals. The shaded row is M2 minus M0. The expanded HMM has a 2023 likelihood warning.
-\end{frame}
+
+
 \begin{frame}{Disclosure coverage narrows over time}
 \chart{.79}{coverage}
 \small Of 1,650 issuer--quarters, 86 supply usable balances for five firms. KDC contributes no test rows. Of 1,431 monthly scores, 112 have both financial inputs. In 2023 and 2024 all observed values come from FPT and HPG.
@@ -140,13 +130,79 @@ Missing flags & 0.0493 & 0.612\\\bottomrule
 \medskip\par Values minus flags yield a Sharpe difference of 0.0022 with a 95\% interval of $[-0.2395,0.2051]$.
 \end{columns}
 \end{frame}
+\begin{frame}{What changed with regional returns?}
+\chart{.82}{incremental}
+\small On the 50-input baseline, adding six returns reduces mean IC in both models. Net Sharpe moves from 0.471 to 0.485 globally and from 0.355 to 0.127 with domestic probabilities. All intervals shown include zero.
+\end{frame}
 \begin{frame}{What can this sample establish?}
 \topic{Market context}
-Probabilities improve the ranking point estimate against stocks alone. Little incremental gain remains after adding the underlying market indicators.
+Probabilities improve the ranking point estimate against stocks alone. Little incremental gain remains after adding the underlying market indicators. Regional returns do not establish a further gain.
 \topic{Limits of the evidence}
 The 49-name sample was selected retrospectively. It includes 84 monthly scores before first membership. M2 trails M0 on net Sharpe at both liquidity floors. Both paired intervals include zero. Four isolated valuation dates cannot support a daily valuation strategy.
 \topic{Next test}
 Preserve the comparisons on new dates with historical listing records, versioned disclosures and independently checked execution costs.
 \medskip\par\footnotesize Historical simulations using adjusted-price proxies. No live signals or investment recommendations.
+\end{frame}
+\appendix
+\begin{frame}{Backup 1 \quad Target and chronological validation}
+\topic{Label for session $t$}
+The adjusted-close target is $P_{i,t+21}/P_{i,t+1}-1$. Both endpoints must be tradable. A missing future outcome does not remove a stock from the signal.
+\topic{Expanding folds}
+Train from 2019 through the prior year, excluding labels ending on or after 1 January of the test year. Purge the inner validation split at 1 October of the preceding year. Fit medians and scaling on training rows.
+\topic{Evaluation}
+47 complete monthly cross-sections and 978 trading sessions. The final signal lacks a complete forward window.
+\end{frame}
+\begin{frame}{Backup 2 \quad Release dates and financial coverage}
+\chart{.90}{filings}
+\small Require dated disclosure evidence, then wait until the next session. Balances expire after 185 days from period end. KDC has three quarters with no test overlap. The two series coincide in both panels.
+\end{frame}
+\begin{frame}{Backup 3 \quad From market state to stock score}
+\topic{State estimation}
+Fit three diagonal Gaussian components on prior years. Sort by training trend and evaluate each day's probabilities using current market variables. The HMM sensitivity uses a forward filter.
+\topic{Stock scoring}
+Use 60 XGBoost rounds, depth three and learning rate 0.05. Regress forward returns and rank scores within the current eligible set. Trees can interact a common probability with a stock characteristic.
+\topic{Interpretation}
+Subtract the date mean of each TreeSHAP contribution before taking magnitudes. Common shifts cancel. Attribution alone cannot identify a causal effect or a change in rank.
+\end{frame}
+\begin{frame}{Backup 4 \quad Trading, costs and uncertainty}
+\topic{Portfolio}
+Select five stocks monthly. Target equal fractions of wealth after proportional costs. Purchases and sales each cost 20 bp. A missing mark freezes trading and carries the last valuation. The ledger uses adjusted units.
+\topic{Metrics}
+Monthly rank IC is the cross-sectional Spearman correlation. Average across labeled dates. Annualized net Sharpe equals $\sqrt{252}\,\bar r/s_r$ at zero risk-free return.
+\topic{Inference}
+Draw 2,000 paired samples of circular blocks with three months for IC or 63 sessions for Sharpe. Recompute differences on each common sequence.
+\end{frame}
+\begin{frame}{Backup 5 \quad Matched extensions and controls}
+\small
+\input{../report/tables/regional.tex}
+\medskip\par Original uses 50 inputs. Regional adds six prior returns. GMM adds three probabilities. Net return is cumulative. Return, annual volatility and maximum drawdown are percentages.
+\topic{Why compare controls?}
+Zeros test the added dimensions. Reassigned pairs preserve availability. Missingness flags reveal which issuers have disclosures. Across four fits the regime trees split 54 times on balances and 11 times on flags in the separate control. The estimated Sharpe difference is 0.0022.
+\end{frame}
+\begin{frame}{Backup 6 \quad Market risk varies across the sample}
+\begin{columns}
+\column{.67\textwidth}\chart{1}{sample}
+\column{.31\textwidth}
+\topic{Dated membership}
+50,076 eligible stock-days across 48 names. The first 59 sessions provide history.
+\topic{Price screen}
+No 252-session exclusion window after a move above 10\% intersects dated membership.
+\end{columns}
+\end{frame}
+\begin{frame}{Backup 7 \quad The ranking gain depends on the inputs}
+\begin{columns}
+\column{.68\textwidth}\chart{1}{feature_sets}
+\column{.30\textwidth}
+\small
+\topic{Exploratory comparison}
+With all 50 inputs, mean IC falls from 0.0743 to 0.0445 when the original probabilities enter.
+\topic{Expanded states}
+Only the HMM raises net Sharpe, from 0.471 to 0.516. Its interval includes zero.
+\end{columns}
+\medskip\footnotesize Conditioned minus global estimates with nominal 95\% paired intervals. The shaded row is M2 minus M0. The expanded HMM has a 2023 likelihood warning.
+\end{frame}
+\begin{frame}{Backup 8 \quad Weekly trading raises turnover and lowers M2 Sharpe}
+\chart{.75}{costs}
+\small M2 earns a Sharpe ratio of 0.573 at zero cost and 0.295 at 50 bp. At 20 bp, weekly trading raises annual turnover from 14.71 to 37.81 times wealth and reduces Sharpe from 0.462 to 0.146.
 \end{frame}
 \end{document}

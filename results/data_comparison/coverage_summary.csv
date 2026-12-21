@@ -1,0 +1,25 @@
+metric,baseline,updated,difference
+delivered files,0,16,16
+delivery duplicate,0,9,9
+delivery exclude,0,4,4
+delivery integrate,0,3,3
+Core input files plus new regional histories,936,939,3
+financial source PDFs,426,426,0
+historical roster,50,50,0
+issuer quarters searched,1650,1650,0
+verified balance sheets,86,86,0
+issuers with balances,5,5,0
+fixed experiment quarters,83,83,0
+fixed experiment issuers,4,4,0
+net income and revenue keys,6,6,0
+CFO and capex keys,18,18,0
+new income statements,0,0,0
+new cash flow statements,0,0,0
+monthly scores,1431,1431,0
+scores with balances,112,112,0
+source index sessions,0,5150,5150
+repeated input marks skipped,0,17502,17502
+legacy Asian mark disagreements,0,2019,2019
+duplicate dates in files,0,0,0
+regional monthly observations,0,8586,8586
+monthly scores with all regional fields,0,1431,1431

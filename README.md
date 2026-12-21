@@ -4,11 +4,15 @@
 
 Does conditioning on market regimes improve stock rankings and portfolio outcomes? On historical VN30 membership from 2018–2024, four annual test folds give a mean rank IC gain of 0.0341 against stock-only trees. The paired 95% interval spans −0.0111 to 0.0783. Net Sharpe at 20 bp per side is 0.462 with probabilities, 0.397 without and 0.777 for momentum. The 47 labeled months leave substantial uncertainty. These are historical simulations.
 
-## Independent review
+## DATA v1.2 · 21 December 2026
 
-[Scientific verdict](docs/audit/FINAL_SCIENTIFIC_VERDICT.md) · [Audit](docs/audit/INDEPENDENT_FINAL_AUDIT.md) · [Checklist](docs/audit/FINAL_SUBMISSION_CHECKLIST.md) · [Submission manifest](docs/audit/FINAL_SUBMISSION_MANIFEST.csv)
+[Final scientific audit](FINAL_SCIENTIFIC_AUDIT.md) · [Delivery inventory](data_audit/new_data_inventory.csv) · [Validation](DATA_V1_2_VALIDATION.md) · [Reproduction](EXPERIMENT_REPRODUCIBILITY.md) · [Defense notes](DEFENSE_NOTES.md)
 
-The defensible scope is a historical VN30 comparison. The 49-name panel uses retrospective selection. After correcting a threshold comparison, the regime strategy trails the stock-only strategy at both liquidity floors. The dated VN30 results are unchanged. Sparse financial values have no established incremental advantage over missingness indicators. The [16 original external deliveries](docs/audit/DEFERRED_INPUTS.csv) remain deferred. Authorship and affiliation await confirmation.
+Hien supplied all 16 requested files. Three Asian index histories provide six lagged returns. Nine files repeat existing data and four processed panels are excluded. The [disclosure comparison](results/data_comparison/data_comparison.md) still finds 86 usable issuer-quarters and 112 observed balances among 1,431 monthly scores. Full Research remains incomplete.
+
+On matched dates the global model's mean IC moves from 0.0743 to 0.0597 and net Sharpe from 0.471 to 0.485. With domestic mixture probabilities the corresponding changes are 0.0445 to 0.0434 and 0.355 to 0.127. All four [paired intervals](results/v12/paired.csv) include zero. These exploratory comparisons leave the primary dated VN30 result unchanged. The financial-value Sharpe difference against availability flags is 0.0022 with a wide interval.
+
+The distribution is VN30-research-v1.2.zip. SUBMISSION_SHA256.csv covers the new package. The older audit documents and registers describe their dated checkpoints. Authorship and affiliation await confirmation.
 
 ## Start here
 
@@ -19,7 +23,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
-python scripts/publish.py
+python -m scripts.run_updated_experiments public
 python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.headless true
 ```
 
@@ -32,9 +36,7 @@ Access to the pinned Git objects, licensed Alpha data, contributor files, cached
 ```bash
 python scripts/check_freeze.py
 python scripts/check_documents.py
-python -m src.vnresearch run-robustness --config full --output review-full --refit
-python scripts/check_publication.py outputs/review-full
-python -m scripts.field_replay
+python -m scripts.run_updated_experiments --replicate
 python -m pytest -p no:cacheprovider -q tests data/snapshots/Trung/tests
 ```
 
