@@ -1,48 +1,64 @@
-# Regime-aware stock selection in Vietnam
+# Regime-Aware Explainable ML for VN30 Stock Selection
 
-[Research article](report/report.pdf) · [Beamer presentation](slides/presentation.pdf) · [Verification map](docs/audit/MANUSCRIPT_VERIFICATION.md) · [Revision record](docs/audit/MANUSCRIPT_REVISION.md)
+Đồ án Data Mining nghiên cứu liệu trạng thái thị trường có giúp xếp hạng cổ phiếu VN30 và cải thiện danh mục sau phí. Mẫu dùng lịch sử thành viên **2018–2024**, với bốn fold kiểm tra theo năm **2021–2024**. Danh mục chọn năm mã, giao dịch tại giá đóng cửa phiên kế tiếp và tính **20 bp cho mỗi chiều**.
 
-Does conditioning on market regimes improve stock rankings and portfolio outcomes? On historical VN30 membership from 2018–2024, four annual test folds give a mean rank IC gain of 0.0341 against stock-only trees. The paired 95% interval spans −0.0111 to 0.0783. Net Sharpe at 20 bp per side is 0.462 with probabilities, 0.397 without and 0.777 for momentum. The 47 labeled months leave substantial uncertainty. These are historical simulations.
+[Báo cáo PDF](report/report.pdf) · [Slide bảo vệ](slides/presentation.pdf) · [Ghi chú bảo vệ](DEFENSE_NOTES.md) · [Kiểm toán khoa học](FINAL_SCIENTIFIC_AUDIT.md)
 
-## DATA v1.2 · 21 December 2026
+## Kết quả chính
 
-[Final scientific audit](FINAL_SCIENTIFIC_AUDIT.md) · [Delivery inventory](data_audit/new_data_inventory.csv) · [Validation](DATA_V1_2_VALIDATION.md) · [Reproduction](EXPERIMENT_REPRODUCIBILITY.md) · [Defense notes](DEFENSE_NOTES.md)
+| Mô hình | Đầu vào | Mean Rank IC | Net Sharpe |
+|---|---|---:|---:|
+| M0 | Đặc trưng cổ phiếu | 0.0112 | 0.397 |
+| M1 | Cổ phiếu và biến thị trường | 0.0561 | 0.349 |
+| M2 | Cổ phiếu và xác suất trạng thái GMM | 0.0453 | 0.462 |
+| M3 | Cổ phiếu, biến thị trường và xác suất GMM | 0.0583 | 0.261 |
+| Momentum | Return 60 phiên | 0.0428 | 0.777 |
 
-Hien supplied all 16 requested files. Three Asian index histories provide six lagged returns. Nine files repeat existing data and four processed panels are excluded. The [disclosure comparison](results/data_comparison/data_comparison.md) still finds 86 usable issuer-quarters and 112 observed balances among 1,431 monthly scores. Full Research remains incomplete.
+Trên 47 tháng có nhãn, M2 hơn M0 **0.0341 Rank IC**, với khoảng bootstrap ghép cặp 95% **[−0.0111, 0.0783]**. M3 hơn M1 khoảng **0.0022 Rank IC**. Momentum có Sharpe cao nhất trong bảng. Kết quả đầu tư lịch sử còn nhạy với năm 2022, phí và tập đặc trưng. [Bảng chính](report/tables/scores.tex) · [Khoảng bất định](report/tables/paired.csv) · [Ảnh hưởng từng năm](report/tables/influence.csv)
 
-On matched dates the global model's mean IC moves from 0.0743 to 0.0597 and net Sharpe from 0.471 to 0.485. With domestic mixture probabilities the corresponding changes are 0.0445 to 0.0434 and 0.355 to 0.127. All four [paired intervals](results/v12/paired.csv) include zero. These exploratory comparisons leave the primary dated VN30 result unchanged. The financial-value Sharpe difference against availability flags is 0.0022 with a wide interval.
+### DATA v1.2
 
-The distribution is VN30-research-v1.2.zip. SUBMISSION_SHA256.csv covers the new package. The older audit documents and registers describe their dated checkpoints. Authorship and affiliation await confirmation.
+Ba trong 16 tệp giao thêm cung cấp 5.150 phiên nguồn cho Hang Seng, KOSPI và Nikkei 225. Sáu biến lợi suất trễ được kiểm tra trên cùng mẫu với mô hình có tập thông tin mở rộng. IC giảm ở cả hai mô hình, còn bốn khoảng ghép cặp cho thay đổi IC và Sharpe đều chứa 0. Coverage tài chính là 86 quý-doanh nghiệp sử dụng được. Trong 1.431 điểm dự báo tháng, 112 có số liệu bảng cân đối trước imputation. So với đối chứng chỉ có cờ thiếu dữ liệu, chênh lệch Sharpe của mô hình có số liệu tài chính là **0.0022**, khoảng 95% **[−0.2395, 0.2051]**. [Kiểm tra dữ liệu](DATA_V1_2_VALIDATION.md) · [Kết quả đối chiếu](results/v12/paired.csv)
 
-## Start here
+## Chạy từ GitHub
 
-Use Python 3.12 and run from the repository root. The lock includes research, OCR, dashboard and test dependencies. The publication build also needs latexmk, pdfLaTeX, BibTeX, Latin Modern, Beamer, microtype, placeins and natbib.
+Dùng Python 3.12. Bản clone có dữ liệu tổng hợp để kiểm lại số liệu, chạy các trang dashboard công bố và biên dịch báo cáo. Lệnh biên dịch cần latexmk, pdfLaTeX, BibTeX, Beamer, Latin Modern, microtype, placeins và natbib.
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 python -m scripts.run_updated_experiments public
+python -m pytest -q tests/test_hien.py
+```
+
+Mở dashboard tại http://127.0.0.1:8501. **Extended comparisons**, **Evidence recovery** và **Feature audit** dùng bảng công bố. Các trang ranking, SHAP theo mã và sổ danh mục từng phiên cần thư mục `outputs/` đã qua kiểm chứng.
+
+```bash
 python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.headless true
 ```
 
-The offline build compiles [main.tex](report/main.tex) and [slides](slides/main.tex) from the shared exhibits. The dashboard's Extended comparisons, Recovery and Feature audit views use published aggregates. The remaining views require local experiments.
+## Tái lập đầy đủ với dữ liệu được cấp quyền
 
-## Authorized research workspace
-
-Access to the pinned Git objects, licensed Alpha data, contributor files, cached responses and historical document archive must be arranged with the data custodian. Keep data, quant_research_data, outputs and the event reconciliation outside Git. Follow the [reproduction sequence](docs/REPRODUCIBILITY.md) for initial preparation and all extensions. On an initialized workspace, use a new run name for each refit.
+Giữ Alpha, dữ liệu gốc CafeF, hồ sơ tài chính, snapshot đóng góp, dữ liệu trung gian và kết quả fit ở workspace local theo đúng đường dẫn trong [hướng dẫn tái lập](EXPERIMENT_REPRODUCIBILITY.md). Hồ sơ backup và archive đối chiếu cũng giữ local. Các manifest mô tả dữ liệu cần có và mã băm tương ứng.
 
 ```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 python scripts/check_freeze.py
-python scripts/check_documents.py
 python -m scripts.run_updated_experiments --replicate
-python -m pytest -p no:cacheprovider -q tests data/snapshots/Trung/tests
+python -m pytest -q -p no:cacheprovider tests data/snapshots/Trung/tests
 ```
 
-## Repository guide
+Core Research đạt **PASS WITH LIMITATIONS**. Full Research còn thiếu lịch sử công bố tài chính đầy đủ, bản dữ liệu lịch sử theo thời điểm và bằng chứng khớp lệnh thực tế. [Giới hạn nghiên cứu](docs/LIMITATIONS.md) · [Log thực nghiệm DATA v1.2](results/v12/execution.log)
 
-- [Methods](docs/METHODOLOGY.md), [dictionary](docs/DATA_DICTIONARY.md), [lineage](docs/DATA_LINEAGE.md) and [limitations](docs/LIMITATIONS.md) define the research scope.
-- [Configuration](config), [research code](src/vnresearch), [checks and extensions](scripts), [tests](tests) and [viewer](dashboard) implement the study.
-- [Final evidence](docs/audit/final) maps 91 scoring configurations and 274 portfolio scenarios to inputs and results. The two Vietnamese design documents at the root describe the original questions and division of work.
-- [Cleanup record](docs/audit/REPOSITORY_CLEANUP_REPORT.md) and [artifact inventory](docs/audit/FINAL_ARTIFACT_MANIFEST.csv) identify retained evidence and recovery options.
+## Cấu trúc repository
+
+| Đường dẫn | Vai trò |
+|---|---|
+| [src/vnresearch](src/vnresearch), [config](config), [scripts](scripts) | Pipeline, cấu hình và kiểm chứng |
+| [dashboard](dashboard), [tests](tests) | Giao diện xem kết quả và kiểm thử |
+| [report](report), [slides](slides) | LaTeX, PDF, bảng và hình |
+| [results](results), [docs/audit/final](docs/audit/final) | Kết quả tổng hợp và registry |
+| [qc](qc), [data_audit](data_audit), [docs](docs) | QC, provenance và hồ sơ nghiên cứu |
+
+[Đề cương nghiên cứu](regime_aware_quant_research_full_report.md) · [Phân công dữ liệu](KE_HOACH_CHUAN_BI_DU_LIEU_PHAN_CONG_NHOM_KHOA.md) · [Bản đồ kiểm chứng](docs/audit/MANUSCRIPT_VERIFICATION.md) · [Mã băm bản công bố](SUBMISSION_SHA256.csv)

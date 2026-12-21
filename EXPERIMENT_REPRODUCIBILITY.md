@@ -40,3 +40,10 @@ The command accepts individual stages for diagnosis.
 |public|Replay aggregate statistics and compile from the distribution alone.|
 
 The configurations and new comparisons are in [config/hien-v12.json](config/hien-v12.json). Annual folds, a fixed seed of 42, 20-session targets, five equal positions, month-end signals, next-close execution and 20 bp per traded side remain common. Archived variants retain their original exceptions. See [execution evidence](results/v12/execution.log). Figures and tables come from the same fitted sample or from verified frozen tables whose source rows matched the replay. The historical manifest in docs/audit describes the earlier release. The new ZIP includes its own SUBMISSION_SHA256.csv covering every other member.
+
+
+## Repository checkout and local archive
+
+The checked-in submission manifest covers the current working tree, excluding the manifest itself. The historical coverage, private archive and earlier submission manifests retain their original checkpoint meanings. Archived run logs retained only for comparison stay in the original workspace under docs/audit/evidence. The earlier commit history also preserves those logs. A fresh checkout includes the evidence referenced by the active verification documents and tables.
+
+Existing ZIPs, defense rehearsal materials, source deliveries, contributor snapshots, processed data and fitted runs stay on the research machine. The normal public reproduction command uses the Git checkout. Keep the licensed inputs in their existing paths for the authorized refit.

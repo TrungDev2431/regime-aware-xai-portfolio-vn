@@ -60,3 +60,19 @@ qc/transition_reconciliation.csv
 !data_audit/*.csv
 !results/data_comparison/*.csv
 !results/v12/*.csv
+
+
+# Workspace-only records and credentials
+/.local/
+/defense_preparation/
+/docs/audit/evidence/
+/.agents/
+/.codex/
+/.aws/
+.env.*
+!.env.example
+*.pem
+*.key
+*.joblib
+*.zip
+*.tar.zst
